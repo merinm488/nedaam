@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "method": "AI-assisted source-text review",
+  "note": "Show application instructions only where a reviewed official source establishes an application process. This is separate from whether applications are currently open. WOMN describes direct access to paid vending facilities, not a benefit application. Other records remain unknown: absence of application instructions is not proof that no enrolment, selection, booking or registration is needed.",
+  "schemes": {
+    "pension-1": {
+      "requirement": "required",
+      "evidence": {
+        "sourceHash": "32ab82ce2d013f39ff1188f4d475c569640753dd9378ed275b31816c231d99e9",
+        "sourceUrl": "https://welfarepension.lsgkerala.gov.in/Schemes.aspx",
+        "language": "ml",
+        "quote": "നിശ്ചിത അപേക്ഷ ഫോറത്തില്‍ തയ്യാറാക്കിയ അപേക്ഷ, അപേക്ഷകന്‍ താമസിക്കുന്ന ഗ്രാമ പഞ്ചായത്ത്|മുനിസിപ്പാലിറ്റി| കോര്‍പ്പറേഷന്‍ സെക്രട്ടറിക്കാണ് സമര്‍പ്പിക്കേണ്ടത്",
+        "reviewedAt": "2026-11-30T09:14:19.360Z"
+      }
+    },
+    "pension-2": {
+      "requirement": "required",
+      "evidence": {
+        "sourceHash": "31fc6b23fe9b72d5e6b2cdd668a24031d47e015d2d36c73126dd6105648c8f56",
+        "sourceUrl": "https://welfarepension.lsgkerala.gov.in/Schemes.aspx",
+        "language": "ml",
+        "quote": "നിശ്ചിത അപേക്ഷ ഫോറത്തില്‍ തയ്യാറാക്കിയ അപേക്ഷ, അപേക്ഷകന്‍ താമസിക്കുന്ന ഗ്രാമ പഞ്ചായത്ത്|മുനിസിപ്പാലിറ്റി|കോര്‍പ്പറേഷന്‍ സെക്രട്ടറിക്കാണ് സമര്‍പ്പിക്കേണ്ടത്",
+        "reviewedAt": "2026-11-30T09:14:19.360Z"
+      }
+    },
+    "pension-3": {
+      "requirement": "required",
+      "evidence": {
+        "sourceHash": "8f8951bfe3d11b0f9f0186b59e16c526a0e92150c6de2c604b0150f25107f9d2",
+        "sourceUrl": "https://welfarepension.lsgkerala.gov.in/Schemes.aspx",
+        "language": "ml",
+        "quote": "നിശ്ചിത അപേക്ഷ ഫോറത്തില്‍ തയ്യാറാക്കിയ അപേക്ഷ, അപേക്ഷകന്‍ താമസിക്കുന്ന ഗ്രാമ പഞ്ചായത്ത്|മുനിസിപ്പാലിറ്റി| കോര്‍പ്പറേഷന്‍ സെക്രട്ടറിക്കാണ് സമര്‍പ്പിക്കേണ്ടത്",
+        "reviewedAt": "2026-11-30T09:14:19.360Z"
+      }
+    },
+    "pension-5": {
+      "requirement": "required",
+      "evidence": {
+        "sourceHash": "e27b215b87d1bd6bb1e80237e36ab11fa82e163ea401c5f3a32207c2a4a31cb6",
+        "sourceUrl": "https://welfarepension.lsgkerala.gov.in/Schemes.aspx",
+        "language": "ml",
+        "quote": "നിശ്ചിത അപേക്ഷ ഫോറത്തില്‍ തയ്യാറാക്കിയ അപേക്ഷ, അപേക്ഷകന്‍ താമസിക്കുന്ന ഗ്രാമ പഞ്ചായത്ത്|മുനിസിപ്പാലിറ്റി| കോര്‍പ്പറേഷന്‍ സെക്രട്ടറിക്കാണ് സമര്‍പ്പിക്കേണ്ടത്",
+        "reviewedAt": "2026-11-30T09:14:19.360Z"
+      }
+    },
+    "pension-6": {
+      "requirement": "required",
+      "evidence": {
+        "sourceHash": "dd94b764c718dbf1c0d7b26c7d3e9d87d17a34bfde7381c40c43d407c0373903",
+        "sourceUrl": "https://welfarepension.lsgkerala.gov.in/Schemes.aspx",
+        "language": "ml",
+        "quote": "നിശ്ചിത അപേക്ഷ ഫോറത്തില്‍ തയ്യാറാക്കിയ അപേക്ഷ, അപേക്ഷകന്‍ താമസിക്കുന്ന ഗ്രാമ പഞ്ചായത്ത്|മുനിസിപ്പാലിറ്റി| കോര്‍പ്പറേഷന്‍ സെക്രട്ടറിക്കാണ് സമര്‍പ്പിക്കേണ്ടത്",
+        "reviewedAt": "2026-11-30T09:14:19.360Z"
+      }
+    },
+    "kerala-norka-private-industrial-estate": {
+      "requirement": "required",
+      "evidence": {
+        "sourceHash": "62e5f1052791f98634c7d307cd2be7cb24046e19499264211da2de3f9467924d",
+        "sourceUrl": "https://kerala.gov.in/articledetail/MTExODk0Mjc2MS4y/0?lan=en",
+        "language": "en",
+        "quote": "For detailed guidelines, eligibility criteria and application procedures, interested applicants may contact their respective District Industries Centres.",
+        "reviewedAt": "2026-11-30T09:14:19.360Z"
+      }
+    },
+    "kerala-folklore-training-stipend": {
+      "requirement": "required",
+      "evidence": {
+        "sourceHash": "da04c3b4683d77e4a0030ed5ccbe475b7d3c1d8df4523ff6bfc1ef7fe8ea6801",
+        "sourceUrl": "https://kerala.gov.in/whatsnewdetailwise/MTkxOTUzODQyNi45Ng==?lan=en",
+        "language": "en",
+        "quote": "The application form and details of the terms and conditions are available at www.keralafolklore.org.",
+        "reviewedAt": "2026-11-30T09:14:19.360Z"
+      }
+    },
+    "kerala-womn": {
+      "requirement": "not_required",
+      "evidence": {
+        "sourceHash": "84fbcd81763727fd82b3d9fd548cf6707894b9b8c64af866e91fca69a4439451",
+        "sourceUrl": "https://kerala.gov.in/articledetail/MTEwNzkxMDkzMS4xNg==/0?lan=en",
+        "language": "en",
+        "quote": "In the pilot phase, the scheme is being implemented at 14 major KSRTC centres. A pack containing three sanitary napkins will be made available at a cost of Rs. 10.",
+        "reviewedAt": "2026-11-30T09:14:19.360Z"
+      }
+    }
+  }
+}

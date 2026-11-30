@@ -1,0 +1,2763 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-11-30T13:15:26.017Z",
+  "schemes": [
+    {
+      "id": "kboc-sslc-materials",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Financial Assistance for S.S.L.C. Course",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(1)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "8079141fae67fd7fba53dbffa79d27c60bf1611afda66682825518295ad8f85c"
+        }
+      ]
+    },
+    {
+      "id": "kboc-cash-award",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Cash Award",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(2)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "bbbd618a46bb6b3b29e6df69e957beefcb821adf4f6f4acc2a41ac2063404d26"
+        }
+      ]
+    },
+    {
+      "id": "kboc-entrance-coaching",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Financial Assistance for Coaching of Entrance test for Professional Courses",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(3)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "25974689c4469bee520981e5e1b43040d0069c97f609223f8897a35bca12f754"
+        }
+      ]
+    },
+    {
+      "id": "kboc-higher-education",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Financial Assistance for Higher Education.",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(4)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "ef6dbe1e1f3b1bcf5f1854ffc6dae140e7f138e4ee209150472b1ea122e4df24"
+        }
+      ]
+    },
+    {
+      "id": "kboc-marriage",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Financial Assistance for Marriage",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(5)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "010ed3f8854ee0f935a5e1e13d27cedb0865a81e984ac3bff0e9eeb3e48880ae"
+        }
+      ]
+    },
+    {
+      "id": "kboc-maternity",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Maternity Benefit",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(6)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "c90bfc39798d5dba566b928b8f7769f44b3da4b27ba4eb046337862d81aadc2f"
+        }
+      ]
+    },
+    {
+      "id": "kboc-normal-disease",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Financial assistance for treatment of Normal disease",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(7)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "d1a3a82f66cc4c822f9895b8bafc38b0ec76ec1099df5ec894c9b9d593dea457"
+        }
+      ]
+    },
+    {
+      "id": "kboc-accident-treatment",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Financial assistance for accident treatment",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(8)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "855f467c2ba925b849eef47df4fbbaddb5ec3bfdf3e5138601516c035d003283"
+        }
+      ]
+    },
+    {
+      "id": "kboc-fatal-disease",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Financial Assistance for Treatment of Fatal diseases",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(9)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "2193728b9b6eca7361d8ad72ca48bc9d2f99f1434d9b3504bc8525abc0a4ae95"
+        }
+      ]
+    },
+    {
+      "id": "kboc-specified-treatment",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Financial Assistance for Treatment of Eye Operation, Chickenpox, Rabbies, Snake bite",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(10)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "453da2f9f525cf2ac9cee6e062d91b96e928c80258b8cdbd62ad3f354742329a"
+        }
+      ]
+    },
+    {
+      "id": "kboc-disability-assistance",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Rs.1 Lakh as Financial Assistance for Disability",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(11)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "517317146c9494f9ef0c2ccb6821ec9d206ecff187b232f02bfd7d7949f6c3f2"
+        }
+      ]
+    },
+    {
+      "id": "kboc-accidental-death",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Benefit of Rs. 4 Lakhs for Accidental death",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(12)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "113d0ce82f839e3bad4e1eb3f5f44d35a168a2f15b2949cc48b558702a94f35a"
+        }
+      ]
+    },
+    {
+      "id": "kboc-death-at-work",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Death of a worker during the course of employment",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(13)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "f80542141f1099d19d3a4e493ebc5f0623fbee9b400b8cb68f1f4416b8e3aa9d"
+        }
+      ]
+    },
+    {
+      "id": "kboc-death-benefit",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Death Benefit",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(14)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "a35d4488eeb43171b7094786d6ac80abf379f6fe5a032032617ccaf87c0f6c2a"
+        }
+      ]
+    },
+    {
+      "id": "kboc-funeral",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Financial Assistance for Funeral",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(15)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "1465a76d304a1659cf7690cf8d2571bae1fe722e4d915eb1a1ae1382b222f67e"
+        }
+      ]
+    },
+    {
+      "id": "kboc-pension",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Pension",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(16)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "2ac30decbf8955bd8b09672a2230108615751892ab52be78e92fa3be7f36cbc5"
+        }
+      ]
+    },
+    {
+      "id": "kboc-family-pension",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Family Pension",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(17)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "9a96c8152a14ab6f2656683b39870b10c6e03697b99e418aa53b5f144944075c"
+        }
+      ]
+    },
+    {
+      "id": "kboc-invalid-pension",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Invalid Pension",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(18)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "a8bc031e5a8351db64f2716560656395c2877482189d06c764b38df01678cecd"
+        }
+      ]
+    },
+    {
+      "id": "kboc-santhwanam",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Payment of ‘Santhwanam’ benefit",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(19)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "f8995864e81850e9d49d2097de3e2f653a71f3acc3fd93d9443d7998a7e4d4b2"
+        }
+      ]
+    },
+    {
+      "id": "kboc-housing-loan",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Housing Loan up to Rs.50,000",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(20)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "0a40248e22fdc4061b674150fb326de25be09963cf8dcbe6852a8d9241b98602"
+        }
+      ]
+    },
+    {
+      "id": "kboc-tools-loan",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Loan of Rs.10,000/- to purchase working tools",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "selector": ".whitebg2 .container > ul > li:nth-child(21)",
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+          "language": "en",
+          "textHash": "6b706a1a4ac95522b4b1c6cf7411c20b1717e4037eb5f31175b5937849ce443d"
+        }
+      ]
+    },
+    {
+      "id": "kboc-snehasadanam",
+      "sourceId": "kboc",
+      "title": {
+        "en": "Old age Home (Snehasadanam)",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://kbocwwboard.kerala.gov.in/kboc/public/view/SocialSecuritySchemes",
+          "language": "en",
+          "textHash": "e86e2feded31fd2e5bf4f3968ca9e4da9a0055d6ee233e69c8c8b2b09a2b44ed"
+        }
+      ]
+    },
+    {
+      "id": "lc-agricultural-workers-pension",
+      "sourceId": "lc",
+      "title": {
+        "en": "Kerala Agriculture Workers Welfare Pension",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "duplicateOf": "pension-1",
+      "parts": [
+        {
+          "start": "(1) Kerala Agriculture Workers Welfare Pension",
+          "end": "(2) Kerala Tree Climbers Welfare Scheme",
+          "url": "https://lc.kerala.gov.in/ml/major-functions",
+          "language": "en",
+          "textHash": "0fd12351ccabe0410d9744959bd8a8ceef8190ffe43586e6ad679936c2e9c55d"
+        }
+      ]
+    },
+    {
+      "id": "lc-tree-climbers",
+      "sourceId": "lc",
+      "title": {
+        "en": "Kerala Tree Climbers Welfare Scheme",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "(2) Kerala Tree Climbers Welfare Scheme",
+          "end": "(3) Ex-gratia/festival allowance to the workers of closed down cashew factories",
+          "url": "https://lc.kerala.gov.in/ml/major-functions",
+          "language": "en",
+          "textHash": "56aa346e51165046d2a10a38317c1d33f13ec325e9e6b2e5da47c6c63152d568"
+        }
+      ]
+    },
+    {
+      "id": "lc-cashew-festival-allowance",
+      "sourceId": "lc",
+      "title": {
+        "en": "Ex-gratia/festival allowance to the workers of closed down cashew factories",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "(3) Ex-gratia/festival allowance to the workers of closed down cashew factories",
+          "end": "(4) Estate Workers (Distress Relief) Welfare Fund Scheme",
+          "url": "https://lc.kerala.gov.in/ml/major-functions",
+          "language": "en",
+          "textHash": "ebe7fb1825f916143a959829659efdfae15f89b61436547427588f26eea73890"
+        }
+      ]
+    },
+    {
+      "id": "lc-estate-distress-relief",
+      "sourceId": "lc",
+      "title": {
+        "en": "Estate Workers (Distress Relief) Welfare Fund Scheme",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "(4) Estate Workers (Distress Relief) Welfare Fund Scheme",
+          "end": "(5) Daily Waged Employees Distress Relief Fund Scheme",
+          "url": "https://lc.kerala.gov.in/ml/major-functions",
+          "language": "en",
+          "textHash": "079c0c8572c83cb734f492eebee9a819a98aa4f7fd0869239a8edb7ad4012971"
+        }
+      ]
+    },
+    {
+      "id": "lc-daily-waged-distress-relief",
+      "sourceId": "lc",
+      "title": {
+        "en": "Daily Waged Employees Distress Relief Fund Scheme",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "(5) Daily Waged Employees Distress Relief Fund Scheme",
+          "end": "(6) Kerala Unorganized Retired Workers Pension Fund Scheme",
+          "url": "https://lc.kerala.gov.in/ml/major-functions",
+          "language": "en",
+          "textHash": "32a75dbd88c1d34a6653ef2d46ff729e29e4e526dc02c7c5765bc35e5b094fd5"
+        }
+      ]
+    },
+    {
+      "id": "lc-unorganized-retired-workers-pension",
+      "sourceId": "lc",
+      "title": {
+        "en": "Kerala Unorganized Retired Workers Pension Fund Scheme",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "(6) Kerala Unorganized Retired Workers Pension Fund Scheme",
+          "end": "(7) Rashtriya Swasthya Bhima Yojana and Comprehensive Health Insurance Scheme.",
+          "url": "https://lc.kerala.gov.in/ml/major-functions",
+          "language": "en",
+          "textHash": "c7f7448d374553f1e0d3ee9ae6c1e9dcc51efc5a4c2c683b7cdca9471786603a"
+        }
+      ]
+    },
+    {
+      "id": "lc-rsby-chis",
+      "sourceId": "lc",
+      "title": {
+        "en": "Rashtriya Swasthya Bhima Yojana and Comprehensive Health Insurance Scheme.",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Historical predecessor descriptions: SHA reports that RSBY and CHIS were converged into KASP. These older amounts are not current KASP or pension rules.",
+        "ml": "മുൻകാല പദ്ധതികളുടെ വിവരണം: RSBY, CHIS എന്നിവ KASP-യിൽ സംയോജിപ്പിച്ചതായി SHA പറയുന്നു. പഴയ തുകകൾ നിലവിലെ KASP അല്ലെങ്കിൽ പെൻഷൻ ചട്ടങ്ങളല്ല."
+      },
+      "duplicateOf": "sha-kasp",
+      "parts": [
+        {
+          "start": "(7) Rashtriya Swasthya Bhima Yojana and Comprehensive Health Insurance Scheme.",
+          "end": "(8) Aam Admi Bhima Yojana (AABY)",
+          "url": "https://lc.kerala.gov.in/ml/major-functions",
+          "language": "en",
+          "textHash": "4db5ccc57539820221d2d224d0e5a2039a75b2198c0963279cc5e7b721b3190d"
+        }
+      ]
+    },
+    {
+      "id": "lc-aaby",
+      "sourceId": "lc",
+      "title": {
+        "en": "Aam Admi Bhima Yojana (AABY)",
+        "ml": ""
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "(8) Aam Admi Bhima Yojana (AABY)",
+          "end": "Welfare Boards",
+          "url": "https://lc.kerala.gov.in/ml/major-functions",
+          "language": "en",
+          "textHash": "2295fdc6bbfbb3a164499321eb7ae5fb7958a9bf6d52023b7b6b0ab9245b6f78"
+        }
+      ]
+    },
+    {
+      "id": "stdd-brilliant-students",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Special Incentive to Brilliant Students",
+        "ml": "സമർത്ഥരായ വിദ്യാർത്ഥികൾക്ക് പ്രത്യേക പ്രോത്സാഹനം"
+      },
+      "categories": [
+        "education"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Special Incentive to Brilliant Students",
+          "end": "Ayyankali Memorial Talent Search and Development",
+          "url": "https://stdd.kerala.gov.in/index.php/education",
+          "language": "en",
+          "textHash": "8946c28a302f7c0a2cc98966a3a3055a62e99e997ed10627e2d95cc86cff01b2"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/education",
+          "language": "ml",
+          "start": "സമർത്ഥരായ വിദ്യാർത്ഥികൾക്ക് പ്രത്യേക പ്രോത്സാഹനം",
+          "end": "അയ്യങ്കാളി മെമ്മോറിയൽ ടാലന്റ് സെർച്ച് ആന്റ് ഡെവലപ്പ്മെന്റ്",
+          "textHash": "7f071bb9a4c5a2111b0965d2743ef4c96107a96a4bb77c4bbe79779a5e5ef743"
+        }
+      ]
+    },
+    {
+      "id": "stdd-ayyankali-talent",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Ayyankali Memorial Talent Search and Development",
+        "ml": "അയ്യങ്കാളി മെമ്മോറിയൽ ടാലന്റ് സെർച്ച് ആന്റ് ഡെവലപ്പ്മെന്റ്"
+      },
+      "categories": [
+        "education"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Ayyankali Memorial Talent Search and Development",
+          "end": "Supply of Laptop to Students",
+          "url": "https://stdd.kerala.gov.in/index.php/education",
+          "language": "en",
+          "textHash": "b56575bbd6947c0e08c9c01613e327365507ac7473a681f45374794488f706ee"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/education",
+          "language": "ml",
+          "start": "അയ്യങ്കാളി മെമ്മോറിയൽ ടാലന്റ് സെർച്ച് ആന്റ് ഡെവലപ്പ്മെന്റ്",
+          "end": "വിദ്യാർത്ഥികൾക്ക് ലാപ്പ് ടോപ്പ് വിതരണം",
+          "textHash": "2ef200e9ae16d74eb218398cc77f390f8d1d2fa4be1d37a83823eb7efee1c0ed"
+        }
+      ]
+    },
+    {
+      "id": "stdd-laptops",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Supply of Laptop to Students",
+        "ml": "വിദ്യാർത്ഥികൾക്ക് ലാപ്പ് ടോപ്പ് വിതരണം"
+      },
+      "categories": [
+        "education"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Supply of Laptop to Students",
+          "end": "Assistance to Orphans",
+          "url": "https://stdd.kerala.gov.in/index.php/education",
+          "language": "en",
+          "textHash": "67908246cacbd024ccf93763af188bc9f1af2b9cfd49f945058c8238549136f8"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/education",
+          "language": "ml",
+          "start": "വിദ്യാർത്ഥികൾക്ക് ലാപ്പ് ടോപ്പ് വിതരണം",
+          "end": "അനാഥരായ കുട്ടികൾക്കുള്ള സഹായം",
+          "textHash": "469905c4e269b584d4271697dccc991e199c7c5b8a261f73a4148fd0577697f2"
+        }
+      ]
+    },
+    {
+      "id": "stdd-orphans",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Assistance to Orphans",
+        "ml": "അനാഥരായ കുട്ടികൾക്കുള്ള സഹായം"
+      },
+      "categories": [
+        "education"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Assistance to Orphans",
+          "end": "Assistance for Study tour to School & College going Students",
+          "url": "https://stdd.kerala.gov.in/index.php/education",
+          "language": "en",
+          "textHash": "10020e2147e4386f860c890629582a3fcc3ad21550d3b10ae4fb4ee358e5b602"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/education",
+          "language": "ml",
+          "start": "അനാഥരായ കുട്ടികൾക്കുള്ള സഹായം",
+          "end": "സ്കൂൾ, കോളേജ് വിദ്യാർത്ഥികൾക്ക് പഠന യാത്രയ്ക്കുള്ള",
+          "textHash": "d8875e6f00149e3a84d74d0d0759823999cbc2ad1cd6c0dac300803153a80353"
+        }
+      ]
+    },
+    {
+      "id": "stdd-study-tour",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Assistance for Study tour to School & College going Students",
+        "ml": "സ്കൂൾ, കോളേജ് വിദ്യാർത്ഥികൾക്ക് പഠന യാത്രയ്ക്കുള്ള"
+      },
+      "categories": [
+        "education"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Assistance for Study tour to School & College going Students",
+          "end": "Promotion of Education among Scheduled Tribes",
+          "url": "https://stdd.kerala.gov.in/index.php/education",
+          "language": "en",
+          "textHash": "098bbf3c530eca0624357b8219f231b7081f9efdd64a3f33ccf83d3fa454b412"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/education",
+          "language": "ml",
+          "start": "സ്കൂൾ, കോളേജ് വിദ്യാർത്ഥികൾക്ക് പഠന യാത്രയ്ക്കുള്ള",
+          "end": "പട്ടികവർഗ്ഗ വിഭാഗക്കാർക്കിടയിൽ വിദ്യാഭ്യാസം പ്രോത്സാഹിപ്പിക്കൽ",
+          "textHash": "984b880b8bf21895bc9b6d0321cf7efac4cfb106119caca102be246981153066"
+        }
+      ]
+    },
+    {
+      "id": "stdd-model-preschools",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Running of Model Pre Schools",
+        "ml": "മോഡല് പ്രീ സ്കൂളുകളുടെ നടത്തിപ്പ്"
+      },
+      "categories": [
+        "education"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Running of Model Pre Schools",
+          "end": "Vidhyavahini",
+          "url": "https://stdd.kerala.gov.in/index.php/education",
+          "language": "en",
+          "textHash": "0c72930efb2b0e612e4be88036f91e7f923fb1fef60ad1d8d647b0edd223d7a3"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/education",
+          "language": "ml",
+          "start": "മോഡല് പ്രീ സ്കൂളുകളുടെ നടത്തിപ്പ്",
+          "end": "വിദ്യാവാഹിനി",
+          "textHash": "9012e3c51803d2b59dd1ecefc3308245429ef086dc09518b6834966689b656cf"
+        }
+      ]
+    },
+    {
+      "id": "stdd-vidhyavahini",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Vidhyavahini",
+        "ml": "വിദ്യാവാഹിനി"
+      },
+      "categories": [
+        "education"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Vidhyavahini",
+          "end": "SamuhyaPadanamuri",
+          "url": "https://stdd.kerala.gov.in/index.php/education",
+          "language": "en",
+          "textHash": "d1892b63a10c2bc84f8278dc2cc334352bdbf07b8e2e41a2ed764620759db6fe"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/education",
+          "language": "ml",
+          "start": "വിദ്യാവാഹിനി",
+          "end": "സാമൂഹ്യപഠനമുറി (പട്ടികവർഗ്ഗ സങ്കേതങ്ങളിൽ കമ്മ്യൂണിറ്റിസ്റ്റഡിസെന്റർ)",
+          "textHash": "70d0ff59523983b78a42f39316c854d8a8a7affef6073e98f593bbddf84172ed"
+        }
+      ]
+    },
+    {
+      "id": "stdd-samuhya-padanamuri",
+      "sourceId": "stdd",
+      "title": {
+        "en": "SamuhyaPadanamuri",
+        "ml": "സാമൂഹ്യപഠനമുറി (പട്ടികവർഗ്ഗ സങ്കേതങ്ങളിൽ കമ്മ്യൂണിറ്റിസ്റ്റഡിസെന്റർ)"
+      },
+      "categories": [
+        "education"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "SamuhyaPadanamuri",
+          "end": "Tutorial Scheme for Students",
+          "url": "https://stdd.kerala.gov.in/index.php/education",
+          "language": "en",
+          "textHash": "a35f265cb181e26839c77f6e09206e0ec3e57bb010ef8628d4808e95fc48b377"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/education",
+          "language": "ml",
+          "start": "സാമൂഹ്യപഠനമുറി (പട്ടികവർഗ്ഗ സങ്കേതങ്ങളിൽ കമ്മ്യൂണിറ്റിസ്റ്റഡിസെന്റർ)",
+          "end": "വിദ്യാർത്ഥികൾക്കായുള്ള ട്യൂട്ടോറിയൽ പദ്ധതി",
+          "textHash": "db064d2ff4f2923a4393985a0deb93104c89c2e61c1a583cd0520d8f81c69f16"
+        }
+      ]
+    },
+    {
+      "id": "stdd-tutorials",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Tutorial Scheme for Students",
+        "ml": "വിദ്യാർത്ഥികൾക്കായുള്ള ട്യൂട്ടോറിയൽ പദ്ധതി"
+      },
+      "categories": [
+        "education"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Tutorial Scheme for Students",
+          "end": "Promotion of Sports among Tribals",
+          "url": "https://stdd.kerala.gov.in/index.php/education",
+          "language": "en",
+          "textHash": "fde41c02f365e1c55925ceaba3ca99361fc10bd9776679efb779d45a4a8fb806"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/education",
+          "language": "ml",
+          "start": "വിദ്യാർത്ഥികൾക്കായുള്ള ട്യൂട്ടോറിയൽ പദ്ധതി",
+          "end": "പട്ടികവർഗ്ഗക്കാർക്ക് കായിക പ്രോത്സാഹനം",
+          "textHash": "5a339d585c823fd54ca645f07788e3d5c54a0658e768fec5a8f4a3089b1a5a2b"
+        }
+      ]
+    },
+    {
+      "id": "stdd-sports",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Promotion of Sports among Tribals",
+        "ml": "പട്ടികവർഗ്ഗക്കാർക്ക് കായിക പ്രോത്സാഹനം"
+      },
+      "categories": [
+        "education"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Promotion of Sports among Tribals",
+          "url": "https://stdd.kerala.gov.in/index.php/education",
+          "language": "en",
+          "textHash": "ae3680d1af8f0a8ace43a158daf91438ac90d804c9c1566d004dcae3c9ed4fd7"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/education",
+          "language": "ml",
+          "start": "പട്ടികവർഗ്ഗക്കാർക്ക് കായിക പ്രോത്സാഹനം",
+          "textHash": "08c541be660c4b72c975f9056a4721e71cd1e9ede7a6c94dc674a00bf79bca96"
+        }
+      ]
+    },
+    {
+      "id": "stdd-marriage",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Assistance to Marriage of ST girls",
+        "ml": "പട്ടികവർഗ്ഗ യുവതികളുടെ വിവാഹ ധനസഹായം"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Assistance to Marriage of ST girls",
+          "end": "Financial Assistance to Traditional Tribal Healers",
+          "url": "https://stdd.kerala.gov.in/index.php/assistance-for-the-welfare-of-scheduled-tribes",
+          "language": "en",
+          "textHash": "26831d10749b33bf2f39f6a58137a92236425497a066ae6493bbf4767ea3a3ab"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/assistance-for-the-welfare-of-scheduled-tribes",
+          "language": "ml",
+          "start": "പട്ടികവർഗ്ഗ യുവതികളുടെ വിവാഹ ധനസഹായം",
+          "end": "പരമ്പരാഗത പട്ടികവർഗ്ഗ വൈദ്യൻമാർക്കുള്ള സാമ്പത്തിക സഹായം",
+          "textHash": "da7cb00d4522b41625ba71bb058ef0bd1c74d8a7b1d6e32373c2d748dd8d6204"
+        }
+      ]
+    },
+    {
+      "id": "stdd-tribal-healers",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Financial Assistance to Traditional Tribal Healers",
+        "ml": "പരമ്പരാഗത പട്ടികവർഗ്ഗ വൈദ്യൻമാർക്കുള്ള സാമ്പത്തിക സഹായം"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Financial Assistance to Traditional Tribal Healers",
+          "end": "Assistance for Sickle-cell Anemia Patients",
+          "url": "https://stdd.kerala.gov.in/index.php/assistance-for-the-welfare-of-scheduled-tribes",
+          "language": "en",
+          "textHash": "a1495c2f0378348d4ff388f6c6127e51f43cc0838733ea4daabeeddee964e6e3"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/assistance-for-the-welfare-of-scheduled-tribes",
+          "language": "ml",
+          "start": "പരമ്പരാഗത പട്ടികവർഗ്ഗ വൈദ്യൻമാർക്കുള്ള സാമ്പത്തിക സഹായം",
+          "end": "സിക്കിൾസെൽ അനീമിയ രോഗികൾക്കുള്ള സഹായം",
+          "textHash": "04ce33b6a12641419c44429ea11ad38ba6e334358fa5050fed87af47901ea411"
+        }
+      ]
+    },
+    {
+      "id": "stdd-sickle-cell-assistance",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Assistance for Sickle-cell Anemia Patients",
+        "ml": "സിക്കിൾസെൽ അനീമിയ രോഗികൾക്കുള്ള സഹായം"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Assistance for Sickle-cell Anemia Patients",
+          "end": "Janani-JanmaRaksha",
+          "url": "https://stdd.kerala.gov.in/index.php/assistance-for-the-welfare-of-scheduled-tribes",
+          "language": "en",
+          "textHash": "34894bc07cc358f2c28cd8c18034a608fe73c6a4b55b43e772ec6eee1c24c567"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/assistance-for-the-welfare-of-scheduled-tribes",
+          "language": "ml",
+          "start": "സിക്കിൾസെൽ അനീമിയ രോഗികൾക്കുള്ള സഹായം",
+          "end": "ജനനീ ജന്മരക്ഷ പദ്ധതി",
+          "textHash": "a71ba146e0f5482bb209493a0535dd46125d778e7fee478982937ee5ea0e8ab0"
+        }
+      ]
+    },
+    {
+      "id": "stdd-janani-janmaraksha",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Janani-JanmaRaksha",
+        "ml": "ജനനീ ജന്മരക്ഷ പദ്ധതി"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Janani-JanmaRaksha",
+          "end": "Gothravalsalyanidhi (Tribal Girl Child Endowment scheme)",
+          "url": "https://stdd.kerala.gov.in/index.php/assistance-for-the-welfare-of-scheduled-tribes",
+          "language": "en",
+          "textHash": "aa533e09c606d091627b17ed549660e8279e871daf6b3450f4bb272257f3a90a"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/assistance-for-the-welfare-of-scheduled-tribes",
+          "language": "ml",
+          "start": "ജനനീ ജന്മരക്ഷ പദ്ധതി",
+          "end": "ഗോത്ര വാത്സല്യ നിധി (പട്ടികവർഗ്ഗ പെണ്കുട്ടികൾക്ക് എൻഡോവ്മെന്റ് പരിപാടി)",
+          "textHash": "09c452ad914264bfff2444214dd63d08ace3f10e7af0885ccae304abcdc34c56"
+        }
+      ]
+    },
+    {
+      "id": "stdd-gothravalsalyanidhi",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Gothravalsalyanidhi (Tribal Girl Child Endowment scheme)",
+        "ml": "ഗോത്ര വാത്സല്യ നിധി (പട്ടികവർഗ്ഗ പെണ്കുട്ടികൾക്ക് എൻഡോവ്മെന്റ് പരിപാടി)"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Gothravalsalyanidhi (Tribal Girl Child Endowment scheme)",
+          "url": "https://stdd.kerala.gov.in/index.php/assistance-for-the-welfare-of-scheduled-tribes",
+          "language": "en",
+          "textHash": "7de83f6c75a28d38e2b4ac5e4173ac87070648b2b919c8cd6cad737920acb6c2"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/assistance-for-the-welfare-of-scheduled-tribes",
+          "language": "ml",
+          "start": "ഗോത്ര വാത്സല്യ നിധി (പട്ടികവർഗ്ഗ പെണ്കുട്ടികൾക്ക് എൻഡോവ്മെന്റ് പരിപാടി)",
+          "textHash": "4519bf9d60d3f8961f39db8682214d598114c3e302f8980ca8fa14f4b95ba0a5"
+        }
+      ]
+    },
+    {
+      "id": "stdd-housing-completion-safe",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Housing – Completion of Incomplete Houses",
+        "ml": "ഭവന നിർമ്മാണം - അപൂർണ്ണമായ വീടുകളുടെ പൂർത്തീകരണം"
+      },
+      "categories": [
+        "housing"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "start": "Housing – Completion of Incomplete Houses",
+          "end": "Housing Scheme for the Homeless STs (LIFE Mission)",
+          "url": "https://stdd.kerala.gov.in/index.php/housing-scheme",
+          "language": "en",
+          "textHash": "b4cefae1dae24adc4e6d1a0e94f4e746e4d8973b0f5403176c21b0959fa0e492"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/housing-scheme",
+          "language": "ml",
+          "start": "ഭവന നിർമ്മാണം - അപൂർണ്ണമായ വീടുകളുടെ പൂർത്തീകരണം",
+          "end": "ഭവനരഹിത പട്ടികവർഗ്ഗക്കാരുടെ ഭവനനിർമ്മാണം (ലൈഫ് മിഷൻ)",
+          "textHash": "180073b7322eb141730284c406d68562d94664ec991808052db19b39c400a10b"
+        }
+      ]
+    },
+    {
+      "id": "stdd-life",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Housing Scheme for the Homeless STs (LIFE Mission)",
+        "ml": "ഭവനരഹിത പട്ടികവർഗ്ഗക്കാരുടെ ഭവനനിർമ്മാണം (ലൈഫ് മിഷൻ)"
+      },
+      "categories": [
+        "housing"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "duplicateOf": "lsg-life",
+      "parts": [
+        {
+          "start": "Housing Scheme for the Homeless STs (LIFE Mission)",
+          "url": "https://stdd.kerala.gov.in/index.php/housing-scheme",
+          "language": "en",
+          "textHash": "c4f11834fe1f3fb7093cd1ec847032d148709260661347740cceb6092eedb548"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/housing-scheme",
+          "language": "ml",
+          "start": "ഭവനരഹിത പട്ടികവർഗ്ഗക്കാരുടെ ഭവനനിർമ്മാണം (ലൈഫ് മിഷൻ)",
+          "textHash": "4510397ec8665be66dfcc5ef35e7d68ea2ab74cfef59bc274817eb22c4f71fe3"
+        }
+      ]
+    },
+    {
+      "id": "stdd-agriculture",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Agriculture",
+        "ml": "Agriculture"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/agriculture",
+          "language": "en",
+          "textHash": "e7c149bea0a0c79744d1baf234bf65aa6dee034ef363e7e1c156ad470574a0e8"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/agriculture",
+          "language": "ml",
+          "textHash": "b0c7739843743c8f7670c5005839d9e4632013e2e07894df22f30b5f8e7c5e4f"
+        }
+      ]
+    },
+    {
+      "id": "stdd-social-sector-interventions",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Social sector interventions",
+        "ml": "Social sector interventions"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/social-sector-interventions",
+          "language": "en",
+          "textHash": "b3d4243ea7e40924c2c41974d2db88e955a83a23cbcd4ebac98bb3c2eb166704"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/social-sector-interventions",
+          "language": "ml",
+          "textHash": "d661bb081bbd48bbbe4394e73d880bec93565e0682c559583de3610f60f8d45f"
+        }
+      ]
+    },
+    {
+      "id": "stdd-assistance-to-tribal-welfare-institutions",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Assistance to Tribal Welfare Institutions",
+        "ml": "Assistance to Tribal Welfare Institutions"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/assistance-to-tribal-welfare-institutions",
+          "language": "en",
+          "textHash": "75911a10eb26d5a96e19b4c7ef48d6264173e52758f5232e66fc76e1b05518e6"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/assistance-to-tribal-welfare-institutions",
+          "language": "ml",
+          "textHash": "9fd8d3b0af34caa08c9a9a72d20d43b5548b8ddc1632855c50c60b25e0ca6a71"
+        }
+      ]
+    },
+    {
+      "id": "stdd-comprehensivetribalhealth-care",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Comprehensive Tribal Health Care",
+        "ml": "Comprehensive Tribal Health Care"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/comprehensivetribalhealth-care",
+          "language": "en",
+          "textHash": "08aca612272e9896e0ce1007a64a61dab3f1bbc437bae971b552653e7ae75bb8"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/comprehensivetribalhealth-care",
+          "language": "ml",
+          "textHash": "4277caad3b097430e01f66d4c11e1a70220d2b7d7b1f43ad78bbc856e5849d02"
+        }
+      ]
+    },
+    {
+      "id": "stdd-critical-gap-filling-scheme",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Critical Gap Filling Scheme",
+        "ml": "Critical Gap Filling Scheme"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/critical-gap-filling-scheme",
+          "language": "en",
+          "textHash": "67fc7b8c6f26c67edc725e8e8f644202c02538a7ddf8958d243a4917ccb95dcd"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/critical-gap-filling-scheme",
+          "language": "ml",
+          "textHash": "00eb6268c3f1e15c4511e8e78068efa0b1527089d451e1bf18e0bf4a806d1cb7"
+        }
+      ]
+    },
+    {
+      "id": "stdd-ambedkar-settlement",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Ambedkar Settlement Development Scheme",
+        "ml": "Ambedkar Settlement Development Scheme"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/ambedkar-settlement",
+          "language": "en",
+          "textHash": "e5a0a398526978b9c92fd93f86f4158f7d548d1c2829e03eb9789126dec0e89c"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/ambedkar-settlement",
+          "language": "ml",
+          "textHash": "a3483d58ad22d3721e8c9bd4ee007a8a82284ed17756fc2d90d1ea795f803ef0"
+        }
+      ]
+    },
+    {
+      "id": "stdd-hr-support-for-implementation-of-schemes-in-the-tribal-areas",
+      "sourceId": "stdd",
+      "title": {
+        "en": "HR Support for Implementation of Schemes in the Tribal Areas",
+        "ml": "HR Support for Implementation of Schemes in the Tribal Areas"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/hr-support-for-implementation-of-schemes-in-the-tribal-areas",
+          "language": "en",
+          "textHash": "d66a0a4fb9ca71f79021a6ce6e642accf06a2c722f7632b301542f1eb80a7727"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/hr-support-for-implementation-of-schemes-in-the-tribal-areas",
+          "language": "ml",
+          "textHash": "e11e00afc0b7d263841ffaa3b42e4475d0e99adb7763fcd4a2063246cbfc8388"
+        }
+      ]
+    },
+    {
+      "id": "stdd-skilling-employment-and-entrepreneurship",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Skilling Employment and Entrepreneurship",
+        "ml": "Skilling Employment and Entrepreneurship"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/skilling-employment-and-entrepreneurship",
+          "language": "en",
+          "textHash": "ae45554a0826f6b7fcd545936440c8588516c25bf4a51dd122ec64d33dc89059"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/skilling-employment-and-entrepreneurship",
+          "language": "ml",
+          "textHash": "c52ae5a3228aa2f146616d1ffdab617d73d53602cf940dd75035923136b46247"
+        }
+      ]
+    },
+    {
+      "id": "stdd-kerala-tribal-plus",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Kerala Tribal Plus",
+        "ml": "Kerala Tribal Plus"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/kerala-tribal-plus",
+          "language": "en",
+          "textHash": "e80974dd948eea926cbd219e83120484e3b29cec36c6c48de655c2749576d65d"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/kerala-tribal-plus",
+          "language": "ml",
+          "textHash": "0c680740b34ecb434e98038bc99736262503ca15de3d2bf94d6c409cfc37c8e5"
+        }
+      ]
+    },
+    {
+      "id": "stdd-institutions-managed-by-scheduled-tribe-development-department",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Institutions managed by Scheduled Tribe Development Department",
+        "ml": "Institutions managed by Scheduled Tribe Development Department"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/institutions-managed-by-scheduled-tribe-development-department",
+          "language": "en",
+          "textHash": "01a2dc49f681e05e14be08bd13ad451017bfca089b69d687362214cb5ae64695"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/institutions-managed-by-scheduled-tribe-development-department",
+          "language": "ml",
+          "textHash": "ef76ac9500b35a41d0a913d6dcfbf075f2cc69ee585db877136b38b340c2eb70"
+        }
+      ]
+    },
+    {
+      "id": "stdd-food-support-food-security-programme",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Food Support/Food Security Programme",
+        "ml": "Food Support/Food Security Programme"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/food-support-food-security-programme",
+          "language": "en",
+          "textHash": "ea71b8e9599f48c69ef03c32cd38b806073c8d31b673b942497f886a6da0dfc3"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/food-support-food-security-programme",
+          "language": "ml",
+          "textHash": "f22635336df7e25a766d2f26b8868e8286c7e44c6f1a893112017e4e8234d6d2"
+        }
+      ]
+    },
+    {
+      "id": "stdd-resettlement-of-landless",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Resettlement of Landless",
+        "ml": "Resettlement of Landless"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/resettlement-of-landless",
+          "language": "en",
+          "textHash": "6bdf72fa59afb5d780d913766a962e8ba3d0507021c281a1265961373637190d"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/resettlement-of-landless",
+          "language": "ml",
+          "textHash": "1134ffc75b01a243bfdfd7c4ed36fbd37d5bbbdcfb15850be0d147a770507fcd"
+        }
+      ]
+    },
+    {
+      "id": "stdd-pooled-fund-for-special-projects-in-collaboration-with-other-departments",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Pooled Fund for Special Projects in collaboration with Other Departments",
+        "ml": "Pooled Fund for Special Projects in collaboration with Other Departments"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/pooled-fund-for-special-projects-in-collaboration-with-other-departments",
+          "language": "en",
+          "textHash": "888678824c2344d8c24884fcf0860684ec3249d090a8c4827c87dd1f266088ff"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/pooled-fund-for-special-projects-in-collaboration-with-other-departments",
+          "language": "ml",
+          "textHash": "b71eb83201fbb8597822a2cf12a88f1963992fcd9df4795351731d7026f4d20d"
+        }
+      ]
+    },
+    {
+      "id": "stdd-edamalakkudi-comprehensive-development-package",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Edamalakkudi Comprehensive Development Package",
+        "ml": "Edamalakkudi Comprehensive Development Package"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/edamalakkudi-comprehensive-development-package",
+          "language": "en",
+          "textHash": "404c716e1c7783255fe58f3c1b182096f838a02bf9c9ebc7a1854ab5e579f37c"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/edamalakkudi-comprehensive-development-package",
+          "language": "ml",
+          "textHash": "0dc4e1d3b40a6b494020c4f105ecc61d3842b582a14f25e541a9b6727e0636e3"
+        }
+      ]
+    },
+    {
+      "id": "stdd-implementation-of-kerala-state-restriction-in-transfer",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Implementation of Kerala State Restriction in Transfer of Lands and Restoration of Alienated Land Act 1999",
+        "ml": "Implementation of Kerala State Restriction in Transfer of Lands and Restoration of Alienated Land Act 1999"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/implementation-of-kerala-state-restriction-in-transfer",
+          "language": "en",
+          "textHash": "0bcb3095f5cad4c59f4ca8f39b0f3df14f5aba6990a85a6e693d09b6ac43a342"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/implementation-of-kerala-state-restriction-in-transfer",
+          "language": "ml",
+          "textHash": "152b280680b3f42ca085b1b7ef1edfda64bf7fb2b9a0f22d5ba5dd46c370cb86"
+        }
+      ]
+    },
+    {
+      "id": "stdd-enforcement-of-prevention-of-atrocities-act-1989",
+      "sourceId": "stdd",
+      "title": {
+        "en": "Enforcement of Prevention of Atrocities Act 1989",
+        "ml": "Enforcement of Prevention of Atrocities Act 1989"
+      },
+      "categories": [],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://stdd.kerala.gov.in/index.php/enforcement-of-prevention-of-atrocities-act-1989",
+          "language": "en",
+          "textHash": "e58babb66c5147b9cbf63031dc97a2c9e7b4d8e3d983c1170818cbc939024336"
+        },
+        {
+          "url": "https://stdd.kerala.gov.in/mal/index.php/enforcement-of-prevention-of-atrocities-act-1989",
+          "language": "ml",
+          "textHash": "cb1b0ec097bee222f0923dd73334474b755b6150b14621f4afa9f40d625be30d"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-rice",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Rice Development",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/05/rice-development-2/",
+          "language": "en",
+          "textHash": "e0d10c17f4bca2c3cf62513507093621b559bb5e180dfee827492e242ff223f3"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/%E0%B4%A8%E0%B5%86%E0%B4%B2%E0%B5%8D%E2%80%8D%E0%B4%95%E0%B5%83%E0%B4%B7%E0%B4%BF-%E0%B4%B5%E0%B4%BF%E0%B4%95%E0%B4%B8%E0%B4%A8%E0%B4%82-2/",
+          "language": "ml",
+          "textHash": "640809ae076c385bb87373b4dbd91c2666b33cfe4758122d97dc7c3392bbe68d"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-farm-plan",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Farm Plan Based Production Programme including Pre-Production Support",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/05/location-specific-crops/",
+          "language": "en",
+          "textHash": "0d6005a3956f6bdb7961cb0949f7d1089248c32d697b274a819a6deb3648a453"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/development-and-promotion-of-location-specific-crops-mal/",
+          "language": "ml",
+          "textHash": "eeb7c1faf5a0cc22aafd09eece455655420acd7abb4ba01f2c0bcb29c0d0a289"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-vegetable",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Vegetable Development",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/05/vegetable-development-2",
+          "language": "en",
+          "textHash": "341ada377dd00ef8976d68ff7c2ffb3605135c7f177ece731048606c58b59878"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/%E0%B4%AA%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B1%E0%B4%BF-%E0%B4%B5%E0%B4%BF%E0%B4%95%E0%B4%B8%E0%B4%A8%E0%B4%82-2/",
+          "language": "ml",
+          "textHash": "c185d21251189ced42a7b4daf6186ab62fe992233c7c58d0edfd54dc92e05fd3"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-production-organisations",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Development of Production Organisations and Technology Support",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/05/pulses/",
+          "language": "en",
+          "textHash": "07feab441c9666d2755405714d2df6eeb2a20ed3362a55bdd321331c4fd74537"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/hitech-agri-mal/",
+          "language": "ml",
+          "textHash": "5d39de00850ff8543ef878dc68cf40591019cf3b197b8c4468c3d0267e4e8ffa"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-coconut",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Coconut Development",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/05/coconut-development-2/",
+          "language": "en",
+          "textHash": "c4be20526aca11af683e9fcf8e25281fed01a0d3a096bd54731a19878fb7c73c"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/coconut-development-mal/",
+          "language": "ml",
+          "textHash": "e84eb6b93a91ee268b2c940de1d80eba7e9ca69c8f3459c8b355e095986b39c1"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-spices",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Development of Spices",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/05/spices/",
+          "language": "en",
+          "textHash": "527eab6e551cc9fbbea70b608cd0413de95c8920749e5feb1f3fd3c2ff8f0e3f"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/development-of-spices-mal/%20",
+          "language": "ml",
+          "textHash": "28e328772cb22c07023819229bf25956df1da7e9c0a3b4a90d6c9fe969478cd2"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-supply-chain",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Supply chain/Value chain Development & Integration under FPD programme",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/05/hitech-agriculture/%20",
+          "language": "en",
+          "textHash": "abe8a4d0609293841fbd56ea4f092dbc3bc6bd502cecca13d19fa39c11a9d63b"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/arecanut-package-mal/",
+          "language": "ml",
+          "textHash": "23cc086ed39159c8f9c11e9aa7b358fd6b04fe1ec4a82362f6b2c47d59109d90"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/%E0%B4%AA%E0%B5%81%E0%B4%A8%E0%B4%B0%E0%B5%8D%E2%80%8D%E0%B4%9C%E0%B5%8D%E0%B4%9C%E0%B4%A8%E0%B4%BF/",
+          "language": "ml",
+          "textHash": "bb5fe88ac606c8999367890b7e34c40e3c4aec318058e332785c03ea77062b24"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-crop-insurance",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Crop Insurance",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/07/risk-management/",
+          "language": "en",
+          "textHash": "3bf479cac35dea571861c6d272d79584551bfcce613b7fdbe82a6fb7a682c8e9"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/crop-insurance-mal",
+          "language": "ml",
+          "textHash": "899110e675ad0e3f8f1583f1f7746de28c6b8c623c4926fe408e40672a671f8a"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/en/crop-insurance-schemes/",
+          "language": "ml",
+          "textHash": "1ceb6c5f392cc58cbf93f755e3612b384e7e5c4e57a6b0da89cabfb87f1b35ef"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-crop-diversification",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Crop Diversification, intensification and introduction",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/07/arecanut-package/",
+          "language": "en",
+          "textHash": "5574179b6c40d7026e487ad3a2bf0c2f42985c825f7850a3257eb99bd3469f4b"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/schemes-mal/%20/2021/06/16/promotion-of-pulses-tubers-mal/",
+          "language": "ml",
+          "textHash": "b149ec79ef0c37892097cf9fc286eb71de78c4b66747d5b15acf66c16c6a0f80"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-farmers-welfare-fund",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Farmer Welfare Fund Board",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/en/2021/09/13/fwfb/",
+          "language": "en",
+          "textHash": "682e7cf7ab2eef6a871404e375572e60ea1514090d9dd23bd59bd2b4c7aab02f"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2022/01/06/farmer-welfare-fund-board-mal/",
+          "language": "ml",
+          "textHash": "56de6ea6fe4a408a6732321f07ff36a4b097f77bfa6a3f83cc28f2d2b49bc25b"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-crop-health",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Crop Health Management",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/06/crop-health-management/",
+          "language": "en",
+          "textHash": "9f71b7b40bee819489d15e33604bb1d0da6211ca911e8783e542c15db2bf261c"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/schemes-mal/%20/2021/06/16/%E0%B4%B5%E0%B4%BF%E0%B4%B3%E0%B4%95%E0%B4%B3%E0%B5%81%E0%B4%9F%E0%B5%86-%E0%B4%86%E0%B4%B0%E0%B5%8B%E0%B4%97%E0%B5%8D%E0%B4%AF-%E0%B4%AA%E0%B4%B0%E0%B4%BF%E0%B4%AA%E0%B4%BE%E0%B4%B2%E0%B4%A8%E0%B4%82/",
+          "language": "ml",
+          "textHash": "0d5740658df688fb64decf33d3a431b7d14a7aa504a9a8100cbbcf877425f944"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-organic-farming",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Organic Farming and Good Agricultural Practices",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/06/ofgap/",
+          "language": "en",
+          "textHash": "de44b520e5add5a164885dd8a4145cf69cc42e4ca84f880593f9c1482b0054a2"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/%E0%B4%9C%E0%B5%88%E0%B4%B5-%E0%B4%95%E0%B5%83%E0%B4%B7%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%82-%E0%B4%89%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%AE-%E0%B4%95%E0%B5%83%E0%B4%B7%E0%B4%BF-%E0%B4%B0%E0%B5%80/",
+          "language": "ml",
+          "textHash": "e84388353b1579fe15342417e9455de4383509c1530caf1bb49de43b9ddc33c4"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-planting-materials",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Production and Distribution of Quality Planting Materials",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/06/planting-materials/",
+          "language": "en",
+          "textHash": "1dc8a5e7efc7ffcf81acd785d7da77ea98097683e7f451efbeb3fc3fdefc7096"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/%E0%B4%97%E0%B5%81%E0%B4%A3%E0%B4%AE%E0%B5%87%E0%B4%A8%E0%B5%8D%E0%B4%AE%E0%B4%AF%E0%B5%81%E0%B4%B3%E0%B5%8D%E0%B4%B3-%E0%B4%A8%E0%B4%9F%E0%B5%80%E0%B5%BD-%E0%B4%B5%E0%B4%B8%E0%B5%8D%E0%B4%A4%E0%B5%81/%20",
+          "language": "ml",
+          "textHash": "acc7031477fdccf507f80b62732acb5fc7b7c9a580c3b45f63b3e0b34f415e62"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-laboratories",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Modernisation of Departmental Laboratories",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/06/modernisation-labs/",
+          "language": "en",
+          "textHash": "d8125ea103c86e065260faa7b95ed0dff3163d68914aa152daca4be0807517c3"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/schemes-mal/%20/2021/06/16/%E0%B4%B2%E0%B4%AC%E0%B5%8B%E0%B4%B1%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%B1%E0%B4%BF%E0%B4%95%E0%B4%B3%E0%B5%81%E0%B4%9F%E0%B5%86-%E0%B4%86%E0%B4%A7%E0%B5%81%E0%B4%A8%E0%B5%80%E0%B4%95%E0%B4%B0%E0%B4%A3/",
+          "language": "ml",
+          "textHash": "89d761eda93b5efb5a201cf42b7fba206756f2e3747cbab0d40763ab35a4d33a"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-below-sea-level-farming",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "IRTCBSF",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/en/2021/09/13/irtcbsf/",
+          "language": "en",
+          "textHash": "0384a8959c391a1d2379baf1fb39e93cfa617be0348fed338792b1bc9fa1d31c"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/14/punarjani/%20",
+          "language": "en",
+          "textHash": "9ca618bbabd8a80dff3498c344105bf05b5d871047447920917561789691e4c9"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/12/23/irtcbsf-mal/",
+          "language": "ml",
+          "textHash": "261172cbb3ef5add41be03cb8ec13edafc935b382fbbf7e487e36d9cfe176c66"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-extension",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Strengthening Agricultural Extension",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/en/schemes/%20/2021/05/06/strengthening-agricultural-extension",
+          "language": "en",
+          "textHash": "0589dc8ce3c8b3f6265bedaead6502942138edca97e71fc015be48097ba24079"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/%E0%B4%95%E0%B4%BE%E0%B4%B0%E0%B5%8D%E2%80%8D%E0%B4%B7%E0%B4%BF%E0%B4%95-%E0%B4%B5%E0%B4%BF%E0%B4%9C%E0%B5%8D%E0%B4%9E%E0%B4%BE%E0%B4%A8-%E0%B4%B5%E0%B5%8D%E0%B4%AF%E0%B4%BE%E0%B4%AA%E0%B4%A8%E0%B4%82/",
+          "language": "ml",
+          "textHash": "0735491f18e6d42ce35dcef1501f10fe83e39c2a5aa48e16ef55a9f768bf0e31"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-farm-information",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Farm Information and Communication",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/06/farm-information-and-communication",
+          "language": "en",
+          "textHash": "6cc3261c2c358334a4cc8b6103ec05ea49afdb9416b407188c40003340506488"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/%e0%b4%95%e0%b4%be%e0%b4%b0%e0%b5%8d%e0%b4%b7%e0%b4%bf%e0%b4%95-%e0%b4%b5%e0%b4%bf%e0%b4%b5%e0%b4%b0%e0%b4%b5%e0%b5%81%e0%b4%82-%e0%b4%b5%e0%b4%bf%e0%b4%a8%e0%b4%bf%e0%b4%ae%e0%b4%af%e0%b4%b5/",
+          "language": "ml",
+          "textHash": "595092b88472be948c795934cf11e9795e64c5239969ff82e6fbb18c6e64dcbc"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-human-resources",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Human Resource Development",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/06/human-resource-development/%20",
+          "language": "en",
+          "textHash": "77b4d015b5ad6333213da8e3533616384e1817d0a9b7f4641e9fd42045cf6e79"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/schemes-mal/%20/2021/06/16/%E0%B4%AE%E0%B4%BE%E0%B4%A8%E0%B4%B5-%E0%B4%B6%E0%B5%87%E0%B4%B7%E0%B4%BF-%E0%B4%B5%E0%B4%BF%E0%B4%95%E0%B4%B8%E0%B4%A8%E0%B4%82/",
+          "language": "ml",
+          "textHash": "57eafb88dd86fd97ca94828ef9a83e6796674f67064655a87e16ee42d2f863ce"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-mechanization",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Support to Farm Mechanization",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/06/agro-service-centres-and-service-delivery",
+          "language": "en",
+          "textHash": "009ca3c36248acc69170004868fe06f66bd8e42ff0c9d9cb8687f13d64f6a656"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/%E0%B4%95%E0%B4%BE%E0%B4%B0%E0%B5%8D%E2%80%8D%E0%B4%B7%E0%B4%BF%E0%B4%95-%E0%B4%B8%E0%B5%87%E0%B4%B5%E0%B4%A8-%E0%B4%95%E0%B5%87%E0%B4%A8%E0%B5%8D%E0%B4%A6%E0%B5%8D%E0%B4%B0%E0%B4%99%E0%B5%8D%E0%B4%99/",
+          "language": "ml",
+          "textHash": "85fa8099a1a9e7daf5da148d0468df2510a9aaa347ee11e2f5db59acff1075ed"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-office-automation",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Office Automation & IT Infrastructure",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/07/office-automation/%20",
+          "language": "en",
+          "textHash": "934850f9e40eb6feb8734518d47a83738429ea0d3fb85fe2c033d4a7f92d448b"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/schemes-mal/%20/2021/06/16/%E0%B4%93%E0%B4%AB%E0%B5%80%E0%B4%B8%E0%B5%8D-%E0%B4%86%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8B%E0%B4%AE%E0%B5%87%E0%B4%B7%E0%B4%A8%E0%B5%81%E0%B4%82-%E0%B4%90-%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B4%BF/",
+          "language": "ml",
+          "textHash": "9c9e51bbaed24eba44f65bd9a930c74d0d7c56b09a26ed2b07756bfcd95312a5"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-ridf",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Infrastructure Development under RIDF",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/en/schemes/%20/2021/06/14/ridf",
+          "language": "en",
+          "textHash": "7da511d066097b8616ebf8b1ce96427108dac15166bb2841f45663921cc72598"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/schemes-mal/%20/2021/06/16/%E0%B4%97%E0%B5%8D%E0%B4%B0%E0%B4%BE%E0%B4%AE%E0%B5%80%E0%B4%A3-%E0%B4%85%E0%B4%9F%E0%B4%BF%E0%B4%B8%E0%B5%8D%E0%B4%A5%E0%B4%BE%E0%B4%A8-%E0%B4%B8%E0%B5%97%E0%B4%95%E0%B4%B0%E0%B5%8D%E0%B4%AF/",
+          "language": "ml",
+          "textHash": "dd1f6753528b08f9b84d2ea4613eb8918f4d13542c0aee766120d5176cad0775"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-kuttanad",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Development of Agriculture Sector in Kuttanad",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/07/development-kuttanad/",
+          "language": "en",
+          "textHash": "b10446e3da2d4c6b90fcf0f93be05c3205abfc97beb747190f774262c09c7f44"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/%E0%B4%95%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%A8%E0%B4%BE%E0%B4%9F%E0%B5%8D-%E0%B4%AE%E0%B5%87%E0%B4%96%E0%B4%B2%E0%B4%AF%E0%B4%BF%E0%B4%B2%E0%B5%86/",
+          "language": "ml",
+          "textHash": "b8f01467b45b09c57cc803e8ca0a577abeff53e6b72d0f9392a7b5ccdb7941d9"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-fruits-flowers",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Development of Fruits, Flowers and Medicinal Plants",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/05/fruits-flowers-and-medicinal-plants/",
+          "language": "en",
+          "textHash": "5f7729a9756bfb7f1e94b0c0c86fb0dbb5e5f8f2a3b2bdd6c8b8478b2375385d"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/schemes-mal/%20/2021/06/16/%E0%B4%AA%E0%B4%B4%E0%B4%B5%E0%B5%BC%E0%B4%97%E0%B5%8D%E0%B4%97%E0%B4%99%E0%B5%8D%E0%B4%99%E0%B5%BE-%E0%B4%AA%E0%B5%82%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%BE-%E0%B4%94%E0%B4%B7%E0%B4%A7%E0%B4%B8/",
+          "language": "ml",
+          "textHash": "0912f87cd4c6e64cb17715688680f0b0c95fc190f0ceba6f349e7a7c07e504ce"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-soil-root-health",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Soil and Root Health Management & Productivity Improvement",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/05/06/srhm-schemes/",
+          "language": "en",
+          "textHash": "1418c3d3874e5c9ec5b62405ea93f6cdfc3a518410e0fea0c61576c8e8ec288a"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/%E0%B4%AE%E0%B4%A3%E0%B5%8D%E0%B4%A3%E0%B4%BF%E0%B4%A8%E0%B5%8D%E0%B4%B1%E0%B5%87%E0%B4%AF%E0%B5%81%E0%B4%82-%E0%B4%B5%E0%B5%87%E0%B4%B0%E0%B4%BF%E0%B4%A8%E0%B5%8D%E0%B4%B1%E0%B5%87%E0%B4%AF%E0%B5%81/%20",
+          "language": "ml",
+          "textHash": "bbf62c04cad4a1d403fb534096131cd63611d93df9673137c84c7bb7ac27f37b"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-post-harvest",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Post-harvest Management & Value Addition",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/14/post-harvest-management-value-addition",
+          "language": "en",
+          "textHash": "4aedba2a22f8d735e733074e044b7c4d8fbb8303728c5d11ce566e730d1dacc1"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/%E0%B4%AE%E0%B5%82%E0%B4%B2%E0%B5%8D%E0%B4%AF-%E0%B4%B5%E0%B5%BC%E0%B4%A6%E0%B5%8D%E0%B4%A7%E0%B4%A8%E0%B4%B5%E0%B5%81%E0%B4%82-%E0%B4%B5%E0%B4%BF%E0%B4%B3%E0%B4%B5%E0%B5%86%E0%B4%9F%E0%B5%81%E0%B4%AA/",
+          "language": "ml",
+          "textHash": "104d524decd39abc4f3df17708a91a4b542110c760c759ea85f7edf5ea6f5886"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-warehousing",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Assistance to Kerala State Ware housing Corporation",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/en/2021/09/13/whc-share/",
+          "language": "en",
+          "textHash": "190d46392ec95327ecdcf2fe878ad932abec3fee343736277344000cc7170a8f"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/14/additional-assistance-for-construction-of-biogas-plants",
+          "language": "en",
+          "textHash": "7c50cb8ae3ea0b02c448f8610c66208b80e66bc7065d63b7b97aebf77eeb2e5f"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/12/22/whc-share-mal/",
+          "language": "ml",
+          "textHash": "6e7989f39867a7194aef7e2cc9daa5c81ec8411bd5bc99b26931fe0454c51b6d"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-natural-calamity-contingency",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Contingency Programme to meet Natural Calamities",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/en/2021/09/13/natural-calamity-scheme/",
+          "language": "en",
+          "textHash": "1ec422b04cff0fd439c7e35facef7333fad1a6a53d2501fd632046216ab8218d"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/12/23/natural-calamity-scheme-mal/",
+          "language": "ml",
+          "textHash": "83c5710c31223ebbc801810ef20128d013bff82fd61e4526f78ae7e617d17374"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/en/natural-calamity/",
+          "language": "ml",
+          "textHash": "57017b6d90dd9dfd5c18ae74bd82b1f2f5b2343f5b9dc42db8f85d61d2bde678"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-krishisamrudhi",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Krishisamrudhi Initiative",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/en/2021/05/07/agriculture-marketing/",
+          "language": "en",
+          "textHash": "42f218cceb0e952e85917e673e54d4e424cb48ed9f39785aebb8e8d66ca0c09a"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-kera",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "KERA",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/en/kera/",
+          "language": "en",
+          "textHash": "0792126017cc58e70ffef8239b57939bd944024f6b4afa91dd3ece89a63a9eac"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/en/2024/05/09/kerala-climate-resilient-agri-value-chain-modernization-project-kera/",
+          "language": "en",
+          "textHash": "98aa0414f65e5092a9c1cd9632a52e16096f56a79e8d9a21dedb4a72e5a029e9"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/12/22/base-price-scheme-mal/",
+          "language": "ml",
+          "textHash": "12f2e41261171f389dc15e261545c8c79a8fb276fa2984cfcded08e59ee680dd"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-marketing",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Agricultural Marketing Produce",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/en/2025/08/19/agricultural-marketing-produce/",
+          "language": "en",
+          "textHash": "f8d99d601cd44d5c49d7aaef99fa8dab0beeb7e3b2c144f6c20027b59514cc45"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/en/2021/09/13/base-price-scheme/",
+          "language": "en",
+          "textHash": "ed16e9396470050b920a0a8449cab56ca71a21cb124a4fb5193b1c6d24d4aa53"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2021/06/16/%E0%B4%B5%E0%B4%AF%E0%B4%A8%E0%B4%BE%E0%B4%9F%E0%B5%8D-%E0%B4%9C%E0%B4%BF%E0%B4%B2%E0%B5%8D%E0%B4%B2%E0%B4%AF%E0%B5%81%E0%B4%9F%E0%B5%86-%E0%B4%95%E0%B4%BE%E0%B4%B0%E0%B5%8D%E2%80%8D%E0%B4%B7%E0%B4%BF/",
+          "language": "ml",
+          "textHash": "2f00f83f6b031bb968953b3b9d5e0d2cfa596c054faa039e49e954510125ae1c"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-biogas",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "National Biogas Development Project",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/en/2021/09/14/national-biogas-development-project/",
+          "language": "en",
+          "textHash": "2ea96939fcf605e66b742a2f6653ea389bb3a257a62b5c9c86d7a5a293797e77"
+        },
+        {
+          "url": "https://keralaagriculture.gov.in/2023/08/16/national-biogas-dev-mal/",
+          "language": "ml",
+          "textHash": "25499b0b9d5f7151352ff865580e478e6204783b94dad1fea9bf08f22b4c0fd5"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-base-price",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "Kerala Farm Fresh Fruits and Vegetables",
+        "ml": ""
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/en/base-price/",
+          "language": "ml",
+          "textHash": "8b5106b2232e79a5fd035ab83f3d7a58382b45b22fb20e2df4b08abd049bc87d"
+        }
+      ]
+    },
+    {
+      "id": "agriculture-small-marginal-farmers-pension",
+      "sourceId": "agriculture",
+      "title": {
+        "en": "",
+        "ml": "ചെറുകിട നാമമാത്ര കർഷക പെൻഷൻ പദ്ധതി"
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "reviewedAt": "2026-11-30T13:15:26.017Z",
+      "collectionNote": {
+        "en": "Official source descriptions may contain historical plan-year amounts. Current rates and application availability have not been verified.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളിൽ മുൻ വർഷങ്ങളിലെ തുകകൾ ഉൾപ്പെട്ടേക്കാം. നിലവിലെ നിരക്കുകളും അപേക്ഷാ ലഭ്യതയും സ്ഥിരീകരിച്ചിട്ടില്ല."
+      },
+      "parts": [
+        {
+          "url": "https://keralaagriculture.gov.in/en/karshakapension/",
+          "language": "ml",
+          "textHash": "e901690638e0ffe16e669ac24facb56d6b86d1ccf1f03cbdddc87fa708568a35"
+        }
+      ]
+    },
+    {
+      "id": "sha-kasp",
+      "sourceId": "sha",
+      "title": {
+        "en": "Karunya Arogya Suraksha Padhathi (KASP)",
+        "ml": "കാരുണ്യ ആരോഗ്യ സുരക്ഷാ പദ്ധതി"
+      },
+      "categories": [
+        "health"
+      ],
+      "reviewedAt": "2026-11-30T13:28:04.766Z",
+      "collectionNote": {
+        "en": "Complete official descriptions and available scheme FAQs are retained. Some FAQ answers describe historical enrolment periods. Confirm current benefits and application availability with SHA.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളും ലഭ്യമായ പതിവു ചോദ്യോത്തരങ്ങളും പൂർണ്ണമായി നൽകിയിരിക്കുന്നു. ചില ഉത്തരങ്ങൾ മുൻകാല രജിസ്ട്രേഷൻ കാലയളവുകളെക്കുറിച്ചാണ്. നിലവിലെ ആനുകൂല്യങ്ങളും അപേക്ഷാ ലഭ്യതയും SHA-യുമായി സ്ഥിരീകരിക്കുക."
+      },
+      "parts": [
+        {
+          "url": "https://sha.kerala.gov.in/index.php?rest_route=/wp/v2/pages/110",
+          "language": "en",
+          "textHash": "adc54593752f2293dd0e23319b46e3dcafefd268ad436da5f04d4182c10e043a"
+        },
+        {
+          "url": "https://sha.kerala.gov.in/index.php?rest_route=/wp/v2/pages/271",
+          "language": "en",
+          "textHash": "d74430f86433b3de09f322725ecb899f654c915f9e1fce53627767f092826a75"
+        },
+        {
+          "url": "https://sha.kerala.gov.in/index.php?rest_route=/wp/v2/pages/742",
+          "language": "en",
+          "textHash": "71f91bd967780b27590ad634e3789341366c61908d52e3920a7a9353acd4ee0d"
+        },
+        {
+          "url": "https://sha.kerala.gov.in/index.php?rest_route=/wp/v2/pages/1077",
+          "language": "ml",
+          "textHash": "67ca03109e45a3c0a28cf96bcd15c0cbdb2b376baa917bfedcf06a22fd600555"
+        },
+        {
+          "url": "https://sha.kerala.gov.in/index.php?rest_route=/wp/v2/pages/1057",
+          "language": "ml",
+          "textHash": "8c1babfb5393ac1a14549817b8b923e64ffb7815bbdeea644726c49b000c4826"
+        },
+        {
+          "url": "https://sha.kerala.gov.in/index.php?rest_route=/wp/v2/pages/1129",
+          "language": "ml",
+          "textHash": "7bd845209df61f46608e9ed265c5e2264165e3e9f691b21b59858a7c72e69860"
+        }
+      ]
+    },
+    {
+      "id": "sha-sruthitharangam",
+      "sourceId": "sha",
+      "title": {
+        "en": "Sruthitharangam",
+        "ml": "ശ്രുതിതരംഗം"
+      },
+      "categories": [
+        "health"
+      ],
+      "reviewedAt": "2026-11-30T13:28:04.769Z",
+      "collectionNote": {
+        "en": "Complete official descriptions and available scheme FAQs are retained. Some FAQ answers describe historical enrolment periods. Confirm current benefits and application availability with SHA.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളും ലഭ്യമായ പതിവു ചോദ്യോത്തരങ്ങളും പൂർണ്ണമായി നൽകിയിരിക്കുന്നു. ചില ഉത്തരങ്ങൾ മുൻകാല രജിസ്ട്രേഷൻ കാലയളവുകളെക്കുറിച്ചാണ്. നിലവിലെ ആനുകൂല്യങ്ങളും അപേക്ഷാ ലഭ്യതയും SHA-യുമായി സ്ഥിരീകരിക്കുക."
+      },
+      "parts": [
+        {
+          "url": "https://sha.kerala.gov.in/index.php?rest_route=/wp/v2/pages/8716",
+          "language": "ml",
+          "textHash": "fdbf8fd3450fee7db75516de4cf88d50eaf8fcb870a65af1792fd6da55576264"
+        },
+        {
+          "url": "https://sha.kerala.gov.in/index.php?rest_route=/wp/v2/pages/8718",
+          "language": "ml",
+          "textHash": "745aa692d42d1cc2ff6db4d50dab2e43e0bb5b27deeed39d0ab5708363048b7e"
+        }
+      ]
+    },
+    {
+      "id": "sha-arogyakiranam",
+      "sourceId": "sha",
+      "title": {
+        "en": "Arogyakiranam",
+        "ml": "ആരോഗ്യകിരണം"
+      },
+      "categories": [
+        "health"
+      ],
+      "reviewedAt": "2026-11-30T13:28:04.771Z",
+      "collectionNote": {
+        "en": "Complete official descriptions and available scheme FAQs are retained. Some FAQ answers describe historical enrolment periods. Confirm current benefits and application availability with SHA.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളും ലഭ്യമായ പതിവു ചോദ്യോത്തരങ്ങളും പൂർണ്ണമായി നൽകിയിരിക്കുന്നു. ചില ഉത്തരങ്ങൾ മുൻകാല രജിസ്ട്രേഷൻ കാലയളവുകളെക്കുറിച്ചാണ്. നിലവിലെ ആനുകൂല്യങ്ങളും അപേക്ഷാ ലഭ്യതയും SHA-യുമായി സ്ഥിരീകരിക്കുക."
+      },
+      "parts": [
+        {
+          "url": "https://sha.kerala.gov.in/index.php?rest_route=/wp/v2/pages/8712",
+          "language": "en",
+          "textHash": "1512cb077103b2c69cca9a87c71daf6491ea96e28c1723efb8803da3a0c5877d"
+        },
+        {
+          "url": "https://sha.kerala.gov.in/index.php?rest_route=/wp/v2/pages/8713",
+          "language": "ml",
+          "textHash": "67365f8ad2418449b3546d025920971f530c96aa300a50a398db5d59a33966d3"
+        },
+        {
+          "url": "https://sha.kerala.gov.in/index.php?rest_route=/wp/v2/pages/5072",
+          "language": "ml",
+          "textHash": "3c80f6a4627ca28b73e2ff9c1732157fbca6e425282e58b7f33bedd033b09906"
+        }
+      ]
+    },
+    {
+      "id": "sha-kbf",
+      "sourceId": "sha",
+      "title": {
+        "en": "Karunya Benevolent Fund(KBF)",
+        "ml": ""
+      },
+      "categories": [
+        "health"
+      ],
+      "reviewedAt": "2026-11-30T13:28:04.772Z",
+      "collectionNote": {
+        "en": "Complete official descriptions and available scheme FAQs are retained. Some FAQ answers describe historical enrolment periods. Confirm current benefits and application availability with SHA.",
+        "ml": "ഔദ്യോഗിക വിവരണങ്ങളും ലഭ്യമായ പതിവു ചോദ്യോത്തരങ്ങളും പൂർണ്ണമായി നൽകിയിരിക്കുന്നു. ചില ഉത്തരങ്ങൾ മുൻകാല രജിസ്ട്രേഷൻ കാലയളവുകളെക്കുറിച്ചാണ്. നിലവിലെ ആനുകൂല്യങ്ങളും അപേക്ഷാ ലഭ്യതയും SHA-യുമായി സ്ഥിരീകരിക്കുക."
+      },
+      "parts": [
+        {
+          "url": "https://sha.kerala.gov.in/index.php?rest_route=/wp/v2/pages/2961",
+          "language": "en",
+          "textHash": "7bea65ddabfb9ee4f3d44f498111ef27e462a1da9d3dc5270d8da08d2f94eace"
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "sourceId": "agriculture",
+      "url": "https://keralaagriculture.gov.in/en/paddy-royalty/",
+      "reason": "BUDGET_OR_RESOURCE_LIST_ONLY_NO_SCHEME_DESCRIPTION"
+    },
+    {
+      "sourceId": "agriculture",
+      "url": "https://keralaagriculture.gov.in/en/aif-2/",
+      "reason": "BUDGET_OR_RESOURCE_LIST_ONLY_NO_SCHEME_DESCRIPTION"
+    },
+    {
+      "sourceId": "agriculture",
+      "url": "https://keralaagriculture.gov.in/2023/08/16/css-central-share-60-mal/",
+      "reason": "BUDGET_OR_RESOURCE_LIST_ONLY_NO_SCHEME_DESCRIPTION"
+    },
+    {
+      "sourceId": "agriculture",
+      "url": "https://keralaagriculture.gov.in/2021/09/14/css-state-share/",
+      "reason": "BUDGET_OR_RESOURCE_LIST_ONLY_NO_SCHEME_DESCRIPTION"
+    },
+    {
+      "sourceId": "agriculture",
+      "url": "https://keralaagriculture.gov.in/en/2023/08/16/css-state-share-eng/",
+      "reason": "BUDGET_OR_RESOURCE_LIST_ONLY_NO_SCHEME_DESCRIPTION"
+    },
+    {
+      "sourceId": "agriculture",
+      "url": "https://keralaagriculture.gov.in/en/2021/09/14/css-central-share/",
+      "reason": "BUDGET_OR_RESOURCE_LIST_ONLY_NO_SCHEME_DESCRIPTION"
+    },
+    {
+      "sourceId": "agriculture",
+      "url": "https://keralaagriculture.gov.in/2021/09/14/css-central-share/",
+      "reason": "BUDGET_OR_RESOURCE_LIST_ONLY_NO_SCHEME_DESCRIPTION"
+    },
+    {
+      "sourceId": "agriculture",
+      "url": "https://keralaagriculture.gov.in/paddy-royalty/",
+      "reason": "BUDGET_OR_RESOURCE_LIST_ONLY_NO_SCHEME_DESCRIPTION"
+    },
+    {
+      "sourceId": "sha",
+      "url": "https://sha.kerala.gov.in/?page_id=8720",
+      "reason": "EMPTY_SCHEME_BODY_NO_DESCRIPTION"
+    },
+    {
+      "sourceId": "sha",
+      "url": "https://sha.kerala.gov.in/?page_id=8723",
+      "reason": "EMPTY_SCHEME_BODY_NO_DESCRIPTION"
+    },
+    {
+      "sourceId": "sha",
+      "url": "https://sha.kerala.gov.in/?page_id=4419",
+      "reason": "EMPTY_SCHEME_BODY_NO_DESCRIPTION"
+    },
+    {
+      "sourceId": "sha",
+      "url": "https://sha.kerala.gov.in/?page_id=4460",
+      "reason": "EMPTY_SCHEME_BODY_NO_DESCRIPTION"
+    },
+    {
+      "sourceId": "sha",
+      "url": "https://sha.kerala.gov.in/?page_id=5053",
+      "reason": "DUPLICATE_MALAYALAM_AROGYAKIRANAM_FAQ_MIRROR"
+    }
+  ]
+}

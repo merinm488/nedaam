@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 2,
+  "runId": "not-yet-refreshed",
+  "generatedAt": null,
+  "schemes": [],
+  "sources": [
+    {
+      "id": "pension",
+      "name": "Sevana Pension",
+      "url": "https://welfarepension.lsgkerala.gov.in/index.aspx",
+      "status": "not_checked",
+      "lastAttemptedAt": null,
+      "lastCheckedAt": null,
+      "message": ""
+    }
+  ],
+  "pendingCount": 0
+}

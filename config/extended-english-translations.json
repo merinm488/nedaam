@@ -1,0 +1,3662 @@
+{
+  "version": 1,
+  "method": "AI-assisted translation",
+  "sourceLanguage": "ml",
+  "targetLanguage": "en",
+  "schemes": {
+    "suneethi-74b2cbd2980a08cfa46f94ec": {
+      "sourceHash": "1ea50500db3c0afe9939396151f417de331db9f59b2d7ef46cfbba9592bd5c64",
+      "title": "Vidyakiranam",
+      "summary": "Vidyakiranam - Educational financial assistance for children whose parents (both or either parent) have a disability.",
+      "text": "Vidyakiranam - Educational financial assistance for children whose parents (both or either parent) have a disability.\n(a) Classes 1 to 5 - Scholarship rate: Rs 300/-\n(b) Classes 6 to 10 - Scholarship rate: Rs 500/-\n(c) +1, +2, ITI and other equivalent courses - Scholarship rate: Rs 750/-\n(d) Degree, PG, polytechnic and equivalent training courses, and professional courses - Scholarship rate: Rs 1000/-\nGuidelines:\n(1) Children of parents with disabilities (both or either parent) in the BPL category are eligible for this scholarship.\n(2) The mother or father must have a disability of 40 per cent or more.\n(3) Submit the prescribed application with a copy of the BPL ration card / the Village Officer's income certificate as income proof, and a copy of the Medical Board certificate / an attested copy of the disability identity card as proof of disability.\n(4) Scholarships are allowed for a maximum of 10 months for all classes.\n(5) A scholarship is allowed only once for a class.\n(6) Those receiving educational assistance under other schemes are not eligible for this scholarship.\n(7) Regardless of the date of admission, the full amount for the academic year (10 months) may be sanctioned.\n(8) Scholarships may also be sanctioned to students admitted to degree courses under the merit quota in private/self-financing/autonomous institutions.\n(9) Assistance may be sanctioned to all children of parents with disabilities who are studying.\nCertificate from the head of the institution",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 117
+        },
+        {
+          "kind": "p",
+          "start": 118,
+          "end": 165
+        },
+        {
+          "kind": "p",
+          "start": 166,
+          "end": 214
+        },
+        {
+          "kind": "p",
+          "start": 215,
+          "end": 288
+        },
+        {
+          "kind": "p",
+          "start": 289,
+          "end": 404
+        },
+        {
+          "kind": "p",
+          "start": 405,
+          "end": 416
+        },
+        {
+          "kind": "p",
+          "start": 417,
+          "end": 537
+        },
+        {
+          "kind": "p",
+          "start": 538,
+          "end": 609
+        },
+        {
+          "kind": "p",
+          "start": 610,
+          "end": 861
+        },
+        {
+          "kind": "p",
+          "start": 862,
+          "end": 934
+        },
+        {
+          "kind": "p",
+          "start": 935,
+          "end": 986
+        },
+        {
+          "kind": "p",
+          "start": 987,
+          "end": 1088
+        },
+        {
+          "kind": "p",
+          "start": 1089,
+          "end": 1198
+        },
+        {
+          "kind": "p",
+          "start": 1199,
+          "end": 1350
+        },
+        {
+          "kind": "p",
+          "start": 1351,
+          "end": 1446
+        },
+        {
+          "kind": "p",
+          "start": 1447,
+          "end": 1491
+        }
+      ]
+    },
+    "suneethi-8b9f5bde13905a2a4dc18505": {
+      "sourceHash": "95ff0bc68d53a4639a20364fe916e724243d9e591ffef5e765e3ac3b70a5b76e",
+      "title": "Vidyajyothi",
+      "summary": "Vidyajyothi - Financial assistance for students with disabilities to purchase study materials and uniforms.",
+      "text": "Vidyajyothi - Financial assistance for students with disabilities to purchase study materials and uniforms.\na. Classes 9 to 10 -- Study materials: Rs 1000 (50 children in a district) -- Uniform: Rs 1500 (certificate from the head of the institution; 50 children in a district).\nb. Plus one, Plus two, ITI, polytechnic, VHSC -- Study materials: Rs 2000 (50 children in a district) -- Uniform: Rs 1500 (50 children in a district).\nc. Degree, diploma, professional courses -- Study materials: Rs 3000 (30 children in a district).\nd. Postgraduation -- Study materials: Rs 3000 (30 children in a district).\nEligibility criteria:\n(1) The applicant must study in a government/aided/autonomous/recognised non-government school.\n(2) Submit an attested copy of the Medical Board certificate confirming disability of 40% or more.\n(3) No income limit applies to assistance under this scheme.\n(4) The head of the institution where the student studies must certify the application.\n(5) BPL students must be given priority.\n(6) Uniform assistance is allowed only once per student in a category.\n(7) Income must not exceed Rs 1 lakh.\nCertificate from the head of the institution",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 107
+        },
+        {
+          "kind": "p",
+          "start": 108,
+          "end": 277
+        },
+        {
+          "kind": "p",
+          "start": 278,
+          "end": 428
+        },
+        {
+          "kind": "p",
+          "start": 429,
+          "end": 526
+        },
+        {
+          "kind": "p",
+          "start": 527,
+          "end": 601
+        },
+        {
+          "kind": "p",
+          "start": 602,
+          "end": 623
+        },
+        {
+          "kind": "p",
+          "start": 624,
+          "end": 719
+        },
+        {
+          "kind": "p",
+          "start": 720,
+          "end": 818
+        },
+        {
+          "kind": "p",
+          "start": 819,
+          "end": 879
+        },
+        {
+          "kind": "p",
+          "start": 880,
+          "end": 967
+        },
+        {
+          "kind": "p",
+          "start": 968,
+          "end": 1008
+        },
+        {
+          "kind": "p",
+          "start": 1009,
+          "end": 1079
+        },
+        {
+          "kind": "p",
+          "start": 1080,
+          "end": 1117
+        },
+        {
+          "kind": "p",
+          "start": 1118,
+          "end": 1162
+        }
+      ]
+    },
+    "suneethi-b54533b621ba36aa3137688f": {
+      "sourceHash": "fb5113f9f3a25f375674127cc53e018b3721c1ff900ce8b34060516d27016fe1",
+      "title": "Scholarship for Students with Disabilities",
+      "summary": "Scholarship for children with disabilities - A scholarship for children with disabilities studying in schools/colleges from first standard through PG/professional courses.",
+      "text": "Scholarship for children with disabilities - A scholarship for children with disabilities studying in schools/colleges from first standard through PG/professional courses.\n(1) The applicant's annual family income: Rs 36,000/-;\n(2) Submit the application to the District Social Justice Officer through the head of the educational institution.\nSerial no.\nCategory\nDay scholars\nHostel students\nReader's Allowance\n1\nClasses 1 to 4\n300\n----\n200\n2\nClasses 5 to 10\n500\n----\n200\n3\n+1, +2, IT and equivalent courses\n750\n1000\n300\n4\nDegree, polytechnic and equivalent courses\n1000\n1500\n400\n5\nPG and professional courses\n1000\n1500\n400\nStudents with disabilities who obtained at least 40% marks in the previous year may apply.\nCertificate from the head of the institution\nCertificate for reader's allowance",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 171
+        },
+        {
+          "kind": "p",
+          "start": 172,
+          "end": 226
+        },
+        {
+          "kind": "p",
+          "start": 227,
+          "end": 341
+        },
+        {
+          "kind": "p",
+          "start": 342,
+          "end": 352
+        },
+        {
+          "kind": "p",
+          "start": 353,
+          "end": 361
+        },
+        {
+          "kind": "p",
+          "start": 362,
+          "end": 374
+        },
+        {
+          "kind": "p",
+          "start": 375,
+          "end": 390
+        },
+        {
+          "kind": "p",
+          "start": 391,
+          "end": 409
+        },
+        {
+          "kind": "p",
+          "start": 410,
+          "end": 411
+        },
+        {
+          "kind": "p",
+          "start": 412,
+          "end": 426
+        },
+        {
+          "kind": "p",
+          "start": 427,
+          "end": 430
+        },
+        {
+          "kind": "p",
+          "start": 431,
+          "end": 435
+        },
+        {
+          "kind": "p",
+          "start": 436,
+          "end": 439
+        },
+        {
+          "kind": "p",
+          "start": 440,
+          "end": 441
+        },
+        {
+          "kind": "p",
+          "start": 442,
+          "end": 457
+        },
+        {
+          "kind": "p",
+          "start": 458,
+          "end": 461
+        },
+        {
+          "kind": "p",
+          "start": 462,
+          "end": 466
+        },
+        {
+          "kind": "p",
+          "start": 467,
+          "end": 470
+        },
+        {
+          "kind": "p",
+          "start": 471,
+          "end": 472
+        },
+        {
+          "kind": "p",
+          "start": 473,
+          "end": 506
+        },
+        {
+          "kind": "p",
+          "start": 507,
+          "end": 510
+        },
+        {
+          "kind": "p",
+          "start": 511,
+          "end": 515
+        },
+        {
+          "kind": "p",
+          "start": 516,
+          "end": 519
+        },
+        {
+          "kind": "p",
+          "start": 520,
+          "end": 521
+        },
+        {
+          "kind": "p",
+          "start": 522,
+          "end": 564
+        },
+        {
+          "kind": "p",
+          "start": 565,
+          "end": 569
+        },
+        {
+          "kind": "p",
+          "start": 570,
+          "end": 574
+        },
+        {
+          "kind": "p",
+          "start": 575,
+          "end": 578
+        },
+        {
+          "kind": "p",
+          "start": 579,
+          "end": 580
+        },
+        {
+          "kind": "p",
+          "start": 581,
+          "end": 608
+        },
+        {
+          "kind": "p",
+          "start": 609,
+          "end": 613
+        },
+        {
+          "kind": "p",
+          "start": 614,
+          "end": 618
+        },
+        {
+          "kind": "p",
+          "start": 619,
+          "end": 622
+        },
+        {
+          "kind": "p",
+          "start": 623,
+          "end": 713
+        },
+        {
+          "kind": "p",
+          "start": 714,
+          "end": 758
+        },
+        {
+          "kind": "p",
+          "start": 759,
+          "end": 793
+        }
+      ]
+    },
+    "suneethi-f8c50d47f85339a715ff4445": {
+      "sourceHash": "49856f882486cbf0c89292691078c454cb86c239d01d2cc3a0224ad36d9f613e",
+      "title": "Distance Education Scholarship",
+      "summary": "Distance Education Scholarship - A scheme for students with disabilities pursuing degree and postgraduate studies through open university programmes or private registration.",
+      "text": "Distance Education Scholarship - A scheme for students with disabilities pursuing degree and postgraduate studies through open university programmes or private registration.\nCriteria:\n(1) Persons with disabilities registered for degree-level or higher studies at universities within Kerala through open university or private registration may apply.\n(2) Annual income must not exceed Rs 1,00,000/-.\n(3) Assistance is allowed only for the duration of the relevant course.\n(4) Scholarships are provided for undergraduate and postgraduate courses.\n(5) The scholarship covers the amount required for registration fees, course fees, examination fees, books and study materials. The maximum is fixed at Rs 1 0 ,0 0 0/-.\nConditions for sanctioning assistance:\n* A student can receive assistance for only one course.\n* Those receiving financial assistance under any other Central or State government scheme are not eligible for assistance under this scheme.\nContinuation of the scholarship during the course depends on an assessment of the student's academic progress. Discontinuing the course ends eligibility for assistance. If there are more applicants, priority is based on qualifying marks.\n(*) Persons with disabilities registered for degree-level or higher studies through distance or online learning at universities in India or abroad may apply.\n(*) Annual income must not exceed Rs 1 lakh.\n(*) Assistance is allowed only for the duration of the relevant course.\n(*) Apply within 6 months of admission.\n(*) Associated expenses, including examination fees, may be sanctioned in advance according to the university-approved brochure/prospectus. Upload the course fee structure with the application.\nHow to apply:\nSubmit the prescribed scholarship application to the relevant Child Development Project Officer. The officer must investigate the application, verify the documents and, if the scholarship can be sanctioned, recommend and forward it to the District Social Justice Officer.\nSupporting documents:\n1. Documents showing registration with the university.\n2. Bills/receipts for registration fees, course/tuition fees, books and study materials, countersigned by the Child Development Project Officer.\n3. Medical Board certificate / identity card as proof of disability.\n4. Certificate from the revenue authorities as proof of income.\n5. Applicants from the second year onwards must provide proof of having appeared for the previous year's examination. Apply within 3 months of registering for the course.\nCertificate from the head of the institution",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 173
+        },
+        {
+          "kind": "p",
+          "start": 174,
+          "end": 183
+        },
+        {
+          "kind": "p",
+          "start": 184,
+          "end": 348
+        },
+        {
+          "kind": "p",
+          "start": 349,
+          "end": 397
+        },
+        {
+          "kind": "p",
+          "start": 398,
+          "end": 469
+        },
+        {
+          "kind": "p",
+          "start": 470,
+          "end": 543
+        },
+        {
+          "kind": "p",
+          "start": 544,
+          "end": 712
+        },
+        {
+          "kind": "p",
+          "start": 713,
+          "end": 751
+        },
+        {
+          "kind": "p",
+          "start": 752,
+          "end": 807
+        },
+        {
+          "kind": "p",
+          "start": 808,
+          "end": 948
+        },
+        {
+          "kind": "p",
+          "start": 949,
+          "end": 1186
+        },
+        {
+          "kind": "p",
+          "start": 1187,
+          "end": 1344
+        },
+        {
+          "kind": "p",
+          "start": 1345,
+          "end": 1389
+        },
+        {
+          "kind": "p",
+          "start": 1390,
+          "end": 1461
+        },
+        {
+          "kind": "p",
+          "start": 1462,
+          "end": 1501
+        },
+        {
+          "kind": "p",
+          "start": 1502,
+          "end": 1695
+        },
+        {
+          "kind": "p",
+          "start": 1696,
+          "end": 1709
+        },
+        {
+          "kind": "p",
+          "start": 1710,
+          "end": 1981
+        },
+        {
+          "kind": "p",
+          "start": 1982,
+          "end": 2003
+        },
+        {
+          "kind": "p",
+          "start": 2004,
+          "end": 2058
+        },
+        {
+          "kind": "p",
+          "start": 2059,
+          "end": 2203
+        },
+        {
+          "kind": "p",
+          "start": 2204,
+          "end": 2272
+        },
+        {
+          "kind": "p",
+          "start": 2273,
+          "end": 2336
+        },
+        {
+          "kind": "p",
+          "start": 2337,
+          "end": 2507
+        },
+        {
+          "kind": "p",
+          "start": 2508,
+          "end": 2552
+        }
+      ]
+    },
+    "suneethi-8b24368c448a5c04b1df130a": {
+      "sourceHash": "88f9dd672fb07957d093658a60b5b6e5dc6950826ab82d004526f37f8752bb2a",
+      "title": "Vijayamritham",
+      "summary": "Vijayamritham - Cash awards to encourage students with disabilities who achieve high results in degree/equivalent courses or PG/professional courses.",
+      "text": "Vijayamritham - Cash awards to encourage students with disabilities who achieve high results in degree/equivalent courses or PG/professional courses.\nScheme criteria:\n1. Applicants must have passed from government / government-recognised educational institutions, colleges or other recognised institutions (parallel colleges, distance education).\n2. Only those who passed from educational institutions within Kerala should apply under the scheme.\n3. Submit copies of the qualifying certificate (with mark list), Aadhaar card and Medical Board certificate attested by a gazetted officer, along with a copy of the bank passbook.\n4. The applicant must have passed the examinations at the first opportunity.\n5. Where several applicants have the same qualification, priority is given to those with a higher degree of disability.\n6. The applicant must have 40 % disability.\n7. Applicants must have passed a government-approved course at a university/recognised institution in India, directly or through a parallel college/distance education.\n8. Persons with disabilities who obtained 60% or more in arts subjects or 80% or more in science subjects in degree/equivalent courses, or 60% or more at PG/equivalent professional-course level, may apply.",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 149
+        },
+        {
+          "kind": "p",
+          "start": 150,
+          "end": 166
+        },
+        {
+          "kind": "p",
+          "start": 167,
+          "end": 346
+        },
+        {
+          "kind": "p",
+          "start": 347,
+          "end": 446
+        },
+        {
+          "kind": "p",
+          "start": 447,
+          "end": 626
+        },
+        {
+          "kind": "p",
+          "start": 627,
+          "end": 703
+        },
+        {
+          "kind": "p",
+          "start": 704,
+          "end": 823
+        },
+        {
+          "kind": "p",
+          "start": 824,
+          "end": 867
+        },
+        {
+          "kind": "p",
+          "start": 868,
+          "end": 1035
+        },
+        {
+          "kind": "p",
+          "start": 1036,
+          "end": 1241
+        }
+      ]
+    },
+    "suneethi-0d94778097bb6fe004895568": {
+      "sourceHash": "9835918a6ee2c1082a71d48099772f099bca20f1ab5e9b0a8b7643b8f070fcf3",
+      "title": "Parinayam I",
+      "summary": "Parinayam - Marriage assistance for daughters of parents with disabilities.",
+      "text": "Parinayam - Marriage assistance for daughters of parents with disabilities.\nCriteria for determining eligibility:\na) The total income of the applicant with a disability and their family from all sources must not exceed Rs 1 ,0 0 ,0 0 0/-.\nb) Assistance may be sought for the marriages of 2 daughters. Apply for the second child's assistance only at least 3 years after the first assistance was sanctioned. Authority to relax the 3-year interval rests with the Social Welfare Directorate.\nc) The girl whose marriage is proposed must have completed 18 years of age on the date of applying for assistance.\nd) If a girl has already received assistance under these conditions and subsequently needs to dissolve the marriage under the applicable law and remarry, assistance may also be provided for that second marriage. Annual family income must then include any compensation or maintenance received from the former husband.\ne) If the applicant with a disability dies before the daughter's marriage, assistance may be paid against security to the eldest family member or another family member responsible for arranging the marriage. If there are no other family members, assistance may be paid against appropriate security to those who come forward to arrange the marriage. The girl's consent letter is also required.\nf) If the applicant with a disability dies after the daughter's marriage but before receiving assistance, assistance may be paid against appropriate security to the eldest family member or the member/person who arranged the marriage. In such cases, the married daughter must certify that the family member/person is responsible for receiving the assistance.\nHow to apply:\n(1) Persons with disabilities requiring assistance under the scheme must apply to the District Social Justice Officer using the application form attached to these conditions.\n(2) Apply at least one month before the scheduled marriage date.\nClarification: If the bride belongs to the Muslim community, the date of the wedding held after the religious ceremony of Nikah is used to determine the application period.\nAffidavit of the prospective bridegroom",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 75
+        },
+        {
+          "kind": "p",
+          "start": 76,
+          "end": 113
+        },
+        {
+          "kind": "p",
+          "start": 114,
+          "end": 238
+        },
+        {
+          "kind": "p",
+          "start": 239,
+          "end": 487
+        },
+        {
+          "kind": "p",
+          "start": 488,
+          "end": 602
+        },
+        {
+          "kind": "p",
+          "start": 603,
+          "end": 919
+        },
+        {
+          "kind": "p",
+          "start": 920,
+          "end": 1312
+        },
+        {
+          "kind": "p",
+          "start": 1313,
+          "end": 1670
+        },
+        {
+          "kind": "p",
+          "start": 1671,
+          "end": 1684
+        },
+        {
+          "kind": "p",
+          "start": 1685,
+          "end": 1859
+        },
+        {
+          "kind": "p",
+          "start": 1860,
+          "end": 1924
+        },
+        {
+          "kind": "p",
+          "start": 1925,
+          "end": 2097
+        },
+        {
+          "kind": "p",
+          "start": 2098,
+          "end": 2137
+        }
+      ]
+    },
+    "suneethi-5c45bed906cad9820352d76f": {
+      "sourceHash": "6358a33a9553297327b1242659f548d4062443fc8d8afac0d015bc4ef1c7b6f8",
+      "title": "Parinayam II",
+      "summary": "Parinayam - Marriage assistance for girls with disabilities.",
+      "text": "Parinayam - Marriage assistance for girls with disabilities.\nCriteria for determining eligibility\na) The total income of the applicant with a disability and their family from all sources must not exceed Rs 1 ,0 0 ,0 0 0/-.\nb) The girl whose marriage is proposed must have completed 18 years of age on the date of applying for assistance.\nc) If a girl has already received assistance under these conditions and subsequently needs to dissolve the marriage under the applicable law and remarry, assistance may also be provided for that second marriage. Annual family income must then include any compensation or maintenance received from the former husband.\nd) If the applicant with a disability dies before the daughter's marriage, assistance may be paid against security to the eldest family member or another family member responsible for arranging the marriage. If there are no other family members, assistance may be paid against appropriate security to those who come forward to arrange the marriage. The girl's consent letter is also required.\ne) If the applicant with a disability dies after the daughter's marriage but before receiving assistance, assistance may be paid against appropriate security to the eldest family member or the member/person who arranged the marriage. In such cases, the married daughter must certify that the family member/person is responsible for receiving the assistance.\nHow to apply:\n(1) Persons with disabilities requiring assistance under the scheme must apply to the District Social Justice Officer using the application form attached to these conditions.\n(2) Apply at least one month before the scheduled marriage date.\nClarification: If the bride belongs to the Muslim community, the date of the wedding held after the religious ceremony of Nikah is used to determine the application period.\nAffidavit of the prospective bridegroom",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 60
+        },
+        {
+          "kind": "p",
+          "start": 61,
+          "end": 97
+        },
+        {
+          "kind": "p",
+          "start": 98,
+          "end": 222
+        },
+        {
+          "kind": "p",
+          "start": 223,
+          "end": 337
+        },
+        {
+          "kind": "p",
+          "start": 338,
+          "end": 654
+        },
+        {
+          "kind": "p",
+          "start": 655,
+          "end": 1047
+        },
+        {
+          "kind": "p",
+          "start": 1048,
+          "end": 1405
+        },
+        {
+          "kind": "p",
+          "start": 1406,
+          "end": 1419
+        },
+        {
+          "kind": "p",
+          "start": 1420,
+          "end": 1594
+        },
+        {
+          "kind": "p",
+          "start": 1595,
+          "end": 1659
+        },
+        {
+          "kind": "p",
+          "start": 1660,
+          "end": 1832
+        },
+        {
+          "kind": "p",
+          "start": 1833,
+          "end": 1872
+        }
+      ]
+    },
+    "suneethi-7c54b4e8df873dc632f3c9a2": {
+      "sourceHash": "0b56734c5c277bb01dbf9269ea6cc2731c649432a5956a236c498e325ffaa1cc",
+      "title": "Niramaya",
+      "summary": "Niramaya - Health insurance for persons with disabilities such as autism, cerebral palsy, intellectual disability and multiple disabilities.",
+      "text": "Niramaya - Health insurance for persons with disabilities such as autism, cerebral palsy, intellectual disability and multiple disabilities.\nA scheme providing health insurance to persons with disabilities in the state. Niramaya Insurance is a major scheme implemented through organisations registered under the National Trust Act. It provides annual treatment expenses up to Rs 1 lakh. To join, the BPL category must pay a premium of Rs 250 and the APL category Rs 500. In Kerala, the State Government pays this premium through the State Nodal Agency Centre. The scheme period runs from April 1 to March 31 each year.\nThe policy must be renewed every year. The renewal premium is Rs 50 for the BPL category and Rs 250 for the APL category. The State Government also pays this amount in Kerala. The National Trust provides places for one lakh members nationwide under Niramaya. Kerala ranks first with 49,685 members enrolled.\nClaim form renewal",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 140
+        },
+        {
+          "kind": "p",
+          "start": 141,
+          "end": 618
+        },
+        {
+          "kind": "p",
+          "start": 619,
+          "end": 926
+        },
+        {
+          "kind": "p",
+          "start": 927,
+          "end": 945
+        }
+      ]
+    },
+    "suneethi-45c2e595c20da9db3280b17e": {
+      "sourceHash": "ca43af33c175c7bbd050ffa7f8d9a51b264f7764ac4689351b2ab8e82e94956c",
+      "title": "Financial Assistance for Advocates with Visual Disabilities",
+      "summary": "Scheme for advocates with visual disabilities - Reader's allowance for advocates with visual disabilities.",
+      "text": "Scheme for advocates with visual disabilities - Reader's allowance for advocates with visual disabilities.\na. Applicants must reside in Kerala.\nb. Applicants must practise in courts in the state.\nc. Annual family income must not exceed Rs 1,00,000/-.\nd. The person acting as the advocate's reading assistant must have passed at least the SSLC examination.\nDocuments applicants must submit:\n1. A medical certificate from an eye specialist confirming the visual disability.\n2. Copies of certificates proving the educational and professional qualifications of the applicant and the reading assistant, attested by a gazetted officer in a government office.\n3. Original income certificate from the Village Officer at the place of permanent residence or place of birth.\n4. A certificate from the presiding officer confirming that the applicant practises as an advocate in the court and has appointed a reading assistant.\nMedical certificate\nCertificate to be issued by the court's presiding officer",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 106
+        },
+        {
+          "kind": "p",
+          "start": 107,
+          "end": 143
+        },
+        {
+          "kind": "p",
+          "start": 144,
+          "end": 195
+        },
+        {
+          "kind": "p",
+          "start": 196,
+          "end": 250
+        },
+        {
+          "kind": "p",
+          "start": 251,
+          "end": 355
+        },
+        {
+          "kind": "p",
+          "start": 356,
+          "end": 389
+        },
+        {
+          "kind": "p",
+          "start": 390,
+          "end": 471
+        },
+        {
+          "kind": "p",
+          "start": 472,
+          "end": 652
+        },
+        {
+          "kind": "p",
+          "start": 653,
+          "end": 763
+        },
+        {
+          "kind": "p",
+          "start": 764,
+          "end": 914
+        },
+        {
+          "kind": "p",
+          "start": 915,
+          "end": 934
+        },
+        {
+          "kind": "p",
+          "start": 935,
+          "end": 992
+        }
+      ]
+    },
+    "suneethi-6ad2ebd94abc12e627016ae3": {
+      "sourceHash": "5ebff77406c1082c80e6a715d4311faec81033931d4299c45c14d7aec26081a9",
+      "title": "Assistive Devices for Persons with Disabilities",
+      "summary": "Assistive equipment distribution scheme - Provision of assistive devices to persons with disabilities.",
+      "text": "Assistive equipment distribution scheme - Provision of assistive devices to persons with disabilities.\nApplicant eligibility\n(a) Disability must be 40% or more.\n(b) The maximum annual family income of the person with a disability is fixed at Rs 1 lakh.\n(c) Those who have already received assistive equipment through other government/non-government institutions or agencies are not eligible to apply.\n(d) The Medical Board must certify that applicants are capable of using the requested assistive equipment.",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 102
+        },
+        {
+          "kind": "p",
+          "start": 103,
+          "end": 124
+        },
+        {
+          "kind": "p",
+          "start": 125,
+          "end": 160
+        },
+        {
+          "kind": "p",
+          "start": 161,
+          "end": 252
+        },
+        {
+          "kind": "p",
+          "start": 253,
+          "end": 400
+        },
+        {
+          "kind": "p",
+          "start": 401,
+          "end": 507
+        }
+      ]
+    },
+    "suneethi-5b90aa5f4015edc3f1cf6345": {
+      "sourceHash": "3962e0dae6b013bcbc1fd5a97a1cffc5e6bfecde531fd94fceca330e867eb5c9",
+      "title": "Disability Relief Fund",
+      "summary": "Disability Relief Fund - Financial assistance for treatment from the Disability Relief Fund.",
+      "text": "Disability Relief Fund - Financial assistance for treatment from the Disability Relief Fund.\nApplicants must have the disabilities described below:\n1. Blindness.\n2. Deafness / deafness with inability to speak.\n3. Orthopaedic disability.\n4. Intellectual disability.\n5. Persons below the poverty line with disability of 40 per cent or more.\nDocuments to submit with the application:\n1. Original certificate from the Village Officer showing annual family income.\n2. Only those with annual family income below Rs 20 ,000/- in rural areas or Rs 22 , 375/- in urban areas are eligible for assistance.\n3. Original doctor's certificate confirming the need for treatment.\n4. Copy of the disability certificate.\n5. Copy of the ration card.\n6. Copy of Aadhaar / election identity card.\n7. Disability certificate.\nOther details:\n(a) Amount of assistance requested.\n(b) Need for emergency assistance.\n(c) Whether assistance was previously received from the relief fund (if so, give details). (d) Details of any other financial assistance received.",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 92
+        },
+        {
+          "kind": "p",
+          "start": 93,
+          "end": 147
+        },
+        {
+          "kind": "p",
+          "start": 148,
+          "end": 161
+        },
+        {
+          "kind": "p",
+          "start": 162,
+          "end": 209
+        },
+        {
+          "kind": "p",
+          "start": 210,
+          "end": 236
+        },
+        {
+          "kind": "p",
+          "start": 237,
+          "end": 264
+        },
+        {
+          "kind": "p",
+          "start": 265,
+          "end": 338
+        },
+        {
+          "kind": "p",
+          "start": 339,
+          "end": 380
+        },
+        {
+          "kind": "p",
+          "start": 381,
+          "end": 459
+        },
+        {
+          "kind": "p",
+          "start": 460,
+          "end": 594
+        },
+        {
+          "kind": "p",
+          "start": 595,
+          "end": 662
+        },
+        {
+          "kind": "p",
+          "start": 663,
+          "end": 701
+        },
+        {
+          "kind": "p",
+          "start": 702,
+          "end": 729
+        },
+        {
+          "kind": "p",
+          "start": 730,
+          "end": 774
+        },
+        {
+          "kind": "p",
+          "start": 775,
+          "end": 801
+        },
+        {
+          "kind": "p",
+          "start": 802,
+          "end": 816
+        },
+        {
+          "kind": "p",
+          "start": 817,
+          "end": 852
+        },
+        {
+          "kind": "p",
+          "start": 853,
+          "end": 887
+        },
+        {
+          "kind": "p",
+          "start": 888,
+          "end": 1034
+        }
+      ]
+    },
+    "suneethi-6d78f5fea7185687553cc553": {
+      "sourceHash": "bcbe0a2f66de1f4bf39697e749ec6199b4adaf534d6a2d34fcf57a18e569a2e4",
+      "title": "Mathrujyothi Scheme",
+      "summary": "Mathrujyothi Scheme - Financial assistance for mothers with disabilities to care for their babies after childbirth.",
+      "text": "Mathrujyothi Scheme - Financial assistance for mothers with disabilities to care for their babies after childbirth.\nSerial no. / Type of disability / Disability percentage\n1 Blindness 60%\n2 Intellectual disability 60%\n3 Cerebral palsy 60%\n4 Locomotor disability 60%\n5 Muscular dystrophy 50%\n6 Mental illness 60%\n7 Multiple disabilities: deafblind persons - first priority; persons with different types of intellectual disabilities - second priority; persons with other multiple disabilities - third priority. 50%\n8 Acid attack survivors 60%\n9 Autism spectrum disorder 50%\n10 Low vision 60%\n11 Deaf and hard of hearing 60%\n12 Chronic neurological conditions 60%\n13 Persons cured of leprosy 60%\n14 Multiple sclerosis 60%\n15 Parkinson's disease 60%\n16 Haemophilia 60%\n17 Thalassaemia 60%\n18 Sickle cell disease 60%\n19 Speech and language disability 60%\n20 Dwarfism 60%\n21 Specific learning disabilities 60%\n(*) Mothers with disability of 60% or more may apply for assistance.\n(*) The beneficiary's annual income must not exceed Rs 1 lakh.\nDocuments to submit with the application:\n(a) Copy of the Medical Board certificate.\n(b) Discharge certificate from the hospital.\n(c) Income certificate (copy of the card if BPL).\n(d) Relevant page of the passbook.\n(e) Copy of the life certificate.\n(f) A paediatrician's/gynaecologist's certificate stating that an assistant is needed to care for the child.\nCopy of the life certificate\nCopy of the medical certificate",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 115
+        },
+        {
+          "kind": "p",
+          "start": 116,
+          "end": 171
+        },
+        {
+          "kind": "p",
+          "start": 172,
+          "end": 187
+        },
+        {
+          "kind": "p",
+          "start": 188,
+          "end": 217
+        },
+        {
+          "kind": "p",
+          "start": 218,
+          "end": 238
+        },
+        {
+          "kind": "p",
+          "start": 239,
+          "end": 265
+        },
+        {
+          "kind": "p",
+          "start": 266,
+          "end": 290
+        },
+        {
+          "kind": "p",
+          "start": 291,
+          "end": 311
+        },
+        {
+          "kind": "p",
+          "start": 312,
+          "end": 512
+        },
+        {
+          "kind": "p",
+          "start": 513,
+          "end": 540
+        },
+        {
+          "kind": "p",
+          "start": 541,
+          "end": 571
+        },
+        {
+          "kind": "p",
+          "start": 572,
+          "end": 589
+        },
+        {
+          "kind": "p",
+          "start": 590,
+          "end": 621
+        },
+        {
+          "kind": "p",
+          "start": 622,
+          "end": 660
+        },
+        {
+          "kind": "p",
+          "start": 661,
+          "end": 692
+        },
+        {
+          "kind": "p",
+          "start": 693,
+          "end": 718
+        },
+        {
+          "kind": "p",
+          "start": 719,
+          "end": 745
+        },
+        {
+          "kind": "p",
+          "start": 746,
+          "end": 764
+        },
+        {
+          "kind": "p",
+          "start": 765,
+          "end": 784
+        },
+        {
+          "kind": "p",
+          "start": 785,
+          "end": 811
+        },
+        {
+          "kind": "p",
+          "start": 812,
+          "end": 849
+        },
+        {
+          "kind": "p",
+          "start": 850,
+          "end": 865
+        },
+        {
+          "kind": "p",
+          "start": 866,
+          "end": 903
+        },
+        {
+          "kind": "p",
+          "start": 904,
+          "end": 972
+        },
+        {
+          "kind": "p",
+          "start": 973,
+          "end": 1035
+        },
+        {
+          "kind": "p",
+          "start": 1036,
+          "end": 1077
+        },
+        {
+          "kind": "p",
+          "start": 1078,
+          "end": 1120
+        },
+        {
+          "kind": "p",
+          "start": 1121,
+          "end": 1165
+        },
+        {
+          "kind": "p",
+          "start": 1166,
+          "end": 1215
+        },
+        {
+          "kind": "p",
+          "start": 1216,
+          "end": 1250
+        },
+        {
+          "kind": "p",
+          "start": 1251,
+          "end": 1284
+        },
+        {
+          "kind": "p",
+          "start": 1285,
+          "end": 1393
+        },
+        {
+          "kind": "p",
+          "start": 1394,
+          "end": 1422
+        },
+        {
+          "kind": "p",
+          "start": 1423,
+          "end": 1454
+        }
+      ]
+    },
+    "suneethi-99eb9c1a3e6a6c3167998fb8": {
+      "sourceHash": "78e51d14680e1c588669b814cdf5be8bf6ba98395ea59a81184494e8a2e0e4be",
+      "title": "Swasraya Scheme",
+      "summary": "Swasraya Scheme - Self-employment assistance for women in BPL families whose husbands have died or deserted them and who must care for a child/children with severe physical or mental disabilities.",
+      "text": "Swasraya Scheme - Self-employment assistance for women in BPL families whose husbands have died or deserted them and who must care for a child/children with severe physical or mental disabilities.\nEligibility criteria:\n* The applicant must belong to a BPL family.\n* Priority is given to mothers / female guardians of bedridden persons with physical or mental disabilities.\n* Submit applications with a detailed self-employment project report to the respective District Social Justice Officer.\n* Recipients of the Aswasakiranam pension may also apply under this scheme.\n* One-time self-employment assistance for the mother/father/close relatives caring for persons with disability of 50 % or more.\n* In families with more than one person with a disability, where the mother/father/relatives must act as carers, an application may be made even if one child's disability is 40 %.\n* Assistance may be allowed to the mother of a child with a disability even if her husband is present, when physical/mental difficulties prevent him from working and there are no other sources of income.",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 196
+        },
+        {
+          "kind": "p",
+          "start": 197,
+          "end": 218
+        },
+        {
+          "kind": "p",
+          "start": 219,
+          "end": 263
+        },
+        {
+          "kind": "p",
+          "start": 264,
+          "end": 372
+        },
+        {
+          "kind": "p",
+          "start": 373,
+          "end": 492
+        },
+        {
+          "kind": "p",
+          "start": 493,
+          "end": 568
+        },
+        {
+          "kind": "p",
+          "start": 569,
+          "end": 696
+        },
+        {
+          "kind": "p",
+          "start": 697,
+          "end": 876
+        },
+        {
+          "kind": "p",
+          "start": 877,
+          "end": 1080
+        }
+      ]
+    },
+    "suneethi-e97e38c6c32961e0944fcf02": {
+      "sourceHash": "7e5f554d930962d204d2dc92c2cd750a1cfbf54e63b6f71e517709805e3321f6",
+      "title": "Application for Legal Guardianship",
+      "summary": "Legal guardianship - A scheme granting legal guardianship to parents/guardians to carry out legal matters after the age of 18 for persons with disabilities covered by the National Trust Act.",
+      "text": "Legal guardianship - A scheme granting legal guardianship to parents/guardians to carry out legal matters after the age of 18 for persons with disabilities covered by the National Trust Act.\nLegal guardianship certificate",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 190
+        },
+        {
+          "kind": "p",
+          "start": 191,
+          "end": 221
+        }
+      ]
+    },
+    "suneethi-4c3dbfaa334d1c74e1ba19ce": {
+      "sourceHash": "56b4293c03a6f36e864c815f10d45672ff78e016aee6afe58867934251b4bd98",
+      "title": "Scholarship for Transgender Students (Seventh Standard to Diploma/Degree/PG)",
+      "summary": "Scholarship for transgender students - A scholarship for transgender students from seventh standard to diploma/degree/PG level.",
+      "text": "Scholarship for transgender students - A scholarship for transgender students from seventh standard to diploma/degree/PG level.\n* Rs 1000 per month for school students.\n* Rs 1500 per month for Plus One and Plus Two students.\n* Rs 2000 per month for college students.\n* Applicants must also provide a copy of the transgender identity card.\nCertificate",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 127
+        },
+        {
+          "kind": "p",
+          "start": 128,
+          "end": 168
+        },
+        {
+          "kind": "p",
+          "start": 169,
+          "end": 224
+        },
+        {
+          "kind": "p",
+          "start": 225,
+          "end": 266
+        },
+        {
+          "kind": "p",
+          "start": 267,
+          "end": 338
+        },
+        {
+          "kind": "p",
+          "start": 339,
+          "end": 350
+        }
+      ]
+    },
+    "suneethi-847406190b1752cbf32e89fa": {
+      "sourceHash": "4b5e38ff19b5f4d9ea40e23c3d45cc799806b3610b1f90ab5ebbfe453771ddcc",
+      "title": "Safalam Scheme",
+      "summary": "Safalam Scheme - Financial assistance up to one lakh rupees to study professional courses at degree/diploma level.",
+      "text": "Safalam Scheme - Financial assistance up to one lakh rupees to study professional courses at degree/diploma level.\nConditions:\na) Transgender students over 18 must submit a copy of their TG identity card.\nb) Those who have not completed 18 years must submit a self-declaration attested by a guardian / head of the institution.\nc) Up to Rs 1 lakh may be sanctioned for annual study expenses. This amount is paid to the relevant institution.\nd) Transgender students admitted to government colleges, and to aided/self-financing colleges under government merit admissions, may be considered.\ne) For MBBS, B.V.Sc and B.Sc Agriculture, only transgender students admitted to government colleges may be considered.\nf) At diploma level, only government-recognised courses may be considered.\nHow to apply:\n(1) Complete the application in full; otherwise it will be rejected.\n(2) Submit completed applications to the respective District Social Justice Officers.",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 114
+        },
+        {
+          "kind": "p",
+          "start": 115,
+          "end": 126
+        },
+        {
+          "kind": "p",
+          "start": 127,
+          "end": 204
+        },
+        {
+          "kind": "p",
+          "start": 205,
+          "end": 326
+        },
+        {
+          "kind": "p",
+          "start": 327,
+          "end": 439
+        },
+        {
+          "kind": "p",
+          "start": 440,
+          "end": 587
+        },
+        {
+          "kind": "p",
+          "start": 588,
+          "end": 706
+        },
+        {
+          "kind": "p",
+          "start": 707,
+          "end": 781
+        },
+        {
+          "kind": "p",
+          "start": 782,
+          "end": 795
+        },
+        {
+          "kind": "p",
+          "start": 796,
+          "end": 864
+        },
+        {
+          "kind": "p",
+          "start": 865,
+          "end": 950
+        }
+      ]
+    },
+    "suneethi-4fca0051087862c6921f15ad": {
+      "sourceHash": "d26361250d5d3be04ffc40e9971db2c8a8ec4c9fe241d2d22709bc8638c6181d",
+      "title": "Hostel / Accommodation Assistance for Transgender Students",
+      "summary": "Hostel facilities - Financial assistance for hostel/accommodation facilities for transgender students.",
+      "text": "Hostel facilities - Financial assistance for hostel/accommodation facilities for transgender students.\nApplication procedure and criteria:\n1. Students studying at government/aided/unaided/self-financing institutions may apply.\n2. Submit the prescribed application form with the necessary certificates (from the educational institution, District Justice Board, District Social Justice Officer and building owner).\n3. After detailed scrutiny, eligible applicants are sanctioned Rs 4000/- per month for the duration of the course.\n4. Students continuing their studies must submit a fresh application each academic year.\n5. The monthly amount is credited to the account of the building owner / hostel authority.",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 102
+        },
+        {
+          "kind": "p",
+          "start": 103,
+          "end": 138
+        },
+        {
+          "kind": "p",
+          "start": 139,
+          "end": 226
+        },
+        {
+          "kind": "p",
+          "start": 227,
+          "end": 412
+        },
+        {
+          "kind": "p",
+          "start": 413,
+          "end": 527
+        },
+        {
+          "kind": "p",
+          "start": 528,
+          "end": 616
+        },
+        {
+          "kind": "p",
+          "start": 617,
+          "end": 707
+        }
+      ]
+    },
+    "suneethi-00968e1024d065c6eae911b4": {
+      "sourceHash": "a80775c09095cb91ab7835db5706b6ca90669c31472b07aac3b8b75b6dc2290a",
+      "title": "Financial Assistance for Transgender Persons Who Have Undergone Gender-Affirming Surgery",
+      "summary": "SRS Scheme - Financial assistance for transgender persons who have undergone gender-affirming surgery.",
+      "text": "SRS Scheme - Financial assistance for transgender persons who have undergone gender-affirming surgery.\nConditions:\n* The applicant must have the department-issued transgender identity card and proof of address (Voter ID, Aadhaar).\n* After surgery at a hospital with the necessary facilities for gender-affirming surgery, submit a clear treatment report and doctor's certificate.\n* Those who have undergone the first stage of surgery, as well as those who have completed all stages, may apply on the basis of clear supporting documents.\n* The applicant must have completed 18 years of age.\nReceipt of applications and further action:\nSubmit the prescribed application with the required documents and bank account number (including IFSC) to the Director of Social Justice.\nDeclaration",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 102
+        },
+        {
+          "kind": "p",
+          "start": 103,
+          "end": 114
+        },
+        {
+          "kind": "p",
+          "start": 115,
+          "end": 230
+        },
+        {
+          "kind": "p",
+          "start": 231,
+          "end": 378
+        },
+        {
+          "kind": "p",
+          "start": 379,
+          "end": 535
+        },
+        {
+          "kind": "p",
+          "start": 536,
+          "end": 588
+        },
+        {
+          "kind": "p",
+          "start": 589,
+          "end": 632
+        },
+        {
+          "kind": "p",
+          "start": 633,
+          "end": 770
+        },
+        {
+          "kind": "p",
+          "start": 771,
+          "end": 782
+        }
+      ]
+    },
+    "suneethi-460077f2abb0ec4b7840a92d": {
+      "sourceHash": "cc1ac2adf1a6ddeb5821274cf7d7eb0b22124356f6ec5b3d685d29edd1aeafda",
+      "title": "Nutrition and Follow-up Treatment Assistance for Transgender Persons after SRS",
+      "summary": "SRS follow-up treatment scheme - Financial assistance for nutrition and follow-up treatment for transgender persons after SRS.",
+      "text": "SRS follow-up treatment scheme - Financial assistance for nutrition and follow-up treatment for transgender persons after SRS.\nConditions:\n* Applicants need a transgender identity card.\n* Proof of address (Aadhaar, Voter ID) is required.\n* Report of the gender-affirming surgery.\n* Age must be between 18 and 40.\nReceipt of applications and further action:\n* Submit the prescribed application with the required documents and bank account number (including IFSC) to the Director of Social Justice.\n* Assistance is allowed only for one year (12 months) from the date of surgery.\n* The assistance is credited to the person's bank account.\nDeclaration",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 126
+        },
+        {
+          "kind": "p",
+          "start": 127,
+          "end": 138
+        },
+        {
+          "kind": "p",
+          "start": 139,
+          "end": 185
+        },
+        {
+          "kind": "p",
+          "start": 186,
+          "end": 237
+        },
+        {
+          "kind": "p",
+          "start": 238,
+          "end": 279
+        },
+        {
+          "kind": "p",
+          "start": 280,
+          "end": 312
+        },
+        {
+          "kind": "p",
+          "start": 313,
+          "end": 356
+        },
+        {
+          "kind": "p",
+          "start": 357,
+          "end": 496
+        },
+        {
+          "kind": "p",
+          "start": 497,
+          "end": 576
+        },
+        {
+          "kind": "p",
+          "start": 577,
+          "end": 635
+        },
+        {
+          "kind": "p",
+          "start": 636,
+          "end": 647
+        }
+      ]
+    },
+    "suneethi-acd06916edbb45fe5124a9d1": {
+      "sourceHash": "a9722c377f2f435d0d63b98481fc73da3b4c246fb4d44bcfb9523a082c1f2c8b",
+      "title": "Marriage Assistance for Transgender Couples",
+      "summary": "Marriage assistance scheme - Financial assistance for the marriage of transgender couples.",
+      "text": "Marriage assistance scheme - Financial assistance for the marriage of transgender couples.\nCriteria for determining eligibility:\n1. Transgender persons must have a transgender identity card.\n2. Apply for assistance after six months and within one year of the marriage.\n3. Submit an attested copy of the marriage certificate with the application.\n4. Assistance is available even if only one of the applicants is transgender.\n5. Once marriage assistance has been received, a person who dissolves the existing marriage for any reason and remarries is not eligible for marriage assistance.",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 90
+        },
+        {
+          "kind": "p",
+          "start": 91,
+          "end": 128
+        },
+        {
+          "kind": "p",
+          "start": 129,
+          "end": 190
+        },
+        {
+          "kind": "p",
+          "start": 191,
+          "end": 268
+        },
+        {
+          "kind": "p",
+          "start": 269,
+          "end": 345
+        },
+        {
+          "kind": "p",
+          "start": 346,
+          "end": 423
+        },
+        {
+          "kind": "p",
+          "start": 424,
+          "end": 585
+        }
+      ]
+    },
+    "suneethi-758701db8d390f6846c4a9cf": {
+      "sourceHash": "20d13f7ce79f6c23f293bd0c8f3e802019e5878374a72066592758835c24d080",
+      "title": "Educational Assistance for Children of Prisoners",
+      "summary": "Educational assistance scheme - Financial assistance for the education of children of prisoners.",
+      "text": "Educational assistance scheme - Financial assistance for the education of children of prisoners.\nThis scheme provides educational assistance to children of BPL prisoners. Applications must be submitted through the jail superintendent with a recommendation. Assistance is paid directly into the bank accounts of eligible beneficiaries.\n(a) Funds are allowed for children's food, clothing, school fees and related expenses.\n(b) Rs 300/- per month for children below 5 years and those studying from first to fifth standard.\n(c) Rs 500/- per month for children from sixth to tenth standard.\n(d) Rs 750/- per month for children studying in +1 and +2.\n(e) Rs 1000/- per month for children studying degree and professional courses.\nCertificate from the jail superintendent\nCertificate from the head of the school/college/institution",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 96
+        },
+        {
+          "kind": "p",
+          "start": 97,
+          "end": 334
+        },
+        {
+          "kind": "p",
+          "start": 335,
+          "end": 421
+        },
+        {
+          "kind": "p",
+          "start": 422,
+          "end": 520
+        },
+        {
+          "kind": "p",
+          "start": 521,
+          "end": 586
+        },
+        {
+          "kind": "p",
+          "start": 587,
+          "end": 645
+        },
+        {
+          "kind": "p",
+          "start": 646,
+          "end": 724
+        },
+        {
+          "kind": "p",
+          "start": 725,
+          "end": 765
+        },
+        {
+          "kind": "p",
+          "start": 766,
+          "end": 825
+        }
+      ]
+    },
+    "suneethi-526c8310a67c09b1292ba956": {
+      "sourceHash": "86ec7eaf16386a7336df0f26b1b9e048923b4aa21333aab75c2f1f135d29f566",
+      "title": "Professional Education Assistance for Children of Prisoners",
+      "summary": "Professional education assistance scheme - Financial assistance for professional education for children of prisoners.",
+      "text": "Professional education assistance scheme - Financial assistance for professional education for children of prisoners.\nCourses eligible for assistance:\nDegree-level professional courses in government/aided courses within the state. For MBBS and B.V.Sc, only government colleges are considered.\nConditions:\n(1) Must be included in the BPL list.\n(2) Must be children of prisoners sentenced to life imprisonment or death (children of convicts who have been in prison for at least 2 years).\n(3) Students must have obtained admission under government merit admissions.\n(4) Must have obtained 70 % or more marks at higher secondary level. If there are more applicants, priority is based on the percentage of marks.\n(5) Benefits are available even for more than one child in a family.\nReceipt of applications:\n(1) Submit a copy of the ration card with the application.\n(2) Provide details from the college of annual fees, hostel fees, the college's bank account number and IFSC.\nCertificate from the jail superintendent\nCertificate from the head of the school/college/institution",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 117
+        },
+        {
+          "kind": "p",
+          "start": 118,
+          "end": 150
+        },
+        {
+          "kind": "p",
+          "start": 151,
+          "end": 292
+        },
+        {
+          "kind": "p",
+          "start": 293,
+          "end": 304
+        },
+        {
+          "kind": "p",
+          "start": 305,
+          "end": 342
+        },
+        {
+          "kind": "p",
+          "start": 343,
+          "end": 485
+        },
+        {
+          "kind": "p",
+          "start": 486,
+          "end": 562
+        },
+        {
+          "kind": "p",
+          "start": 563,
+          "end": 707
+        },
+        {
+          "kind": "p",
+          "start": 708,
+          "end": 776
+        },
+        {
+          "kind": "p",
+          "start": 777,
+          "end": 801
+        },
+        {
+          "kind": "p",
+          "start": 802,
+          "end": 860
+        },
+        {
+          "kind": "p",
+          "start": 861,
+          "end": 970
+        },
+        {
+          "kind": "p",
+          "start": 971,
+          "end": 1011
+        },
+        {
+          "kind": "p",
+          "start": 1012,
+          "end": 1071
+        }
+      ]
+    },
+    "suneethi-02bd5c784b565a83306edcb5": {
+      "sourceHash": "9d7906ef40a25f77003cd0c7c83e071cb65ec6f82106f42feb119331137af142",
+      "title": "Self-employment Assistance for Released Prisoners",
+      "summary": "Self-employment scheme - Self-employment assistance for persons released from prison.",
+      "text": "Self-employment scheme - Self-employment assistance for persons released from prison.\nA Social Justice Department scheme to help persons released from prison who face poor financial circumstances find a livelihood. As part of social rehabilitation, released prisoners receive one-time assistance to take up self-employment. The amount currently provided is Rs 15,000/-.\nConditions:\n(1) Applicants must belong to the BPL category.\n(2) Apply to the relevant Probation Officer.",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 85
+        },
+        {
+          "kind": "p",
+          "start": 86,
+          "end": 369
+        },
+        {
+          "kind": "p",
+          "start": 370,
+          "end": 381
+        },
+        {
+          "kind": "p",
+          "start": 382,
+          "end": 429
+        },
+        {
+          "kind": "p",
+          "start": 430,
+          "end": 474
+        }
+      ]
+    },
+    "suneethi-e6e8512833a5cebc7c917c6d": {
+      "sourceHash": "f76aaaf0280460eff4dfe39e9a684295317b51052c669f75c36e5769a747aa38",
+      "title": "Self-employment Assistance for Dependants of Prisoners",
+      "summary": "Self-employment financial assistance for dependants of prisoners",
+      "text": "Self-employment financial assistance for dependants of prisoners\nConditions:\n(1) Dependants of persons sentenced to imprisonment for 5 years or more and currently in prison are eligible. Only one person in a family is considered for assistance.\n(2) Assistance is allowed to the convict's wife/husband or unemployed, unmarried son/daughter as dependants.\n(3) Submit a certificate from the ward member/councillor where the applicant resides and a certificate from the jail superintendent confirming a prison sentence of 5 years or more.\n(4) The applicant must be included in the BPL list.\n(5) Persons involved in crimes are not considered for assistance.\n(6) The relevant Probation Officers must investigate the application and submit a detailed investigation report, recommendation and order of priority.\nCertificate from the jail superintendent",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 64
+        },
+        {
+          "kind": "p",
+          "start": 65,
+          "end": 76
+        },
+        {
+          "kind": "p",
+          "start": 77,
+          "end": 244
+        },
+        {
+          "kind": "p",
+          "start": 245,
+          "end": 353
+        },
+        {
+          "kind": "p",
+          "start": 354,
+          "end": 534
+        },
+        {
+          "kind": "p",
+          "start": 535,
+          "end": 586
+        },
+        {
+          "kind": "p",
+          "start": 587,
+          "end": 652
+        },
+        {
+          "kind": "p",
+          "start": 653,
+          "end": 803
+        },
+        {
+          "kind": "p",
+          "start": 804,
+          "end": 844
+        }
+      ]
+    },
+    "suneethi-f8f2d0bea0b28d1c6bf756dc": {
+      "sourceHash": "ef7ff32158f7a2c09ffef2ad827fedd712d5097c1c5adf55cef9aec1d244d444",
+      "title": "Marriage Assistance for Daughters of Prisoners",
+      "summary": "Marriage assistance for daughters of persons serving prison sentences",
+      "text": "Marriage assistance for daughters of persons serving prison sentences\nFinancial assistance up to Rs 30,000/- may be sanctioned per girl.\nReceipt of applications:\n(1) Apply through the respective jail superintendents / Probation Officers.\n(2) Applications received through jail superintendents must have reports from the respective Probation Officers.\n(3) Marriage assistance is allowed for a maximum of two girls in a family.\nFurther action:\n(a) Jail superintendents / Probation Officers must consider applications and forward them with recommendations to the Director of Social Justice.\n(b) The recipient (mother/father/daughter) must be decided on the basis of the respective Probation Officer's report.\n(c) Assistance is paid in one instalment into the eligible person's bank account.\nConditions:\n(1) The married girl's father/mother must be serving a prison sentence for two years or more.\n(2) Must be included in the BPL list; submit a copy of the ration card.\n(3) If the names of the prisoner and the girl are not on the same ration card, submit a Village Officer's certificate proving that she is the prisoner's daughter.\n(4) Apply for assistance after 6 months of marriage or within one year.\n(5) Submit an attested copy of the marriage certificate with the application.\n(6) Submit a certificate from the relevant elected representative (ward member/councillor) confirming that the couple currently live together.\n(7) Once marriage assistance has been sanctioned, a person who dissolves the existing marriage for any reason and remarries is not eligible for assistance.",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 69
+        },
+        {
+          "kind": "p",
+          "start": 70,
+          "end": 136
+        },
+        {
+          "kind": "p",
+          "start": 137,
+          "end": 161
+        },
+        {
+          "kind": "p",
+          "start": 162,
+          "end": 237
+        },
+        {
+          "kind": "p",
+          "start": 238,
+          "end": 350
+        },
+        {
+          "kind": "p",
+          "start": 351,
+          "end": 425
+        },
+        {
+          "kind": "p",
+          "start": 426,
+          "end": 441
+        },
+        {
+          "kind": "p",
+          "start": 442,
+          "end": 587
+        },
+        {
+          "kind": "p",
+          "start": 588,
+          "end": 705
+        },
+        {
+          "kind": "p",
+          "start": 706,
+          "end": 787
+        },
+        {
+          "kind": "p",
+          "start": 788,
+          "end": 799
+        },
+        {
+          "kind": "p",
+          "start": 800,
+          "end": 893
+        },
+        {
+          "kind": "p",
+          "start": 894,
+          "end": 965
+        },
+        {
+          "kind": "p",
+          "start": 966,
+          "end": 1128
+        },
+        {
+          "kind": "p",
+          "start": 1129,
+          "end": 1200
+        },
+        {
+          "kind": "p",
+          "start": 1201,
+          "end": 1278
+        },
+        {
+          "kind": "p",
+          "start": 1279,
+          "end": 1421
+        },
+        {
+          "kind": "p",
+          "start": 1422,
+          "end": 1577
+        }
+      ]
+    },
+    "suneethi-6a8749c5c9068287f6ddba1a": {
+      "sourceHash": "eae78e3a4f7f97d5c6165cb5c0c3136f94a757d3afa38cbafc944027185328d2",
+      "title": "Educational Assistance for Children of Persons Killed, Bedridden or Seriously Injured by Violence",
+      "summary": "Educational assistance for children of persons who died, became bedridden or suffered serious injuries as victims of violence",
+      "text": "Educational assistance for children of persons who died, became bedridden or suffered serious injuries as victims of violence\nChildren below 5 years and children in classes 1 to 5 - Rs 3000/-\nChildren in classes 6 to 10 - Rs 5000/-\nHigher secondary - Rs 7500/-\nDegree students - Rs 10,000/-\nEligibility criteria:\n1. Annual family income must be below one lakh rupees.\n2. The joint application by the children and their present guardian must include a certificate from any one of: the local ward councillor/member, panchayat/municipality chairperson, or local Station House Officer.\n3. Children already receiving assistance under the following schemes will not receive assistance again:\na. The Social Security Mission's Snehapoorvam scheme.\nb. The Integrated Child Protection Scheme's Vijnana Deepthi or sponsorship scheme.\nc. Assistance from the Women and Child Development Department for children of women-headed households.\nd. Educational assistance from the Social Justice Department for children of prisoners.\n4. From degree level onwards, students studying in government/aided institutions and in merit seats at unaided institutions are eligible.\n5. Apply to the District Probation Office within 5 years of the crime.\n6. Once assistance has been sanctioned for a year, it may continue in later years if the head of the school/college or newly joined institution certifies that the child is continuing education.\n7. The amount is transferred to the joint account of the child and the present guardian.\n8. Families of persons killed in road accidents are not granted assistance under this scheme.\nCertificate from the head of the school/college/institution",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 125
+        },
+        {
+          "kind": "p",
+          "start": 126,
+          "end": 191
+        },
+        {
+          "kind": "p",
+          "start": 192,
+          "end": 231
+        },
+        {
+          "kind": "p",
+          "start": 232,
+          "end": 260
+        },
+        {
+          "kind": "p",
+          "start": 261,
+          "end": 290
+        },
+        {
+          "kind": "p",
+          "start": 291,
+          "end": 312
+        },
+        {
+          "kind": "p",
+          "start": 313,
+          "end": 367
+        },
+        {
+          "kind": "p",
+          "start": 368,
+          "end": 581
+        },
+        {
+          "kind": "p",
+          "start": 582,
+          "end": 685
+        },
+        {
+          "kind": "p",
+          "start": 686,
+          "end": 739
+        },
+        {
+          "kind": "p",
+          "start": 740,
+          "end": 822
+        },
+        {
+          "kind": "p",
+          "start": 823,
+          "end": 925
+        },
+        {
+          "kind": "p",
+          "start": 926,
+          "end": 1013
+        },
+        {
+          "kind": "p",
+          "start": 1014,
+          "end": 1151
+        },
+        {
+          "kind": "p",
+          "start": 1152,
+          "end": 1222
+        },
+        {
+          "kind": "p",
+          "start": 1223,
+          "end": 1416
+        },
+        {
+          "kind": "p",
+          "start": 1417,
+          "end": 1505
+        },
+        {
+          "kind": "p",
+          "start": 1506,
+          "end": 1599
+        },
+        {
+          "kind": "p",
+          "start": 1600,
+          "end": 1659
+        }
+      ]
+    },
+    "suneethi-928d20546f2abfaee2b37d48": {
+      "sourceHash": "422412fcd20b5a40310b862962b9b0bf7ae4b595d01727ee4af48ad3548c8340",
+      "title": "Jeevanam: Self-employment Assistance for Dependants of Persons Killed or Persons Seriously Injured by Violence",
+      "summary": "Self-employment assistance for dependants of persons killed by violence / persons seriously injured by violence",
+      "text": "Self-employment assistance for dependants of persons killed by violence / persons seriously injured by violence\nCriteria:\n(1) The applicant must be a person seriously injured as a victim of crime, or the wife/husband/unmarried son/daughter of a person who died as a victim of crime.\n(2) Annual family income must be below Rs 1 lakh.\n(3) Apply within 5 years of the crime.\n(4) Assistance is transferred to the applicant's account.\n(5) A self-employment unit started using this assistance must not be transferred for 3 years.\n(6) A selected beneficiary must enter into an agreement with the Social Justice Department on Rs 200 stamp paper to comply with the above criteria.",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 111
+        },
+        {
+          "kind": "p",
+          "start": 112,
+          "end": 121
+        },
+        {
+          "kind": "p",
+          "start": 122,
+          "end": 282
+        },
+        {
+          "kind": "p",
+          "start": 283,
+          "end": 332
+        },
+        {
+          "kind": "p",
+          "start": 333,
+          "end": 371
+        },
+        {
+          "kind": "p",
+          "start": 372,
+          "end": 429
+        },
+        {
+          "kind": "p",
+          "start": 430,
+          "end": 523
+        },
+        {
+          "kind": "p",
+          "start": 524,
+          "end": 671
+        }
+      ]
+    },
+    "suneethi-ffb202accd36b01ece386771": {
+      "sourceHash": "c7ece9c211bd94cb4cb907cffb526e49cb931066a006b38013ae0bb865d13742",
+      "title": "Financial Assistance for Probationers on Good Conduct",
+      "summary": "Financial assistance scheme for probationers on good conduct",
+      "text": "Financial assistance scheme for probationers on good conduct\nAs part of social rehabilitation, probationers under supervision on good conduct who live in poor financial circumstances are currently provided Rs 15,000/- to take up self-employment.\nConditions:\n(1) Applicants must belong to the BPL category.\n(2) Apply to the relevant Probation Officer.",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 60
+        },
+        {
+          "kind": "p",
+          "start": 61,
+          "end": 245
+        },
+        {
+          "kind": "p",
+          "start": 246,
+          "end": 257
+        },
+        {
+          "kind": "p",
+          "start": 258,
+          "end": 305
+        },
+        {
+          "kind": "p",
+          "start": 306,
+          "end": 350
+        }
+      ]
+    },
+    "suneethi-edd859abea208c3a4d7fde96": {
+      "sourceHash": "944e6675b65e574ba17fab059d3a495155b80f4a351c60ab0daeda3d97ba1056",
+      "title": "Vayomadhuram Scheme",
+      "summary": "Vayomadhuram - Free distribution of glucometers to older persons from BPL families.",
+      "text": "Vayomadhuram - Free distribution of glucometers to older persons from BPL families.\nCriteria:\n* A recognised doctor must certify that the applicant has diabetes.\n* The applicant must be aged 60 or above. If there are more applicants, priority must be given to older persons.\n* The applicant must fall within the BPL income limit.\nDocuments to submit:\n* Any government-recognised proof of age.\n* A medical certificate from a government/NRHM doctor confirming diabetes.\n* A self-attested copy of the BPL ration card, a BPL certificate from the panchayat/municipality/corporation, or an income certificate from the Village Office confirming income within the BPL limit.\n* Older persons who received a glucometer specifically through the Social Justice Department's Vayomadhuram scheme may also apply for test strips.\nCopy of the life certificate\nMedical certificate format",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 83
+        },
+        {
+          "kind": "p",
+          "start": 84,
+          "end": 93
+        },
+        {
+          "kind": "p",
+          "start": 94,
+          "end": 161
+        },
+        {
+          "kind": "p",
+          "start": 162,
+          "end": 274
+        },
+        {
+          "kind": "p",
+          "start": 275,
+          "end": 329
+        },
+        {
+          "kind": "p",
+          "start": 330,
+          "end": 350
+        },
+        {
+          "kind": "p",
+          "start": 351,
+          "end": 392
+        },
+        {
+          "kind": "p",
+          "start": 393,
+          "end": 467
+        },
+        {
+          "kind": "p",
+          "start": 468,
+          "end": 666
+        },
+        {
+          "kind": "p",
+          "start": 667,
+          "end": 813
+        },
+        {
+          "kind": "p",
+          "start": 814,
+          "end": 842
+        },
+        {
+          "kind": "p",
+          "start": 843,
+          "end": 869
+        }
+      ]
+    },
+    "suneethi-2f6cabee2f7553f573af22ac": {
+      "sourceHash": "4b64939a333f3f7182165c0066193fe06a4b4af330f1e5d7da39e24f1042ed43",
+      "title": "Mandahasam Scheme",
+      "summary": "Mandahasam - A scheme providing artificial dentures to senior citizens below the poverty line.",
+      "text": "Mandahasam - A scheme providing artificial dentures to senior citizens below the poverty line.\nThe scheme aims to provide and fit a complete set of dentures free of charge for the following categories:\n1. Persons below the poverty line who have completed 60 years of age.\n2. Those who have lost all their teeth, or have lost some teeth and need the remaining unusable teeth extracted.\n3. Those certified as suitable for dentures by a qualified dentist in the prescribed form.\nThe maximum assistance per person is Rs 10,000/-. The scheme does not cover partial replacement of teeth. In selecting 1500 beneficiaries at each stage, the oldest person receives first priority. When the number of beneficiaries must be limited, older persons are prioritised and younger persons are excluded.\nDocuments to submit with the application:\n(a) Suitability certificate from a qualified dentist in the prescribed form.\n(b) Proof of BPL status (ration card / BPL certificate / income certificate from the Village Officer).\n(c) Proof of age (Aadhaar / election ID / school certificate / Medical Officer's certificate).\n(d) Special consideration is given to residents without income in government homes for older persons.\nFitness certificate",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 94
+        },
+        {
+          "kind": "p",
+          "start": 95,
+          "end": 201
+        },
+        {
+          "kind": "p",
+          "start": 202,
+          "end": 271
+        },
+        {
+          "kind": "p",
+          "start": 272,
+          "end": 384
+        },
+        {
+          "kind": "p",
+          "start": 385,
+          "end": 475
+        },
+        {
+          "kind": "p",
+          "start": 476,
+          "end": 785
+        },
+        {
+          "kind": "p",
+          "start": 786,
+          "end": 827
+        },
+        {
+          "kind": "p",
+          "start": 828,
+          "end": 904
+        },
+        {
+          "kind": "p",
+          "start": 905,
+          "end": 1007
+        },
+        {
+          "kind": "p",
+          "start": 1008,
+          "end": 1102
+        },
+        {
+          "kind": "p",
+          "start": 1103,
+          "end": 1204
+        },
+        {
+          "kind": "p",
+          "start": 1205,
+          "end": 1224
+        }
+      ]
+    },
+    "suneethi-695e2610b5b4c914c2f53c18": {
+      "sourceHash": "148e676b0de2bc6c55a7bfaa7437c4e6285ce0a40980f70242a0c0eb12916324",
+      "title": "Inter-caste Marriage Financial Assistance Scheme",
+      "summary": "Inter-caste marriage financial assistance scheme - Assistance for couples experiencing financial difficulty because of an inter-caste marriage.",
+      "text": "Inter-caste marriage financial assistance scheme - Assistance for couples experiencing financial difficulty because of an inter-caste marriage.\nConditions for selecting eligible applications\n1. The couple's annual income limit is Rs 1,00,000/-.\n2. Only those whose marriage is legally registered are eligible.\n3. A couple is eligible for assistance only once.\n4. The assistance must be used for capital investments such as starting a business, purchasing land or building a house.\n5. Local self-government institutions must ensure that the assistance is used in the above manner.\n6. On receiving assistance, the couple must jointly provide an agreement in the prescribed form to the local self-government institution.\n7. If the couple do not use the amount lawfully and on time, it must be recovered from them or their guarantors through revenue recovery.\n8. Apply after one year and within two years of marriage. District Social Justice Officers need not consider applications received beyond the time limit. However, local self-government institutions have authority to condone a delay of 1 year, so the District Social Justice Officer must consider requests for condonation and forward them with a report to the local self-government institution. Applications received after three years need not be considered. Inter-caste married couples must submit the prescribed application to the District Social Justice Officer.\nCo-living certificate",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 143
+        },
+        {
+          "kind": "p",
+          "start": 144,
+          "end": 190
+        },
+        {
+          "kind": "p",
+          "start": 191,
+          "end": 244
+        },
+        {
+          "kind": "p",
+          "start": 245,
+          "end": 309
+        },
+        {
+          "kind": "p",
+          "start": 310,
+          "end": 359
+        },
+        {
+          "kind": "p",
+          "start": 360,
+          "end": 480
+        },
+        {
+          "kind": "p",
+          "start": 481,
+          "end": 579
+        },
+        {
+          "kind": "p",
+          "start": 580,
+          "end": 717
+        },
+        {
+          "kind": "p",
+          "start": 718,
+          "end": 855
+        },
+        {
+          "kind": "p",
+          "start": 856,
+          "end": 1420
+        },
+        {
+          "kind": "p",
+          "start": 1421,
+          "end": 1442
+        }
+      ]
+    },
+    "agriculture-base-price": {
+      "sourceHash": "b2d6b64e4d844009df91be71f24f17b45cb34e7068bbb0179d23f5925a47a393",
+      "title": "Kerala Farm Fresh Fruits and Vegetables",
+      "summary": "A base price scheme for selected fruits and vegetables. Farmers must register and apply through the AIMS portal, within the crop-specific application periods.",
+      "text": "About Scheme\nResources\nApply Here\nKerala Farm Fresh Fruits and Vegetables - Base Price\nThings farmers applying to the scheme should know\nOnly farmers who register on www.aims.kerala.gov.in and apply online for the base price scheme will be part of the scheme.\nBase prices have been declared only for selected crops.\nA specific application period is fixed for each crop under the base price scheme.\nVegetable farmers must apply before 30 days after planting, and farmers growing Nendran banana, tapioca and pineapple must apply before 90 days after starting cultivation.\nA farmer can apply for cultivation on a maximum of 6 hectares (15 acres) in a season.\nA standard productivity has been fixed for each crop. Farmers' benefits are limited to this productivity.\nVegetable farmers must upload a geotagged photograph once; farmers growing Nendran banana, tapioca and pineapple must upload photographs twice.\nFarmers growing Nendran banana in Wayanad district must select Wayanadan Nendran when registering. Otherwise the application will be rejected.\nSerial no.\nCrop\nBase price\nStandard productivity (MT/Ha)\n1\nTapioca\n12\n15\n2\nNendran banana\n*Wayanadan Nendran\n30\n24\n10\n10\n3\nPineapple\n15\n14\n4\nAsh gourd\n9\n11\n5\nCucumber\n8\n10\n6\nBitter gourd\n30\n10\n7\nSnake gourd\n16\n15\n8\nYardlong bean\n34\n8\n9\nTomato\n8\n15\n10\nOkra\n20\n8\n11\nCabbage\n11\n20\n12\nCarrot\n21\n15\n13\nPotato\n20\n15\n14\nBeans\n28\n11\n15\nBeetroot\n21\n12\n16\nGarlic\n139\n05\nKerala Farm Fresh Fruits and Vegetables\nBase Price\nTM(2) 13471/2020 dated 01/12/2020 Verification and Approval for Base Price Scheme in AIMS portal-issuing guidelines\nTM(2) 13471/2020 dated 30/10/2020 Circular on Implementation\nGO(Ms) No.80/2020 dated 26/10/2020 Declaration of Base Price\nList of Notified 300 Markets\nThings farmers should know\nClick here to go to\nAIMS portal to apply",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "kind": "li",
+          "start": 13,
+          "end": 22
+        },
+        {
+          "kind": "li",
+          "start": 23,
+          "end": 33
+        },
+        {
+          "kind": "p",
+          "start": 34,
+          "end": 86
+        },
+        {
+          "kind": "p",
+          "start": 87,
+          "end": 136
+        },
+        {
+          "kind": "p",
+          "start": 137,
+          "end": 259
+        },
+        {
+          "kind": "li",
+          "start": 260,
+          "end": 315
+        },
+        {
+          "kind": "li",
+          "start": 316,
+          "end": 397
+        },
+        {
+          "kind": "li",
+          "start": 398,
+          "end": 569
+        },
+        {
+          "kind": "li",
+          "start": 570,
+          "end": 655
+        },
+        {
+          "kind": "li",
+          "start": 656,
+          "end": 761
+        },
+        {
+          "kind": "li",
+          "start": 762,
+          "end": 905
+        },
+        {
+          "kind": "li",
+          "start": 906,
+          "end": 1048
+        },
+        {
+          "kind": "p",
+          "start": 1049,
+          "end": 1059
+        },
+        {
+          "kind": "p",
+          "start": 1060,
+          "end": 1064
+        },
+        {
+          "kind": "p",
+          "start": 1065,
+          "end": 1075
+        },
+        {
+          "kind": "p",
+          "start": 1076,
+          "end": 1105
+        },
+        {
+          "kind": "p",
+          "start": 1106,
+          "end": 1107
+        },
+        {
+          "kind": "p",
+          "start": 1108,
+          "end": 1115
+        },
+        {
+          "kind": "p",
+          "start": 1116,
+          "end": 1118
+        },
+        {
+          "kind": "p",
+          "start": 1119,
+          "end": 1121
+        },
+        {
+          "kind": "p",
+          "start": 1122,
+          "end": 1123
+        },
+        {
+          "kind": "p",
+          "start": 1124,
+          "end": 1138
+        },
+        {
+          "kind": "p",
+          "start": 1139,
+          "end": 1157
+        },
+        {
+          "kind": "p",
+          "start": 1158,
+          "end": 1160
+        },
+        {
+          "kind": "p",
+          "start": 1161,
+          "end": 1163
+        },
+        {
+          "kind": "p",
+          "start": 1164,
+          "end": 1166
+        },
+        {
+          "kind": "p",
+          "start": 1167,
+          "end": 1169
+        },
+        {
+          "kind": "p",
+          "start": 1170,
+          "end": 1171
+        },
+        {
+          "kind": "p",
+          "start": 1172,
+          "end": 1181
+        },
+        {
+          "kind": "p",
+          "start": 1182,
+          "end": 1184
+        },
+        {
+          "kind": "p",
+          "start": 1185,
+          "end": 1187
+        },
+        {
+          "kind": "p",
+          "start": 1188,
+          "end": 1189
+        },
+        {
+          "kind": "p",
+          "start": 1190,
+          "end": 1199
+        },
+        {
+          "kind": "p",
+          "start": 1200,
+          "end": 1201
+        },
+        {
+          "kind": "p",
+          "start": 1202,
+          "end": 1204
+        },
+        {
+          "kind": "p",
+          "start": 1205,
+          "end": 1206
+        },
+        {
+          "kind": "p",
+          "start": 1207,
+          "end": 1215
+        },
+        {
+          "kind": "p",
+          "start": 1216,
+          "end": 1217
+        },
+        {
+          "kind": "p",
+          "start": 1218,
+          "end": 1220
+        },
+        {
+          "kind": "p",
+          "start": 1221,
+          "end": 1222
+        },
+        {
+          "kind": "p",
+          "start": 1223,
+          "end": 1235
+        },
+        {
+          "kind": "p",
+          "start": 1236,
+          "end": 1238
+        },
+        {
+          "kind": "p",
+          "start": 1239,
+          "end": 1241
+        },
+        {
+          "kind": "p",
+          "start": 1242,
+          "end": 1243
+        },
+        {
+          "kind": "p",
+          "start": 1244,
+          "end": 1255
+        },
+        {
+          "kind": "p",
+          "start": 1256,
+          "end": 1258
+        },
+        {
+          "kind": "p",
+          "start": 1259,
+          "end": 1261
+        },
+        {
+          "kind": "p",
+          "start": 1262,
+          "end": 1263
+        },
+        {
+          "kind": "p",
+          "start": 1264,
+          "end": 1277
+        },
+        {
+          "kind": "p",
+          "start": 1278,
+          "end": 1280
+        },
+        {
+          "kind": "p",
+          "start": 1281,
+          "end": 1282
+        },
+        {
+          "kind": "p",
+          "start": 1283,
+          "end": 1284
+        },
+        {
+          "kind": "p",
+          "start": 1285,
+          "end": 1291
+        },
+        {
+          "kind": "p",
+          "start": 1292,
+          "end": 1293
+        },
+        {
+          "kind": "p",
+          "start": 1294,
+          "end": 1296
+        },
+        {
+          "kind": "p",
+          "start": 1297,
+          "end": 1299
+        },
+        {
+          "kind": "p",
+          "start": 1300,
+          "end": 1304
+        },
+        {
+          "kind": "p",
+          "start": 1305,
+          "end": 1307
+        },
+        {
+          "kind": "p",
+          "start": 1308,
+          "end": 1309
+        },
+        {
+          "kind": "p",
+          "start": 1310,
+          "end": 1312
+        },
+        {
+          "kind": "p",
+          "start": 1313,
+          "end": 1320
+        },
+        {
+          "kind": "p",
+          "start": 1321,
+          "end": 1323
+        },
+        {
+          "kind": "p",
+          "start": 1324,
+          "end": 1326
+        },
+        {
+          "kind": "p",
+          "start": 1327,
+          "end": 1329
+        },
+        {
+          "kind": "p",
+          "start": 1330,
+          "end": 1336
+        },
+        {
+          "kind": "p",
+          "start": 1337,
+          "end": 1339
+        },
+        {
+          "kind": "p",
+          "start": 1340,
+          "end": 1342
+        },
+        {
+          "kind": "p",
+          "start": 1343,
+          "end": 1345
+        },
+        {
+          "kind": "p",
+          "start": 1346,
+          "end": 1352
+        },
+        {
+          "kind": "p",
+          "start": 1353,
+          "end": 1355
+        },
+        {
+          "kind": "p",
+          "start": 1356,
+          "end": 1358
+        },
+        {
+          "kind": "p",
+          "start": 1359,
+          "end": 1361
+        },
+        {
+          "kind": "p",
+          "start": 1362,
+          "end": 1367
+        },
+        {
+          "kind": "p",
+          "start": 1368,
+          "end": 1370
+        },
+        {
+          "kind": "p",
+          "start": 1371,
+          "end": 1373
+        },
+        {
+          "kind": "p",
+          "start": 1374,
+          "end": 1376
+        },
+        {
+          "kind": "p",
+          "start": 1377,
+          "end": 1385
+        },
+        {
+          "kind": "p",
+          "start": 1386,
+          "end": 1388
+        },
+        {
+          "kind": "p",
+          "start": 1389,
+          "end": 1391
+        },
+        {
+          "kind": "p",
+          "start": 1392,
+          "end": 1394
+        },
+        {
+          "kind": "p",
+          "start": 1395,
+          "end": 1401
+        },
+        {
+          "kind": "p",
+          "start": 1402,
+          "end": 1405
+        },
+        {
+          "kind": "p",
+          "start": 1406,
+          "end": 1408
+        },
+        {
+          "kind": "heading",
+          "start": 1409,
+          "end": 1448
+        },
+        {
+          "kind": "heading",
+          "start": 1449,
+          "end": 1459
+        },
+        {
+          "kind": "li",
+          "start": 1460,
+          "end": 1575
+        },
+        {
+          "kind": "li",
+          "start": 1576,
+          "end": 1636
+        },
+        {
+          "kind": "li",
+          "start": 1637,
+          "end": 1697
+        },
+        {
+          "kind": "li",
+          "start": 1698,
+          "end": 1726
+        },
+        {
+          "kind": "li",
+          "start": 1727,
+          "end": 1753
+        },
+        {
+          "kind": "heading",
+          "start": 1754,
+          "end": 1773
+        },
+        {
+          "kind": "heading",
+          "start": 1774,
+          "end": 1794
+        }
+      ]
+    },
+    "agriculture-small-marginal-farmers-pension": {
+      "sourceHash": "818bb3176489cce6f57ac3a9f5ea1439849ebe8bc8fef2320d225ca30d208d1a",
+      "title": "Small and Marginal Farmers Pension Scheme",
+      "summary": "A pension scheme for small and marginal farmers. The official page describes its history, government orders, implementation and application resources.",
+      "text": "About Scheme\nResources\nApply Here\nView status\nSmall and Marginal Farmers Pension Scheme\nAs part of improving agricultural production while ensuring farmers' security, the Government approved the Kisan Abhiman pension scheme in 2008-09 under Government Order (P) No.22/2009/Agriculture (P.B.) dated 31-01-2009, to support paddy farmers who had completed 60 years of age in their later years.\nThe farmers' pension scheme was reviewed in 2011. Government Order (MS) No.197/2011/Agriculture dated 16-08-2011 decided to grant a monthly pension of Rs 300 to small and marginal farmers owning one hectare or less. Government Order (MS) No.26/2012/Agriculture dated 13-02-2012 decided to treat those owning up to two hectares of agricultural land as small and marginal farmers and raised the monthly pension to Rs 400.\nGovernment Order (MS)316/2013/Agriculture dated 29/10/2013 increased the monthly pension to Rs 500. Government Order (MS)147/2014/Agriculture dated 25-06-2014 increased it to Rs 600. Government Order (MS)133/2016/Agriculture dated 26-09-2016 then raised it to Rs 1000 per month, followed by Rs 1300, 1400 and 1500. Most recently, Government Order (MS) No.16/2021/Finance dated 03/02/2021 increased the monthly pension to Rs 1600 with effect from 01-04-2021. The small and marginal farmers' pension currently paid is Rs 1600.\nEligibility, criteria and amounts for the farmers' pension are determined by the government orders below. The farmers' pension / small and marginal farmers' pension is paid accordingly. All the orders are included.\nGovernment Order (MS)22/2009/Agriculture 31/01/2009\n(Government order approving the Kisan Abhiman farmers' welfare scheme as part of the policy of ensuring farmers' welfare alongside increased agricultural production.)\nGovernment Order (MS)197/2011/Agriculture 16/08/2011\n(Order extending the pension scheme implemented for paddy farmers to small and marginal farmers.)\nGovernment Order (MS)26/2012/Agriculture 13/02/2012\n(Order approving guidelines for payment of pensions to small and marginal farmers.)\nGovernment Order (MS)316/2013/Agriculture 29/10/2013\n(Small and marginal farmers' pension scheme - Order providing a monthly pension of Rs 500.)\nGovernment Order (MS)147/2014/Agriculture 25/06/2014\n(Small and marginal farmers' pension scheme - Order revising the monthly pension to Rs 600.)\nGovernment Order (MS)133/2016/Agriculture 26/09/2016\n(Small and marginal farmers' pension scheme - Order revising the monthly pension to Rs 1000.)\nGovernment Order (MS)28/2017/Agriculture 03/03/2017\n(Order amending the guidelines for payment of pensions to small and marginal farmers.)\nGovernment Order (MS)84/2017/Agriculture 07/07/2017\n(Order amending the guidelines for payment of pensions to small and marginal farmers.)\nGovernment Order (MS)483/2017/Finance 06/11/2017\n(Order issuing social security pension guidelines.)\nGovernment Order (MS)241/2018/Finance 06/07/2018\n(Social security pension - Order authorising verification of current pensioners, revision of pension criteria and data entry for new applicants.)\nGovernment Order (MS)39/2019/Agriculture 06/03/2019\n(Order clarifying calculation of annual income under the guidelines for payment of pensions to small and marginal farmers.)\nGovernment Order (MS)28/2020/Finance 03/03/2020\n(Order increasing social security / welfare fund board pensions to Rs 1300 per month.)\nGovernment Order (MS)63/2020 14/08/2020/Agriculture\nSmall and marginal farmers' pension scheme - Order authorising inclusion of new members.\nGovernment Order 118/2020/Finance 06/09/2020\nOrder increasing the monthly rate of social welfare / welfare fund board pensions to Rs 1400 with effect from 01-09-2020.\nGovernment Order (MS)97/2020/Finance 23/09/2020\n(Order consolidating social security pension criteria and related instructions.)\nGovernment Order (MS)3/2021/Finance 05/01/2021\nOrder increasing social welfare / welfare fund board pensions to Rs 1500 per month with effect from January 2021.\nGovernment Order (MS)8/2021/Agriculture 27/01/2021\nSmall and marginal farmers' pension scheme - Order authorising inclusion of new members.\nGovernment Order (MS)16/2021/Finance 03/02/2021\n(Order increasing social security / welfare fund board pensions to Rs 1600 per month.)\nGovernment Order (MS)58/2023/Finance 28/03/2023\nOrder regarding annual mustering of social security / welfare fund board pension beneficiaries.\nGovernment Order (MS)118/2023/Finance 01/08/2023\nOrder extending the annual mustering time limit for social security / welfare fund board pension beneficiaries.\nGovernment Order (MS) No.107/2024/Agriculture, dated 14/10/2024\nSmall and marginal farmers' pension scheme - Order authorising inclusion of new members.\nGovernment Order (MS) No.133/2024/Agriculture, dated 27/11/2024\nSmall and marginal farmers' pension scheme - Order amending the beneficiary list of new members.\nScheme implementation\nThe State Government provides the entire funding for the scheme through the Finance Department and Kerala State Social Security Pension Fund Limited (KSSSP). Payments are made directly into beneficiaries' bank accounts through the Sevana portal specified by the Finance Department. Scheme services are provided entirely online.\nBeneficiaries receive a farmers' pension of Rs 1600/- per month through the Department of Agriculture Development and Farmers' Welfare. The Sevana portal developed by Information Kerala Mission (IKM) is used for this. Since August 2019, benefits have been distributed online through Sevana as directed by the Finance Department. As funds are sanctioned by the Finance Department under government orders, the Department of Agriculture Development and Farmers' Welfare generates bills through Sevana and pays directly into beneficiaries' bank accounts (D.B.T.).\nGovernment orders relating to mustering are listed below.\nGovernment Order (MS)58/2023/Finance 28/03/2023\nGovernment Order (MS)118/2023/Finance 01/08/2023\nSmall and Marginal Farmers Karshakapension\nGovernment Order regarding Small and Marginal Farmers Karshakapension\nG.O(P)22/09/AGRI, Dated:31/01/2009 - Kisan Abhiman scheme order\nG.O(MS)197/2011/AGRI, Dated:16/08/2011- The pension scheme implemented for paddy farmers is also allowed for small and marginal farmers\nG.O(MS)26/2012/AGRI, Dated:13/02/2012- guidelines\nG.O(MS)No.316/2013/AGRI, Dated:29/10/2013- the order allowed farmers who completed 60 years of age to become members of the pension scheme\nG.O(MS)147/2014/AGRI, Dated:25/06/2014- increasing the pension to Rs.600 per month\nG.O(MS)No.133/2016/AGRI, Dated:26/09/2016- increasing the pension to Rs.100 per month\nG.O(MS)No.28/17/AGRI, Dated:03/03/2017- amendments in guidelines\nG.O(MS)No.84/2017/AGRI, Dated:07/07/2017- amendments in guidelines\nG.O(MS)No.483/2017/Fin, Dated:06/11/2017 - Guidelines\nG.O(MS)No.241/2018/Fin, Dated:06/07/2018- allowing data entry for new applicants\nGO(Ms0 93/2019 dated 21/02/2019 Sevana pension eligibility amendment\nG.O(MS)39/2019/AGRI, Dated:06/03/2019- order clarifying calculation of Annual income guidelines for payment of pension to small and marginal farmers\nG.O(Ms)No.28/2020/Fin, Dated:03/03/2020 increasing the pension amount to 1300 per month\nG.O(MS)No.63/2020/AGRI, Dated:14/08/2020- permission to include new members in pension scheme\nG.O(P)No.118/2020/Fin,Dated:06/09/2020, increasing the pension amount to 1400 per month\nG.O(MS)No.97/2020/Fin, Dated:23/09/2020 - Pension norms and related instructions\nG.O(Ms)No.3/2021/Fin, Dated:05/01/2021- increasing the pension amount to 1500 per month\nG.O(MS)No.16/2021/Fin, Dated:03/02/2021 - increasing the pension to Rs.1600 per month\nG.O(MS)No.8/2021/AGRI, Dated:27/01/2021 - permission to include new members in pension scheme\nG.O(MS)No.58/2023/Fin, Dated:28/03/2023 - Annual mustering\nG.O(MS)No.118/2023/FIN, Dated:01/08/2023 - Extending the time limit for mustering\nGO(Ms) No. 97/2020/Fin dated 23/09/2020 Criterias and associated suggestions consolidated\nGO(Ms) No.93/2019/Fin dated 21/02/2019 Eligibility criteria modifying\nOther Orders & Circulars\nKarshaka Pension- Amount remaining after disbursement of pension - Guidelines for repayment.\nTS(1) 1951/2021 dated 17-02-2021 Regarding Application receiving at Krishibhavan\nTS 3474-2020 dt 08-01-2021 Repayment of excess amount\nTS 10562-2018 dt 29-01-2021 New members added\nTS(1)- 8307-2020 Dt 30-01-2021 Beneficiary deceased regarding\nTS(1) 10032/12 dated 17-09-2012 Remission of registration fee to the account of Director of Agriculture\nTS(1) 8307/2020 dated 21/10/2020 Karshaka Pension Payment processing period\nFin Circular No. 07/2020 dated 23-01-2020 Pension amount reimbursing by non-eligible beneficiaries\nLAQ- Social Security Pension-Eligibility criterias\nSevana Pension Welfare Fund Board-UserManual\nTS(1) 40707/2019 dated 11/12/2019 Smf income Certificate\nNo. AGRI -PB1 /213-2020-AGRI Arrear of pension regarding\nSevana Pension Digital Sign user manual 1.0 Nov 2019\nAccount details of repayment of pension amount of deceased beneficiary\nUser Manual\nSevana Pension Digital Signature\nClick here to download Application Form\nClick here to check status",
+      "structure": [
+        {
+          "kind": "li",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "kind": "li",
+          "start": 13,
+          "end": 22
+        },
+        {
+          "kind": "li",
+          "start": 23,
+          "end": 33
+        },
+        {
+          "kind": "li",
+          "start": 34,
+          "end": 45
+        },
+        {
+          "kind": "heading",
+          "start": 46,
+          "end": 87
+        },
+        {
+          "kind": "p",
+          "start": 88,
+          "end": 390
+        },
+        {
+          "kind": "p",
+          "start": 391,
+          "end": 810
+        },
+        {
+          "kind": "p",
+          "start": 811,
+          "end": 1335
+        },
+        {
+          "kind": "p",
+          "start": 1336,
+          "end": 1550
+        },
+        {
+          "kind": "li",
+          "start": 1551,
+          "end": 1602
+        },
+        {
+          "kind": "p",
+          "start": 1603,
+          "end": 1769
+        },
+        {
+          "kind": "li",
+          "start": 1770,
+          "end": 1822
+        },
+        {
+          "kind": "p",
+          "start": 1823,
+          "end": 1920
+        },
+        {
+          "kind": "li",
+          "start": 1921,
+          "end": 1972
+        },
+        {
+          "kind": "p",
+          "start": 1973,
+          "end": 2056
+        },
+        {
+          "kind": "li",
+          "start": 2057,
+          "end": 2109
+        },
+        {
+          "kind": "p",
+          "start": 2110,
+          "end": 2201
+        },
+        {
+          "kind": "li",
+          "start": 2202,
+          "end": 2254
+        },
+        {
+          "kind": "p",
+          "start": 2255,
+          "end": 2347
+        },
+        {
+          "kind": "li",
+          "start": 2348,
+          "end": 2400
+        },
+        {
+          "kind": "p",
+          "start": 2401,
+          "end": 2494
+        },
+        {
+          "kind": "li",
+          "start": 2495,
+          "end": 2546
+        },
+        {
+          "kind": "p",
+          "start": 2547,
+          "end": 2633
+        },
+        {
+          "kind": "li",
+          "start": 2634,
+          "end": 2685
+        },
+        {
+          "kind": "p",
+          "start": 2686,
+          "end": 2772
+        },
+        {
+          "kind": "li",
+          "start": 2773,
+          "end": 2821
+        },
+        {
+          "kind": "p",
+          "start": 2822,
+          "end": 2873
+        },
+        {
+          "kind": "li",
+          "start": 2874,
+          "end": 2922
+        },
+        {
+          "kind": "p",
+          "start": 2923,
+          "end": 3068
+        },
+        {
+          "kind": "li",
+          "start": 3069,
+          "end": 3120
+        },
+        {
+          "kind": "p",
+          "start": 3121,
+          "end": 3244
+        },
+        {
+          "kind": "li",
+          "start": 3245,
+          "end": 3292
+        },
+        {
+          "kind": "p",
+          "start": 3293,
+          "end": 3379
+        },
+        {
+          "kind": "li",
+          "start": 3380,
+          "end": 3431
+        },
+        {
+          "kind": "p",
+          "start": 3432,
+          "end": 3520
+        },
+        {
+          "kind": "li",
+          "start": 3521,
+          "end": 3565
+        },
+        {
+          "kind": "p",
+          "start": 3566,
+          "end": 3687
+        },
+        {
+          "kind": "li",
+          "start": 3688,
+          "end": 3735
+        },
+        {
+          "kind": "p",
+          "start": 3736,
+          "end": 3816
+        },
+        {
+          "kind": "li",
+          "start": 3817,
+          "end": 3863
+        },
+        {
+          "kind": "p",
+          "start": 3864,
+          "end": 3977
+        },
+        {
+          "kind": "li",
+          "start": 3978,
+          "end": 4028
+        },
+        {
+          "kind": "p",
+          "start": 4029,
+          "end": 4117
+        },
+        {
+          "kind": "li",
+          "start": 4118,
+          "end": 4165
+        },
+        {
+          "kind": "p",
+          "start": 4166,
+          "end": 4252
+        },
+        {
+          "kind": "li",
+          "start": 4253,
+          "end": 4300
+        },
+        {
+          "kind": "p",
+          "start": 4301,
+          "end": 4396
+        },
+        {
+          "kind": "li",
+          "start": 4397,
+          "end": 4445
+        },
+        {
+          "kind": "p",
+          "start": 4446,
+          "end": 4557
+        },
+        {
+          "kind": "li",
+          "start": 4558,
+          "end": 4621
+        },
+        {
+          "kind": "p",
+          "start": 4622,
+          "end": 4710
+        },
+        {
+          "kind": "li",
+          "start": 4711,
+          "end": 4774
+        },
+        {
+          "kind": "p",
+          "start": 4775,
+          "end": 4871
+        },
+        {
+          "kind": "heading",
+          "start": 4872,
+          "end": 4893
+        },
+        {
+          "kind": "p",
+          "start": 4894,
+          "end": 5221
+        },
+        {
+          "kind": "p",
+          "start": 5222,
+          "end": 5781
+        },
+        {
+          "kind": "p",
+          "start": 5782,
+          "end": 5839
+        },
+        {
+          "kind": "li",
+          "start": 5840,
+          "end": 5887
+        },
+        {
+          "kind": "li",
+          "start": 5888,
+          "end": 5936
+        },
+        {
+          "kind": "heading",
+          "start": 5937,
+          "end": 5979
+        },
+        {
+          "kind": "heading",
+          "start": 5980,
+          "end": 6049
+        },
+        {
+          "kind": "li",
+          "start": 6050,
+          "end": 6113
+        },
+        {
+          "kind": "li",
+          "start": 6114,
+          "end": 6249
+        },
+        {
+          "kind": "li",
+          "start": 6250,
+          "end": 6299
+        },
+        {
+          "kind": "li",
+          "start": 6300,
+          "end": 6438
+        },
+        {
+          "kind": "li",
+          "start": 6439,
+          "end": 6521
+        },
+        {
+          "kind": "li",
+          "start": 6522,
+          "end": 6607
+        },
+        {
+          "kind": "li",
+          "start": 6608,
+          "end": 6672
+        },
+        {
+          "kind": "li",
+          "start": 6673,
+          "end": 6739
+        },
+        {
+          "kind": "li",
+          "start": 6740,
+          "end": 6793
+        },
+        {
+          "kind": "li",
+          "start": 6794,
+          "end": 6874
+        },
+        {
+          "kind": "li",
+          "start": 6875,
+          "end": 6943
+        },
+        {
+          "kind": "li",
+          "start": 6944,
+          "end": 7092
+        },
+        {
+          "kind": "li",
+          "start": 7093,
+          "end": 7180
+        },
+        {
+          "kind": "li",
+          "start": 7181,
+          "end": 7274
+        },
+        {
+          "kind": "li",
+          "start": 7275,
+          "end": 7362
+        },
+        {
+          "kind": "li",
+          "start": 7363,
+          "end": 7443
+        },
+        {
+          "kind": "li",
+          "start": 7444,
+          "end": 7531
+        },
+        {
+          "kind": "li",
+          "start": 7532,
+          "end": 7617
+        },
+        {
+          "kind": "li",
+          "start": 7618,
+          "end": 7711
+        },
+        {
+          "kind": "li",
+          "start": 7712,
+          "end": 7770
+        },
+        {
+          "kind": "li",
+          "start": 7771,
+          "end": 7852
+        },
+        {
+          "kind": "li",
+          "start": 7853,
+          "end": 7942
+        },
+        {
+          "kind": "li",
+          "start": 7943,
+          "end": 8012
+        },
+        {
+          "kind": "heading",
+          "start": 8013,
+          "end": 8037
+        },
+        {
+          "kind": "li",
+          "start": 8038,
+          "end": 8130
+        },
+        {
+          "kind": "li",
+          "start": 8131,
+          "end": 8211
+        },
+        {
+          "kind": "li",
+          "start": 8212,
+          "end": 8265
+        },
+        {
+          "kind": "li",
+          "start": 8266,
+          "end": 8311
+        },
+        {
+          "kind": "li",
+          "start": 8312,
+          "end": 8373
+        },
+        {
+          "kind": "li",
+          "start": 8374,
+          "end": 8477
+        },
+        {
+          "kind": "li",
+          "start": 8478,
+          "end": 8553
+        },
+        {
+          "kind": "li",
+          "start": 8554,
+          "end": 8652
+        },
+        {
+          "kind": "li",
+          "start": 8653,
+          "end": 8703
+        },
+        {
+          "kind": "li",
+          "start": 8704,
+          "end": 8748
+        },
+        {
+          "kind": "li",
+          "start": 8749,
+          "end": 8805
+        },
+        {
+          "kind": "li",
+          "start": 8806,
+          "end": 8862
+        },
+        {
+          "kind": "li",
+          "start": 8863,
+          "end": 8915
+        },
+        {
+          "kind": "li",
+          "start": 8916,
+          "end": 8986
+        },
+        {
+          "kind": "heading",
+          "start": 8987,
+          "end": 8998
+        },
+        {
+          "kind": "li",
+          "start": 8999,
+          "end": 9031
+        },
+        {
+          "kind": "heading",
+          "start": 9032,
+          "end": 9071
+        },
+        {
+          "kind": "heading",
+          "start": 9072,
+          "end": 9098
+        }
+      ]
+    },
+    "sha-sruthitharangam": {
+      "sourceHash": "52b12dab965cada4e79fc803223f7380d338cb3c15d7295916e20720a7526d30",
+      "title": "Sruthitharangam",
+      "summary": "Sruthitharangam provides free cochlear implantation and follow-up assistance, including auditory verbal therapy, maintenance of spares and accessories, and speech processor upgrades, subject to the official eligibility criteria.",
+      "text": "SRUTHITHARANGAM is a state government scheme that provides free cochlear implantation surgery and follow-up assistance, including ‘Surgical assistance for Cochlear Implantation’, ‘Auditory Verbal Habilitation Therapies (AVHT)’, ‘Maintenance of Spares and Accessories’, and ‘speech processor upgrades.’ The scheme began in 2012 under the Social Justice Department and was initially implemented by the Kerala Social Security Mission (KSSM). Later, as part of converging various publicly funded health financing programmes, the Government of Kerala has decided to implement the scheme by the State Health Agency, Kerala, from the year 2023-24.\nThe benefits of the scheme are applicable to resident beneficiaries of the State, excluding those belonging to families of Central/State Government employees and income tax payees. The age-specific eligibility criteria for different categories of assistance under the scheme are as follows:\n• Cochlear Implantation Surgery: Preferably within 3 years of the beneficiary. However, special approval from the Technical Committee may extend eligibility up to 5 years. Cases of profound hearing loss due to post-meningitis injury will be considered without age restrictions, and post-lingual profound hearing loss cases above 5 years up to a specific age will also be considered, subject to the technical committee decision.\n• Speech Processor Upgrade: Eligible up to 25 years of age.\n• Maintenance of Spares & Accessories of the Processor: No age limit.\nMaintenance and processor upgrade benefits under the scheme are extended to implantees who have undergone surgery through schemes other than Sruthitharangam, or through self-funding, crowd-funding, etc., subject to the eligibility criteria mentioned above.\nThe maintenance assistance under the scheme is provided every year with the financial support of concerned LSGIs (₹50,000/beneficiary/FY). For this, vide Government Circular No. DA1/284/284/2023-LSGD dated. 09-11-2023, the concerned LSGI is required to provide the said amount to the concerned bank account of the State Health Agency.\nA State Level Technical Committee (SLTC) constituted vide GO (Rt). No.1530/2023/H&FWD Dated 27.06.2023 for the implementation of Sruthitharangam Scheme is responsible for the scrutiny of the applications received under the scheme and provides necessary guidance for the scheme implementation. The committee convenes its meetings regularly, depending on the receipt of applications. The technical committee comprises the following members.\nSl.No.\nRole\nOffical\n1\nConvenor\nJoint Director (Operations), State Health Agency, Kerala\n2\nMember\nState Nodal Officer, Child Health, National Health Mission, Kerala\n3\nExpert Member\nMember HoD, Asst. Professor of Audiology and Audiologist from the Dept. of ENT, Govt. Medical College, Thiruvananthapuram\n4\nExpert Member\nHoD, Asst. Professor of Audiology and Audiologist from the Dept. of ENT, Govt. Medical College, Kottayam\n5\nExpert Member\nHoD, Asst. Professor of Audiology and Audiologist from the Dept. of ENT, Govt. Medical College, Kozhikode\n6\nExpert Member\nDr. C John Panicker, Good Health ENT Centre, Thiruvananthapuram.\n7\nExpert Member\nDr. Manoj, Managing Director, Dr. Manoj’s ENT Super Specialty Institute & Research Centre, Kozhikkode\n8\nExpert Member\nAudiologist, NISH Thiruvananthapuram\nBeneficiaries can submit their applications for assistance under all three categories in the prescribed format through empanelled hospitals. These applications are then reviewed by the Technical Committee. Once approved, the applications are further processed by the empaneled hospitals in a cashless mode, and the matter of the technical committee decision will be informed to the beneficiary/applicant via a letter through the post. The claim process is managed through the online portal designed for the Arogyakiranam Scheme.\nA state empanelment committee constituted vide G.O. (Rt)No.1580/2024/H&FWD dated 01.07.2024, which is responsible for the technical verifications and evaluations related to the empanelment of new hospitals under the scheme. The list of empanelled hospitals under the scheme is provided below.\nEmpanelled hospitals (for more details, pls click here)\nGovernment Medical College, Thiruvananthapuram\nGovernment Medical College, Kottayam\nGovernment Medical College, Kozhikkode\nAscent Hospital, Perinthalmanna, Malappuram\nDr Manoj’s ENT Hospital, Kozhikkode\nDr Noushad’s ENT Hospital, Ernakulam\nMedical Trust Hospital,Ernakulam\nKIMS Health, Thiruvananthapuram\nBaby Memorial Hospital Ltd, Kozhikkode\nAmrita Institute of Medical sciences and Research centre, Ernakulam\nNational Institute of Speech and Hearing (NISH), Thiruvananthapuram (Audio Verbal Therapy)\nSruthitharangam is a State Government scheme designed and implemented to ensure free cochlear implantation surgery and related services, including auditory verbal therapy, maintenance of external cochlear equipment and speech processor upgrades, for children with profound hearing impairment.\nThe Social Justice Department started the scheme in 2012, initially implementing it through the Kerala Social Security Mission (KSSM). As part of the government policy of bringing publicly funded health benefit schemes under one umbrella, it has been implemented through the State Health Agency since 2023–24. The scheme aims to provide cochlear implantation surgery and related services free of charge through empanelled hospitals.\nUnder the Sruthitharangam eligibility criteria, surgery is normally available to children below 3 years. However, surgery is also available with special approval from the scheme's technical committee for children aged 3 to 5, those with profound hearing loss occurring after speech development up to age 12, and persons with profound hearing loss caused by meningitis regardless of age. Related post-surgery services include a speech processor upgrade (once, up to age 25) and cochlear implant equipment maintenance with funding from local self-government institutions.\nAll local residents in the above beneficiary categories can receive services, except dependants of Central/State Government employees and income tax payers.\nApplications for cochlear implantation surgery, equipment maintenance and processor upgrades must be submitted through hospitals empanelled under the scheme. Application forms are available free of charge from those hospitals. Submit completed applications with supporting documents at the respective hospitals. The hospitals scrutinise the applications and, after the necessary assessments, forward them to the State Health Agency. The scheme's technical committee evaluates and approves applications according to the scheme criteria. Approved applicants receive cashless services through empanelled hospitals. The State Health Agency informs applicants of approval by post.\nThe State Level Technical Committee constituted under GO(Rt) No.1530/2023/H&FWD dated 27-06-2023 is responsible for implementation, application scrutiny and the necessary technical guidance.\nSerial number\nRole\nOfficial\n1\nConvenor\nJoint Director (Operations), State Health Agency, Kerala\n2\nMember\nState Nodal Officer, Child Health, National Health Mission, Kerala\n3\nExpert member\nDepartment of ENT, Government Medical College, Thiruvananthapuram - HoD/Assistant Professor (Audiology), Audiologist\n4\nExpert member\nDepartment of ENT, Government Medical College, Kottayam - HoD/Assistant Professor (Audiology), Audiologist\n5\nExpert member\nDepartment of ENT, Government Medical College, Kozhikode - HoD/Assistant Professor (Audiology), Audiologist\n6\nExpert member\nDr C. John Panicker, Good Health ENT Centre, Thiruvananthapuram\n7\nExpert member\nDr Manoj, Managing Director, Dr Manoj's ENT Super Speciality Institute and Research Centre, Kozhikode\n8\nExpert member\nAudiologist, NISH, Thiruvananthapuram\nThe State Empanelment Committee constituted under G.O.(Rt.) No.1580/2024/H&FWD dated 01-07-2024 carries out technical checks and evaluations for empanelling new hospitals under Sruthitharangam.\nHospitals currently empanelled under the scheme (for more details, please click here)\n1. Government Medical College Hospital, Thiruvananthapuram\n2. Government Medical College Hospital, Kottayam\n3. Government Medical College Hospital, Kozhikode\n4. Ascent Hospital, Perinthalmanna, Malappuram\n5. Dr Manoj's ENT Hospital, Kozhikode\n6. Dr Noushad's ENT Hospital, Ernakulam\n7. Medical Trust Hospital, Ernakulam\n8. KIMS Health, Thiruvananthapuram\n9. Baby Memorial Hospital, Kozhikode\n10. Amrita Institute of Medical Sciences and Research Centre, Ernakulam\n11. National Institute of Speech and Hearing (NISH), Thiruvananthapuram (Audio Verbal Therapy)",
+      "structure": [
+        {
+          "kind": "p",
+          "start": 0,
+          "end": 640
+        },
+        {
+          "kind": "p",
+          "start": 641,
+          "end": 931
+        },
+        {
+          "kind": "p",
+          "start": 932,
+          "end": 1359
+        },
+        {
+          "kind": "p",
+          "start": 1360,
+          "end": 1419
+        },
+        {
+          "kind": "p",
+          "start": 1420,
+          "end": 1489
+        },
+        {
+          "kind": "p",
+          "start": 1490,
+          "end": 1746
+        },
+        {
+          "kind": "p",
+          "start": 1747,
+          "end": 2081
+        },
+        {
+          "kind": "p",
+          "start": 2082,
+          "end": 2520
+        },
+        {
+          "kind": "p",
+          "start": 2521,
+          "end": 2527
+        },
+        {
+          "kind": "p",
+          "start": 2528,
+          "end": 2532
+        },
+        {
+          "kind": "p",
+          "start": 2533,
+          "end": 2540
+        },
+        {
+          "kind": "p",
+          "start": 2541,
+          "end": 2542
+        },
+        {
+          "kind": "p",
+          "start": 2543,
+          "end": 2551
+        },
+        {
+          "kind": "p",
+          "start": 2552,
+          "end": 2608
+        },
+        {
+          "kind": "p",
+          "start": 2609,
+          "end": 2610
+        },
+        {
+          "kind": "p",
+          "start": 2611,
+          "end": 2617
+        },
+        {
+          "kind": "p",
+          "start": 2618,
+          "end": 2684
+        },
+        {
+          "kind": "p",
+          "start": 2685,
+          "end": 2686
+        },
+        {
+          "kind": "p",
+          "start": 2687,
+          "end": 2700
+        },
+        {
+          "kind": "p",
+          "start": 2701,
+          "end": 2822
+        },
+        {
+          "kind": "p",
+          "start": 2823,
+          "end": 2824
+        },
+        {
+          "kind": "p",
+          "start": 2825,
+          "end": 2838
+        },
+        {
+          "kind": "p",
+          "start": 2839,
+          "end": 2943
+        },
+        {
+          "kind": "p",
+          "start": 2944,
+          "end": 2945
+        },
+        {
+          "kind": "p",
+          "start": 2946,
+          "end": 2959
+        },
+        {
+          "kind": "p",
+          "start": 2960,
+          "end": 3065
+        },
+        {
+          "kind": "p",
+          "start": 3066,
+          "end": 3067
+        },
+        {
+          "kind": "p",
+          "start": 3068,
+          "end": 3081
+        },
+        {
+          "kind": "p",
+          "start": 3082,
+          "end": 3146
+        },
+        {
+          "kind": "p",
+          "start": 3147,
+          "end": 3148
+        },
+        {
+          "kind": "p",
+          "start": 3149,
+          "end": 3162
+        },
+        {
+          "kind": "p",
+          "start": 3163,
+          "end": 3264
+        },
+        {
+          "kind": "p",
+          "start": 3265,
+          "end": 3266
+        },
+        {
+          "kind": "p",
+          "start": 3267,
+          "end": 3280
+        },
+        {
+          "kind": "p",
+          "start": 3281,
+          "end": 3317
+        },
+        {
+          "kind": "p",
+          "start": 3318,
+          "end": 3846
+        },
+        {
+          "kind": "p",
+          "start": 3847,
+          "end": 4139
+        },
+        {
+          "kind": "p",
+          "start": 4140,
+          "end": 4195
+        },
+        {
+          "kind": "p",
+          "start": 4196,
+          "end": 4242
+        },
+        {
+          "kind": "p",
+          "start": 4243,
+          "end": 4279
+        },
+        {
+          "kind": "p",
+          "start": 4280,
+          "end": 4318
+        },
+        {
+          "kind": "p",
+          "start": 4319,
+          "end": 4362
+        },
+        {
+          "kind": "p",
+          "start": 4363,
+          "end": 4398
+        },
+        {
+          "kind": "p",
+          "start": 4399,
+          "end": 4435
+        },
+        {
+          "kind": "p",
+          "start": 4436,
+          "end": 4468
+        },
+        {
+          "kind": "p",
+          "start": 4469,
+          "end": 4500
+        },
+        {
+          "kind": "p",
+          "start": 4501,
+          "end": 4539
+        },
+        {
+          "kind": "p",
+          "start": 4540,
+          "end": 4607
+        },
+        {
+          "kind": "p",
+          "start": 4608,
+          "end": 4698
+        },
+        {
+          "kind": "p",
+          "start": 4699,
+          "end": 4991
+        },
+        {
+          "kind": "p",
+          "start": 4992,
+          "end": 5424
+        },
+        {
+          "kind": "p",
+          "start": 5425,
+          "end": 5994
+        },
+        {
+          "kind": "p",
+          "start": 5995,
+          "end": 6151
+        },
+        {
+          "kind": "p",
+          "start": 6152,
+          "end": 6827
+        },
+        {
+          "kind": "p",
+          "start": 6828,
+          "end": 7018
+        },
+        {
+          "kind": "p",
+          "start": 7019,
+          "end": 7032
+        },
+        {
+          "kind": "p",
+          "start": 7033,
+          "end": 7037
+        },
+        {
+          "kind": "p",
+          "start": 7038,
+          "end": 7046
+        },
+        {
+          "kind": "p",
+          "start": 7047,
+          "end": 7048
+        },
+        {
+          "kind": "p",
+          "start": 7049,
+          "end": 7057
+        },
+        {
+          "kind": "p",
+          "start": 7058,
+          "end": 7114
+        },
+        {
+          "kind": "p",
+          "start": 7115,
+          "end": 7116
+        },
+        {
+          "kind": "p",
+          "start": 7117,
+          "end": 7123
+        },
+        {
+          "kind": "p",
+          "start": 7124,
+          "end": 7190
+        },
+        {
+          "kind": "p",
+          "start": 7191,
+          "end": 7192
+        },
+        {
+          "kind": "p",
+          "start": 7193,
+          "end": 7206
+        },
+        {
+          "kind": "p",
+          "start": 7207,
+          "end": 7323
+        },
+        {
+          "kind": "p",
+          "start": 7324,
+          "end": 7325
+        },
+        {
+          "kind": "p",
+          "start": 7326,
+          "end": 7339
+        },
+        {
+          "kind": "p",
+          "start": 7340,
+          "end": 7446
+        },
+        {
+          "kind": "p",
+          "start": 7447,
+          "end": 7448
+        },
+        {
+          "kind": "p",
+          "start": 7449,
+          "end": 7462
+        },
+        {
+          "kind": "p",
+          "start": 7463,
+          "end": 7570
+        },
+        {
+          "kind": "p",
+          "start": 7571,
+          "end": 7572
+        },
+        {
+          "kind": "p",
+          "start": 7573,
+          "end": 7586
+        },
+        {
+          "kind": "p",
+          "start": 7587,
+          "end": 7650
+        },
+        {
+          "kind": "p",
+          "start": 7651,
+          "end": 7652
+        },
+        {
+          "kind": "p",
+          "start": 7653,
+          "end": 7666
+        },
+        {
+          "kind": "p",
+          "start": 7667,
+          "end": 7768
+        },
+        {
+          "kind": "p",
+          "start": 7769,
+          "end": 7770
+        },
+        {
+          "kind": "p",
+          "start": 7771,
+          "end": 7784
+        },
+        {
+          "kind": "p",
+          "start": 7785,
+          "end": 7822
+        },
+        {
+          "kind": "p",
+          "start": 7823,
+          "end": 8016
+        },
+        {
+          "kind": "p",
+          "start": 8017,
+          "end": 8102
+        },
+        {
+          "kind": "p",
+          "start": 8103,
+          "end": 8161
+        },
+        {
+          "kind": "p",
+          "start": 8162,
+          "end": 8210
+        },
+        {
+          "kind": "p",
+          "start": 8211,
+          "end": 8260
+        },
+        {
+          "kind": "p",
+          "start": 8261,
+          "end": 8307
+        },
+        {
+          "kind": "p",
+          "start": 8308,
+          "end": 8345
+        },
+        {
+          "kind": "p",
+          "start": 8346,
+          "end": 8385
+        },
+        {
+          "kind": "p",
+          "start": 8386,
+          "end": 8422
+        },
+        {
+          "kind": "p",
+          "start": 8423,
+          "end": 8457
+        },
+        {
+          "kind": "p",
+          "start": 8458,
+          "end": 8494
+        },
+        {
+          "kind": "p",
+          "start": 8495,
+          "end": 8566
+        },
+        {
+          "kind": "p",
+          "start": 8567,
+          "end": 8661
+        }
+      ]
+    }
+  },
+  "criteria": {},
+  "details": {}
+}

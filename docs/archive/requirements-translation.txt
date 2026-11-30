@@ -1,0 +1,5 @@
+# Install CPU torch separately in CI. Models run locally; no paid AI API.
+transformers==4.57.3
+IndicTransToolkit==1.1.1
+sentencepiece==0.2.1
+sacremoses==0.1.1

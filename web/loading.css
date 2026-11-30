@@ -1,0 +1,45 @@
+/* Content-shaped placeholders are local to data panels, never a page gate.
+   Static fills avoid distracting animation and respect reduced-motion users. */
+.skeleton {
+  display: block;
+  background: var(--line);
+  border-radius: 6px;
+}
+.skeleton-line { height: 12px; width: 100%; margin-bottom: 12px; }
+.skeleton-line.short { width: 58%; }
+.skeleton-title { height: 24px; width: 80%; margin-bottom: 22px; }
+.skeleton-heading { height: 52px; width: 94%; margin-bottom: 18px; }
+.skeleton-heading.short { width: 72%; margin-bottom: 32px; }
+.skeleton-button { width: 190px; height: 54px; margin-top: 28px; border-radius: 8px; }
+.skeleton-icon { width: 44px; height: 44px; border-radius: 11px; margin-bottom: 22px; }
+.skeleton-tile { min-height: 78px; border-radius: 11px; }
+.skeleton-count { width: 78px; height: 12px; }
+.skeleton-card {
+  min-height: 310px;
+  padding: 23px 24px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: var(--surface, #fff);
+}
+.data-loading { width: 100%; }
+.account-pending { padding: 16px 12px; border-top: 1px solid var(--line); margin-top: 5px; }
+.account-pending .skeleton-line { width: 110px; margin: 0; }
+.load-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--cream);
+  color: var(--ink);
+}
+.load-error p { margin-bottom: 4px; }
+.load-error > .icon { margin-top: 4px; }
+.load-error .text-button { padding-bottom: 0; }
+.bookmark-button:disabled { cursor: default; }
+@media (max-width: 600px) {
+  .skeleton-heading { height: 43px; }
+  .skeleton-tile { min-height: 62px; }
+  .skeleton-card { padding: 21px 23px; }
+}

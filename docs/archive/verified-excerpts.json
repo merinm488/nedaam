@@ -1,0 +1,816 @@
+{
+  "suneethi-a36fd66f1177e24f": {
+    "sourceHash": "ce2794eab62f980f2b451654e5a32bd5e75c28f69cd29d86bf3c8c93aa6c4c9c",
+    "titleTranslation": "Vidyakiranam",
+    "textTranslation": "Educational assistance for children of parents with disabilities (one or both parents).",
+    "categories": [
+      "education",
+      "disability"
+    ],
+    "aliases": [
+      "Vidyakiranam"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "student",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant is a student",
+            "ml": "അപേക്ഷകൻ/അപേക്ഷക വിദ്യാർത്ഥിയാണ്"
+          },
+          "evidence": "വിദ്യാകിരണം - ഭിന്നശേഷിയുള്ള മാതാപിതാക്കളുടെ (രണ്ടു പേരും/ ആരെങ്കിലും ഒരാള്‍) മക്കള്‍ക്ക് വിദ്യാഭ്യാസ ധനസഹായം നല്‍കുന്ന പദ്ധതി."
+        },
+        {
+          "field": "parentDisability",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "One or both parents have a disability",
+            "ml": "മാതാപിതാക്കളിൽ ഒരാൾക്കോ ഇരുവർക്കുമോ ഭിന്നശേഷിയുണ്ട്"
+          },
+          "evidence": "വിദ്യാകിരണം - ഭിന്നശേഷിയുള്ള മാതാപിതാക്കളുടെ (രണ്ടു പേരും/ ആരെങ്കിലും ഒരാള്‍) മക്കള്‍ക്ക് വിദ്യാഭ്യാസ ധനസഹായം നല്‍കുന്ന പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-ffe4ba324aaae5cf": {
+    "sourceHash": "4688b85ccd5e26e556cb2f24202e6dea9aebedf29b283a502124186e824a0167",
+    "titleTranslation": "Vidyajyothi",
+    "textTranslation": "Financial assistance for students with disabilities to buy study materials and uniforms.",
+    "categories": [
+      "education",
+      "disability"
+    ],
+    "aliases": [
+      "Vidyajyothi"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "student",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant is a student",
+            "ml": "അപേക്ഷകൻ/അപേക്ഷക വിദ്യാർത്ഥിയാണ്"
+          },
+          "evidence": "വിദ്യാജ്യോതി - ഭിന്നശേഷിയുള്ള വിദ്യാര്‍ഥികള്‍ക്ക് പഠനോപകരണങ്ങളും, യുണിഫോമും വാങ്ങുന്നതിന് ധനസഹായം നല്‍കുന്ന പദ്ധതി"
+        },
+        {
+          "field": "disability",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant has a disability",
+            "ml": "അപേക്ഷകന്/അപേക്ഷകയ്ക്ക് ഭിന്നശേഷിയുണ്ട്"
+          },
+          "evidence": "വിദ്യാജ്യോതി - ഭിന്നശേഷിയുള്ള വിദ്യാര്‍ഥികള്‍ക്ക് പഠനോപകരണങ്ങളും, യുണിഫോമും വാങ്ങുന്നതിന് ധനസഹായം നല്‍കുന്ന പദ്ധതി"
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-0644bf0434f69e76": {
+    "sourceHash": "5ee3a362ec71ec902951bba10dd47bf728f1e702719eea531b19878935a5655e",
+    "titleTranslation": "Scholarship for students with disabilities",
+    "textTranslation": "Scholarship for students with disabilities studying from Class 1 through postgraduate or professional courses.",
+    "categories": [
+      "education",
+      "disability"
+    ],
+    "aliases": [
+      "Scholarship for students with disabilities"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "student",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant is a student",
+            "ml": "അപേക്ഷകൻ/അപേക്ഷക വിദ്യാർത്ഥിയാണ്"
+          },
+          "evidence": "ഭിന്നശേഷി കുട്ടികള്‍ക്കുള്ള സ്കോളര്‍ഷിപ്പ്‌ പദ്ധതി - ഒന്നാം ക്ലാസ്സ്‌ മുതല്‍ PG/പ്രൊഫഷണല്‍ കോഴ്സ് വരെ സ്കൂള്‍/കോളേജുകളില്‍ പഠിക്കുന്ന ഭിന്നശേഷി കുട്ടികള്‍ക്കുള്ള സ്കോളര്‍ഷിപ്പ്‌."
+        },
+        {
+          "field": "disability",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant has a disability",
+            "ml": "അപേക്ഷകന്/അപേക്ഷകയ്ക്ക് ഭിന്നശേഷിയുണ്ട്"
+          },
+          "evidence": "ഭിന്നശേഷി കുട്ടികള്‍ക്കുള്ള സ്കോളര്‍ഷിപ്പ്‌ പദ്ധതി - ഒന്നാം ക്ലാസ്സ്‌ മുതല്‍ PG/പ്രൊഫഷണല്‍ കോഴ്സ് വരെ സ്കൂള്‍/കോളേജുകളില്‍ പഠിക്കുന്ന ഭിന്നശേഷി കുട്ടികള്‍ക്കുള്ള സ്കോളര്‍ഷിപ്പ്‌."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-26dac5afadfee73c": {
+    "sourceHash": "2668b52791d7e1df91babc97405e07cd5e45a51055e69c30f564b54c5ba0bece",
+    "titleTranslation": "Distance education scholarship",
+    "textTranslation": "Support for students with disabilities pursuing degree or postgraduate studies through open university programmes or private registration.",
+    "categories": [
+      "education",
+      "disability"
+    ],
+    "aliases": [
+      "Distance education scholarship"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "student",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant is a student",
+            "ml": "അപേക്ഷകൻ/അപേക്ഷക വിദ്യാർത്ഥിയാണ്"
+          },
+          "evidence": "വിദൂര വിദ്യാഭ്യാസ സ്കോളര്‍ഷിപ്പ്‌ - ഓപ്പണ്‍ യൂണിവേഴ്സിറ്റി പ്രോഗ്രാം, പ്രൈവറ്റ് രജിസ്ട്രേഷന്‍ വഴി ഡിഗ്രി, ബിരുദാനന്തര ബിരുദം പഠിയ്ക്കുന്ന ഭിന്നശേഷിയുള്ള വിദ്യാര്‍ത്ഥികള്‍ക്കുള്ള പദ്ധതി."
+        },
+        {
+          "field": "disability",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant has a disability",
+            "ml": "അപേക്ഷകന്/അപേക്ഷകയ്ക്ക് ഭിന്നശേഷിയുണ്ട്"
+          },
+          "evidence": "വിദൂര വിദ്യാഭ്യാസ സ്കോളര്‍ഷിപ്പ്‌ - ഓപ്പണ്‍ യൂണിവേഴ്സിറ്റി പ്രോഗ്രാം, പ്രൈവറ്റ് രജിസ്ട്രേഷന്‍ വഴി ഡിഗ്രി, ബിരുദാനന്തര ബിരുദം പഠിയ്ക്കുന്ന ഭിന്നശേഷിയുള്ള വിദ്യാര്‍ത്ഥികള്‍ക്കുള്ള പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-a4b3a3a7695d3657": {
+    "sourceHash": "0c5d8cf2cccb2a894d633b5ebdd74ed022eb23d9baa212116af08e83e9335c35",
+    "titleTranslation": "Vijayamritham",
+    "textTranslation": "Cash awards recognising high achievement by students with disabilities in degree, equivalent, postgraduate or professional courses.",
+    "categories": [
+      "education",
+      "disability"
+    ],
+    "aliases": [
+      "Vijayamritham"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "disability",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant has a disability",
+            "ml": "അപേക്ഷകന്/അപേക്ഷകയ്ക്ക് ഭിന്നശേഷിയുണ്ട്"
+          },
+          "evidence": "വിജയാമൃതം - ഡിഗ്രി/തത്തുല്യ കോഴ്സുകൾ, പി.ജി/ പ്രൊഫഷണൽ കോഴ്സുകൾക്ക് ഉന്നത വിജയം കരസ്ഥമാക്കിയ ഭിന്നശേഷിക്കാരായ വിദ്യാർത്ഥികൾക്ക് പ്രോത്സാഹനം എന്ന തരത്തിൽ ക്യാഷ് അവാര്‍ഡ് അനുവദിക്കുന്ന പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-29fdd3a33444de67": {
+    "sourceHash": "04a73e98099e7db273e52c6ee44f035e01a224e3a5a9ff9bc588dc51a4c9f83f",
+    "titleTranslation": "Parinayam — daughters of parents with disabilities",
+    "textTranslation": "Marriage assistance for daughters of parents with disabilities.",
+    "categories": [
+      "women",
+      "disability"
+    ],
+    "aliases": [
+      "Parinayam — daughters of parents with disabilities"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "parentDisability",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "One or both parents have a disability",
+            "ml": "മാതാപിതാക്കളിൽ ഒരാൾക്കോ ഇരുവർക്കുമോ ഭിന്നശേഷിയുണ്ട്"
+          },
+          "evidence": "പരിണയം - ഭിന്നശേഷിക്കാരായ മാതാപിതാക്കളുടെ പെൺമക്കൾക്ക് വിവാഹ ധനസഹായം അനുവദിക്കുന്ന പദ്ധതി"
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-ae8eea37b75af654": {
+    "sourceHash": "88c590a1ab67bc2a760b7837057c8f90fdfaedea0c940de586dc29654d8c1026",
+    "titleTranslation": "Parinayam — women with disabilities",
+    "textTranslation": "Marriage assistance for women with disabilities.",
+    "categories": [
+      "women",
+      "disability"
+    ],
+    "aliases": [
+      "Parinayam — women with disabilities"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "disability",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant has a disability",
+            "ml": "അപേക്ഷകന്/അപേക്ഷകയ്ക്ക് ഭിന്നശേഷിയുണ്ട്"
+          },
+          "evidence": "പരിണയം - ഭിന്നശേഷിക്കാരായ പെൺകുട്ടികൾക്ക് വിവാഹ ധനസഹായം നൽകുന്ന പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-519a207617610d95": {
+    "sourceHash": "d7e5cd75e05674b8279a5301e5e4d8c7bc031ed19396bb7b05cb64c83bdd5915",
+    "titleTranslation": "Niramaya health insurance",
+    "textTranslation": "Health insurance for people with autism, cerebral palsy, intellectual disabilities or multiple disabilities. Confirm covered conditions and current terms on the official portal.",
+    "categories": [
+      "health",
+      "disability"
+    ],
+    "aliases": [
+      "Niramaya health insurance"
+    ],
+    "scope": "central",
+    "rules": {
+      "all": [
+        {
+          "field": "disability",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant has a disability",
+            "ml": "അപേക്ഷകന്/അപേക്ഷകയ്ക്ക് ഭിന്നശേഷിയുണ്ട്"
+          },
+          "evidence": "നിരാമയ - ഓട്ടിസം, സെറിബ്രല്‍ പാല്‍സി, മെന്റല്‍ റിട്ടാര്‍ഡേഷന്‍, മള്‍ട്ടിപ്പിള്‍ ഡിസബിലിറ്റി തുടങ്ങിയ ഭിന്നശേഷിക്കാര്‍ക്കുള്ള ആരോഗ്യ ഇന്‍ഷുറന്‍സ് പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-46b57817d64358c9": {
+    "sourceHash": "32713625391f83778b03df334e7a2ff1ad5f96c95e7bc30e8b2c332773436896",
+    "titleTranslation": "Reader allowance for advocates",
+    "textTranslation": "Reader allowance for advocates with visual disabilities.",
+    "categories": [
+      "employment",
+      "disability"
+    ],
+    "aliases": [
+      "Reader allowance for advocates"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "disability",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant has a disability",
+            "ml": "അപേക്ഷകന്/അപേക്ഷകയ്ക്ക് ഭിന്നശേഷിയുണ്ട്"
+          },
+          "evidence": "കാഴ്ച വൈകല്യമുള്ള അഡ്വക്കേറ്റുമാര്‍ക്കുള്ള പദ്ധതി - കാഴ്ചാ വൈകല്യമുള്ള അഡ്വക്കേറ്റുമാര്‍ക്ക് റീഡേഴ്സ് അലവന്‍സ് അനുവദിയ്ക്കുന്ന പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-bd28762915163e37": {
+    "sourceHash": "b116f72e269ad43b5853b4a5b5fa91c1b4023df50101550ca4b81556fc78a785",
+    "titleTranslation": "Assistive devices",
+    "textTranslation": "Support for providing assistive devices to people with disabilities.",
+    "categories": [
+      "health",
+      "disability"
+    ],
+    "aliases": [
+      "Assistive devices"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "disability",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant has a disability",
+            "ml": "അപേക്ഷകന്/അപേക്ഷകയ്ക്ക് ഭിന്നശേഷിയുണ്ട്"
+          },
+          "evidence": "സഹായ ഉപകരണ വിതരണ പദ്ധതി - ഭിന്നശേഷിക്കാര്‍ക്ക് അസിസ്റ്റീവ് ഡിവൈസ് അനുവദിയ്ക്കുന്നതിനുള്ള പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-ec76c622bafbe1bf": {
+    "sourceHash": "9701ff3749987a643a3c9dd469317722e5e5428061368442a62466201266999d",
+    "titleTranslation": "Disability distress relief fund",
+    "textTranslation": "Medical assistance from the disability distress relief fund.",
+    "categories": [
+      "health",
+      "disability"
+    ],
+    "aliases": [
+      "Disability distress relief fund"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "disability",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant has a disability",
+            "ml": "അപേക്ഷകന്/അപേക്ഷകയ്ക്ക് ഭിന്നശേഷിയുണ്ട്"
+          },
+          "evidence": "വികാലംഗ ദുരിതാശ്വാസ നിധി - വികലാംഗ ദുരിതാശ്വാസ നിധിയില്‍ നിന്നും ചികിത്സാധനസഹായം നല്‍കുന്ന പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-ae508ba8cdceb838": {
+    "sourceHash": "d8e766a74825a64d7e4088a384a956a18ef9e38c4f9dabdae60773da98747b0a",
+    "titleTranslation": "Mathrujyothi",
+    "textTranslation": "Financial assistance for mothers with disabilities to care for their child after childbirth.",
+    "categories": [
+      "women",
+      "disability",
+      "health"
+    ],
+    "aliases": [
+      "Mathrujyothi"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "disability",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant has a disability",
+            "ml": "അപേക്ഷകന്/അപേക്ഷകയ്ക്ക് ഭിന്നശേഷിയുണ്ട്"
+          },
+          "evidence": "മാതൃജ്യോതി പദ്ധതി - ഭിന്നശേഷിക്കാരായ അമ്മമാര്‍ക്ക് പ്രസവാനന്തരം കുഞ്ഞിനെ പരിപാലിയ്ക്കുന്നതിനുള്ള ധനസഹായ പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-9629cc3b4434e663": {
+    "sourceHash": "8cc46a8090ab093e6fb03de69d92897446845f3865d58d81a17052cb0e050f38",
+    "titleTranslation": "Swasraya",
+    "textTranslation": "Self-employment assistance for women in BPL households whose husband has died or abandoned them, and who care for children with severe physical or mental disabilities.",
+    "categories": [
+      "women",
+      "employment",
+      "disability"
+    ],
+    "aliases": [
+      "Swasraya"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "bpl",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The household is in the BPL category",
+            "ml": "കുടുംബം ബി.പി.എൽ വിഭാഗത്തിൽപ്പെടുന്നു"
+          },
+          "evidence": "സ്വാശ്രയ പദ്ധതി - ഭര്‍ത്താവ് മരിച്ച/ഉപേക്ഷിച്ച തീവ്ര ശാരീരിക മാനസിക വെല്ലുവിളി നേരിടുന്ന മകനെ/ മക്കളെ സംരക്ഷിയ്ക്കേണ്ടി വരുന്ന ബി.പി.എല്‍ കുടുംബത്തിലെ സ്ത്രീകള്‍ക്ക് സ്വയം തൊഴില്‍ ധനസഹായ പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-b80454fa27e1b42e": {
+    "sourceHash": "f1705d4790ecaeb07b9c81402b4ade98173c493f6ca51c45951bb964cffb8dfa",
+    "titleTranslation": "Legal guardianship",
+    "textTranslation": "Legal guardianship for people aged over 18 with disabilities covered by the National Trust Act.",
+    "categories": [
+      "disability"
+    ],
+    "aliases": [
+      "Legal guardianship"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "disability",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant has a disability",
+            "ml": "അപേക്ഷകന്/അപേക്ഷകയ്ക്ക് ഭിന്നശേഷിയുണ്ട്"
+          },
+          "evidence": "നിയമപരമായ രക്ഷാകർതൃത്വം - നാഷണല്‍ ട്രസ്റ്റ്‌ ആക്ട്‌ പരിധിയില്‍ വരുന്ന ഭിന്നശേഷിക്കാര്‍ക്ക് 18 വയസ്സിന് ശേഷം നിയമപരമായ കാര്യങ്ങള്‍ ചെയ്യുന്നതിന് രക്ഷിതാക്കള്‍ക്ക് നിയമപരമായ രക്ഷാകര്‍തൃത്വം നല്‍കുന്ന പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-6bc639438f2c68f3": {
+    "sourceHash": "41fb482f825ebcaf7b1ab34346a94aab376c244309bf76589f4e3c5587b38b16",
+    "titleTranslation": "Scholarship for transgender students",
+    "textTranslation": "Scholarship for transgender students from Class 7 through diploma, degree and postgraduate studies.",
+    "categories": [
+      "education",
+      "transgender"
+    ],
+    "aliases": [
+      "Scholarship for transgender students"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "student",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant is a student",
+            "ml": "അപേക്ഷകൻ/അപേക്ഷക വിദ്യാർത്ഥിയാണ്"
+          },
+          "evidence": "ട്രാന്‍സ്ജെന്‍ഡര്‍ വിദ്യാര്‍ത്ഥികള്‍ക്കുള്ള സ്കോളര്‍ഷിപ്പ്‌ - ഏഴാം ക്ലാസ്സ്‌ മുതല്‍ ഡിപ്ലോമ/ഡിഗ്രീ/പിജി തലം വരെ ട്രാന്‍സ്ജെന്‍ഡര്‍ വിദ്യാര്‍ത്ഥികള്‍ക്കുള്ള സ്കോളര്‍ഷിപ്പ്‌."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-0613e59e7c0607ac": {
+    "sourceHash": "ceb51abcb60c2681344d33cacff8746c6a21ac5588d6c6934387d087c1fb75be",
+    "titleTranslation": "Saphalam",
+    "textTranslation": "Financial assistance of up to one lakh rupees for transgender people pursuing professional degree or diploma courses. Confirm the current amount and conditions with the department.",
+    "categories": [
+      "education",
+      "transgender"
+    ],
+    "aliases": [
+      "Saphalam"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "student",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant is a student",
+            "ml": "അപേക്ഷകൻ/അപേക്ഷക വിദ്യാർത്ഥിയാണ്"
+          },
+          "evidence": "സഫലം പദ്ധതി - ഡിഗ്രീ/ഡിപ്ലോമ തലത്തിലുള്ള പ്രൊഫഷണല്‍ കോഴ്സുകള്‍ പഠിക്കുന്നതിനായി ഒരു ലക്ഷം രൂപ വരെ ധനസഹായം അനുവദിക്കുന്ന പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-dec827b236f0967a": {
+    "sourceHash": "36352d87b75ce394750e6b2f833bec83935ae995b1de2d5580acdba23bc609d6",
+    "titleTranslation": "Hostel support for transgender students",
+    "textTranslation": "Hostel or accommodation assistance for transgender students.",
+    "categories": [
+      "education",
+      "transgender",
+      "housing"
+    ],
+    "aliases": [
+      "Hostel support for transgender students"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "student",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant is a student",
+            "ml": "അപേക്ഷകൻ/അപേക്ഷക വിദ്യാർത്ഥിയാണ്"
+          },
+          "evidence": "ഹോസ്റ്റല്‍ സൗകര്യം - ട്രാന്‍സ്ജെന്‍ഡര്‍ വിദ്യാര്‍ത്ഥികള്‍ക്ക് ഹോസ്റ്റല്‍ സൗകര്യം/ താമസസൗകര്യം ധനസഹായം അനുവദിക്കുന്ന പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-4b6c3fb7849572fd": {
+    "sourceHash": "ce4648ac8789e0dd442ad074e91840b0c325e43f05d7586dcb0002d1e3aa6365",
+    "titleTranslation": "Gender-affirming surgery assistance",
+    "textTranslation": "Financial assistance for transgender people who have undergone gender-affirming surgery.",
+    "categories": [
+      "health",
+      "transgender"
+    ],
+    "aliases": [
+      "Gender-affirming surgery assistance"
+    ],
+    "scope": "state",
+    "rules": null,
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-2ecf558e00b34d52": {
+    "sourceHash": "835b8f5eb42df4a4b0f0cc23aeed0f7a0a5f0fe58fe0a0142943008678ba394b",
+    "titleTranslation": "Post-surgery support",
+    "textTranslation": "Financial assistance for nutrition and follow-up care for transgender people after gender-affirming surgery.",
+    "categories": [
+      "health",
+      "transgender"
+    ],
+    "aliases": [
+      "Post-surgery support"
+    ],
+    "scope": "state",
+    "rules": null,
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-1cd2de04c407f1e3": {
+    "sourceHash": "5799013f9c2ca3e16a7cd812b313b08ab877b8642ed5368894bcc07a2f3f5a48",
+    "titleTranslation": "Marriage assistance for transgender couples",
+    "textTranslation": "Marriage assistance for transgender couples.",
+    "categories": [
+      "transgender"
+    ],
+    "aliases": [
+      "Marriage assistance for transgender couples"
+    ],
+    "scope": "state",
+    "rules": null,
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-94614c457b05ce86": {
+    "sourceHash": "7f17b0f74a53d37c732dce542bbf0730c3f0556e334d7b3fc7f1c01b4b119915",
+    "titleTranslation": "Education assistance for children of prisoners",
+    "textTranslation": "Educational assistance for children of people in prison.",
+    "categories": [
+      "education"
+    ],
+    "aliases": [
+      "Education assistance for children of prisoners"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "student",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant is a student",
+            "ml": "അപേക്ഷകൻ/അപേക്ഷക വിദ്യാർത്ഥിയാണ്"
+          },
+          "evidence": "വിദ്യാഭ്യാസ ധനസഹായ പദ്ധതി - ജയിലിൽ കഴിയുന്നവരുടെ മക്കള്‍ക്കുളള വിദ്യാഭ്യാസ ധനസഹായം നല്‍കുന്ന പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-9a561f627c804519": {
+    "sourceHash": "5c407e2594addb271a851698ba29716f297be9a7c89b11424a50ad6dd5f8636f",
+    "titleTranslation": "Professional education assistance",
+    "textTranslation": "Assistance for professional education for children of people in prison.",
+    "categories": [
+      "education"
+    ],
+    "aliases": [
+      "Professional education assistance"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "student",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant is a student",
+            "ml": "അപേക്ഷകൻ/അപേക്ഷക വിദ്യാർത്ഥിയാണ്"
+          },
+          "evidence": "പ്രൊഫഷണൽ വിദ്യാഭ്യാസ ധനസഹായ പദ്ധതി - ജയിലിൽ കഴിയുന്നവരുടെ മക്കള്‍ക്കുളള പ്രൊഫഷണൽ വിദ്യാഭ്യാസ ധനസഹായം."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-ac46ae62b2803cf0": {
+    "sourceHash": "8b02781698675df28f845c34fb0831e1cb109999a30bbcb3ca7ca88503208463",
+    "titleTranslation": "Self-employment assistance after release",
+    "textTranslation": "Self-employment assistance for people released from prison.",
+    "categories": [
+      "employment"
+    ],
+    "aliases": [
+      "Self-employment assistance after release"
+    ],
+    "scope": "state",
+    "rules": null,
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-5815fc4c42eeeb4d": {
+    "sourceHash": "e6e8512833a5cebc7c917c6d736e53b639cbc329e3fc1fe2e87f90c2e26d1d54",
+    "titleTranslation": "Self-employment for dependants of prisoners",
+    "textTranslation": "Self-employment assistance for dependants of people in prison.",
+    "categories": [
+      "employment"
+    ],
+    "aliases": [
+      "Self-employment for dependants of prisoners"
+    ],
+    "scope": "state",
+    "rules": null,
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-844778a2c9ee391c": {
+    "sourceHash": "f8f2d0bea0b28d1c6bf756dc630e5ade1f18487171fba8280092ec629d70c9d6",
+    "titleTranslation": "Marriage assistance for daughters of prisoners",
+    "textTranslation": "Marriage assistance for daughters of people serving prison sentences.",
+    "categories": [
+      "women"
+    ],
+    "aliases": [
+      "Marriage assistance for daughters of prisoners"
+    ],
+    "scope": "state",
+    "rules": null,
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-aefd6515307862a4": {
+    "sourceHash": "8646cb315554195aee866e4c621c33a4f58d16e9c568c9647c1e13d998e65dbf",
+    "titleTranslation": "Education support for children of victims",
+    "textTranslation": "Educational assistance for children of people who died, became bedridden or were seriously injured as a result of violence.",
+    "categories": [
+      "education"
+    ],
+    "aliases": [
+      "Education support for children of victims"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "student",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The applicant is a student",
+            "ml": "അപേക്ഷകൻ/അപേക്ഷക വിദ്യാർത്ഥിയാണ്"
+          },
+          "evidence": "അതിക്രമത്തിനിരയായി മരണപ്പെടുകയോ/കിടപ്പിലാവുകയോ/ഗുരുതരമായി പരിക്കേല്‍ക്കുകയോ ചെയ്തവരുടെ മക്കള്‍ക്കുളള വിദ്യാഭ്യാസ ധനസഹായം"
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-ca6462363cb06e01": {
+    "sourceHash": "d99da53f4e4e87e5417366b8e015337e3625a4d369ecf3800027eba62be6ba55",
+    "titleTranslation": "Livelihood support for victims and dependants",
+    "textTranslation": "Self-employment assistance for dependants of people who died as a result of violence, or for people seriously injured by violence.",
+    "categories": [
+      "employment"
+    ],
+    "aliases": [
+      "Livelihood support for victims and dependants"
+    ],
+    "scope": "state",
+    "rules": null,
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-789cfb3f4131b5f5": {
+    "sourceHash": "ffb202accd36b01ece386771559d1f91e1df76c0a46fd7c69df8aab93d800081",
+    "titleTranslation": "Financial assistance for probationers",
+    "textTranslation": "Financial assistance for probationers under supervision.",
+    "categories": [
+      "employment"
+    ],
+    "aliases": [
+      "Financial assistance for probationers"
+    ],
+    "scope": "state",
+    "rules": null,
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-d7542bbf5f2dab04": {
+    "sourceHash": "9d43043b73352df0df5fc795b4feb682a7ec414793d698f15e235c15de6cae96",
+    "titleTranslation": "Vayomadhuram",
+    "textTranslation": "Free glucometers for older people in BPL households.",
+    "categories": [
+      "seniors",
+      "health"
+    ],
+    "aliases": [
+      "Vayomadhuram"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "bpl",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The household is in the BPL category",
+            "ml": "കുടുംബം ബി.പി.എൽ വിഭാഗത്തിൽപ്പെടുന്നു"
+          },
+          "evidence": "വയോമധുരം – ബി.പി.എല്‍ കുടുംബത്തില്‍പ്പെട്ട വയോജനങ്ങള്‍ക്ക് സൗജന്യ ഗ്ലൂക്കോമീറ്റർ വിതരണം."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-5f6e6181de4842e0": {
+    "sourceHash": "62ab3cfbbba53faf6bf1b9808f243da9dbe50bd30353b55f56ff8e00a9009eeb",
+    "titleTranslation": "Mandahasam",
+    "textTranslation": "Dentures for senior citizens living below the poverty line.",
+    "categories": [
+      "seniors",
+      "health"
+    ],
+    "aliases": [
+      "Mandahasam"
+    ],
+    "scope": "state",
+    "rules": {
+      "all": [
+        {
+          "field": "bpl",
+          "op": "eq",
+          "value": true,
+          "label": {
+            "en": "The household is in the BPL category",
+            "ml": "കുടുംബം ബി.പി.എൽ വിഭാഗത്തിൽപ്പെടുന്നു"
+          },
+          "evidence": "മന്ദഹാസം - ദാരിദ്ര്യ രേഖയ്ക്ക് താഴെയുള്ള മുതിര്‍ന്ന പൗരന്മാര്‍ക്ക് കൃത്രിമ ദന്തനിര നല്‍കുന്നതിനുള്ള പദ്ധതി."
+        }
+      ]
+    },
+    "documents": [],
+    "steps": []
+  },
+  "suneethi-681da25a9837fc41": {
+    "sourceHash": "e9a12d881889742d5830cdee74b7b394a6d481f00e92c225bb76127987e83f13",
+    "titleTranslation": "Inter-caste marriage assistance",
+    "textTranslation": "Financial assistance for couples experiencing financial difficulties following an inter-caste marriage.",
+    "categories": [
+      "women"
+    ],
+    "aliases": [
+      "Inter-caste marriage assistance"
+    ],
+    "scope": "state",
+    "rules": null,
+    "documents": [],
+    "steps": []
+  }
+}

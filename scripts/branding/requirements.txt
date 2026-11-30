@@ -1,0 +1,2 @@
+# Optional, local-only asset preparation; never part of the deployed app.
+Pillow==11.3.0

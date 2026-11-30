@@ -1,0 +1,15 @@
+import { readFile } from 'node:fs/promises';
+import { createPrivateKey, sign } from 'node:crypto';
+import { validateCatalogue } from '../api/schema.js';
+const file=process.argv[2]||'artifacts/catalogue.json';
+const body=await readFile(file,'utf8');
+const error=validateCatalogue(JSON.parse(body));if(error)throw new Error(error);
+const url=new URL('/api/import',process.env.NEDAAM_APP_URL||'https://mer-nedaam.fazt.sh');
+if(url.protocol!=='https:'||url.hostname!=='mer-nedaam.fazt.sh'||url.port)throw new Error('Refusing to send a signed import to an unapproved destination');
+const pem=process.env.NEDAAM_IMPORT_PRIVATE_KEY||(process.argv.includes('--local-key')?await readFile(new URL('../.local/import-private.pem',import.meta.url),'utf8'):null);
+if(!pem)throw new Error('Set the GitHub Actions secret NEDAAM_IMPORT_PRIVATE_KEY. Do not commit the private key.');
+const signature=sign(null,Buffer.from(body),createPrivateKey(pem)).toString('base64');
+const response=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json','User-Agent':'NedaamPublisher/0.1','X-Nedaam-Signature':signature},body,redirect:'error',signal:AbortSignal.timeout(30000)});
+if(!response.ok)throw new Error('Import refused with HTTP '+response.status+'; inspect catalogue validation and run freshness.');
+const result=await response.json();
+console.log(JSON.stringify({ok:result.ok,runId:result.runId,duplicate:result.duplicate}));

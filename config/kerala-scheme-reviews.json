@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "method": "AI-assisted source-text review",
+  "note": "Recent official reports describe these schemes as launched or being implemented. This is not confirmation of an open application window, statewide availability, complete eligibility, or exhaustive portal coverage. Pilot and location limits are retained in the official text. Unreviewed news, expired campaigns, planned-only infrastructure and existing pension/LSG schemes are not imported as new schemes.",
+  "schemes": [
+    {
+      "id": "kerala-folklore-training-stipend",
+      "path": "/whatsnewdetailwise/MTkxOTUzODQyNi45Ng==",
+      "department": "government",
+      "categories": [
+        "education"
+      ],
+      "reviewedAt": "2026-11-30T07:59:31.220Z",
+      "validUntil": "2026-12-10T18:29:59.999Z",
+      "hashes": {
+        "en": "2a43074c882353206d201ac7db937c99bc384bd67e92c5c72e0f3388f7d2f161",
+        "ml": "b246f60be584d6887fd7722cf14a8da202658a109ba216e144b2ce0bb5a6dcec"
+      },
+      "evidence": "The deadline to apply for the one-year stipend offered by the Kerala Folklore Academy to students aged 10 to 17 for training in traditional arts has been extended to December 10. The application form and details of the terms and conditions are available at www.keralafolklore.org.",
+      "summary": {
+        "en": [
+          "The deadline to apply for the one-year stipend offered by the Kerala Folklore Academy to students aged 10 to 17 for training in traditional arts has been extended to December 10. The application form and details of the terms and conditions are available at www.keralafolklore.org."
+        ],
+        "ml": [
+          "നാടൻകലകളിൽ പരിശീലനം നേടുന്നതിന് 10 മുതൽ 17 വയസ്സ് വരെയുള്ള വിദ്യാർഥികൾക്ക് കേരള ഫോക്‌ലോർ അക്കാദമി നൽകുന്ന ഒരു വർഷത്തെ സ്റ്റൈപ്പന്റിന് അപേക്ഷിക്കാനുള്ള തീയതി ഡിസംബർ 10 വരെ നീട്ടി. അപേക്ഷാഫോറവും നിയമാവലിയും www.keralafolklore.org ൽ ലഭ്യമാണ്."
+        ]
+      },
+      "applicationWindow": {
+        "deadline": "2026-12-10",
+        "evidence": "The deadline to apply for the one-year stipend offered by the Kerala Folklore Academy to students aged 10 to 17 for training in traditional arts has been extended to December 10. The application form and details of the terms and conditions are available at www.keralafolklore.org."
+      }
+    },
+    {
+      "id": "kerala-speak-up-to-stand-up",
+      "path": "/articledetail/MTEyOTk3NDU5MS4yNA==/0",
+      "department": "women-child",
+      "categories": [
+        "women",
+        "employment"
+      ],
+      "reviewedAt": "2026-11-30T07:56:57.918Z",
+      "validUntil": "2026-12-30T07:56:57.919Z",
+      "hashes": {
+        "en": "b0a70019b1659146bb4194436861cd171ce4181f345f3bc069b0100224d93271",
+        "ml": "9a9d2abacf15e491045890c24b3ad2454d22cf08f0431d72307078d3108b2665"
+      },
+      "evidence": "The Department of Women and Child Development is implementing the 'SPEAK UP TO STAND UP' initiative to provide comprehensive support, rehabilitation and economic empowerment to women who have survived violence. The initiative aims to help them rebuild their lives with confidence, dignity and financial independence.",
+      "criteria": {
+        "en": [],
+        "ml": []
+      },
+      "summary": {
+        "en": [
+          "The Department of Women and Child Development is implementing the 'SPEAK UP TO STAND UP' initiative to provide comprehensive support, rehabilitation and economic empowerment to women who have survived violence. The initiative aims to help them rebuild their lives with confidence, dignity and financial independence.",
+          "The support will cover safe accommodation, counselling, psychosocial care, free legal assistance, continuation of education, skill training, employment and livelihood opportunities. Survivors will also receive assistance in setting up their own ventures by accessing self-employment schemes of the Women's Development Corporation and opportunities through the Kudumbashree network. These measures are intended to help them achieve lasting financial independence.",
+          "The project will initially be implemented on a pilot basis in selected districts of Kerala. Its progress and effectiveness will be reviewed and assessed before extending it to all districts."
+        ],
+        "ml": [
+          "അതിക്രമങ്ങളെ അതിജീവിച്ച സ്ത്രീകൾക്ക് സമഗ്ര പിന്തുണയും സാമ്പത്തിക ശാക്തീകരണവും ഉറപ്പാക്കി ആത്മവിശ്വാസത്തോടെ ജീവിതം പുനർനിർമിക്കാനും സ്വയംപര്യാപ്തത കൈവരിക്കാനും ലക്ഷ്യമിട്ട് വനിതാ ശിശുവികസന വകുപ്പ് 'SPEAK UP TO STAND UP' പദ്ധതി നടപ്പാക്കുന്നു. ഗാർഹികാതിക്രമം നേരിടുന്ന സ്ത്രീകൾക്ക് അടിയന്തര സംരക്ഷണം ഉറപ്പാക്കുന്നതിനപ്പുറം, ദീർഘകാല പുനരധിവാസം, സാമൂഹിക പിന്തുണ, വിദ്യാഭ്യാസം, നൈപുണ്യ വികസനം, സാമ്പത്തിക സ്വയംപര്യാപ്തത എന്നിവയിലേക്കുള്ള പിന്തുണ ശക്തിപ്പെടുത്തുകയാണ് ഈ പദ്ധതിയുടെ ലക്ഷ്യം. അതിജീവിതരുടെ പുനരധിവാസവും സാമ്പത്തിക സ്വാശ്രയത്വവും ഉറപ്പാക്കുന്ന പദ്ധതിയിലൂടെ അവർക്ക് പുതിയ ജീവിതസാഹചര്യങ്ങൾ സൃഷ്ടിക്കാനും സ്വയംപര്യാപ്തതയിലേക്ക് ഉയരാനും പദ്ധതി സഹായകരമാകും. കേരള പോലീസ് ആവിഷ്‌കരിച്ച 'SPEAK UP' പദ്ധതിയുടെ തുടർച്ചയായി വനിതാ ശിശുവികസന വകുപ്പ്, സംസ്ഥാന വനിതാ വികസന കോർപ്പറേഷൻ, കേരള വനിതാ കമ്മിഷൻ എന്നിവയുടെ സംയുക്ത സഹകരണത്തോടെയാണ് പദ്ധതി നടപ്പാക്കുന്നത്.",
+          "അതിജീവിതരുടെ ആവശ്യങ്ങൾക്കനുസരിച്ചുള്ള സമഗ്ര പുനരധിവാസവും ശാക്തീകരണവുമാണ് പദ്ധതി ലക്ഷ്യമിടുന്നത്. ഇതിനായി വ്യക്തിഗത അതിജീവിത പുനരധിവാസ-ശാക്തീകരണ മാതൃക (Individual Survivor Rehabilitation and Empowerment Model - ISREM) നടപ്പാക്കും. പദ്ധതിയുടെ പിന്തുണ സ്വീകരിക്കാൻ താൽപര്യമുള്ള ഓരോ അതിജീവിതയുടെയും ആവശ്യങ്ങൾ, മുൻഗണനകൾ, താൽപര്യങ്ങൾ, കഴിവുകൾ എന്നിവ വിലയിരുത്തി അവരുടെ പൂർണമായ അറിവോടെയും സമ്മതത്തോടെയും വ്യക്തിഗത അതിജീവിത പുനരധിവാസ പദ്ധതി (Individual Survivor Rehabilitation Plan - ISRP) തയ്യാറാക്കും. ഇതിന്റെ ഭാഗമായി സുരക്ഷിത താമസം, കൗൺസിലിങ്, മാനസിക-സാമൂഹിക പിന്തുണ, സൗജന്യ നിയമസഹായം, തുടർവിദ്യാഭ്യാസത്തിനുള്ള അവസരങ്ങൾ, നൈപുണ്യ പരിശീലനം, തൊഴിൽ, ഉപജീവന മാർഗങ്ങൾ എന്നിവ ഉറപ്പാക്കും. വനിതാ വികസന കോർപ്പറേഷന്റെ സ്വയംതൊഴിൽ പദ്ധതികളും കുടുംബശ്രീ സംവിധാനങ്ങളും പ്രയോജനപ്പെടുത്തി സംരംഭങ്ങൾ ആരംഭിക്കുന്നതിനും സാമ്പത്തിക സ്വാശ്രയത്വം കൈവരിക്കുന്നതിനും പിന്തുണ നൽകും. വനിതാ പ്രൊട്ടക്ഷൻ ഓഫീസർമാർ, 181 മിത്ര ഹെൽപ്പ് ലൈൻ, സഖി വൺ സ്റ്റോപ്പ് സെന്ററുകൾ എന്നിവയുടെ ഏകോപനത്തിലൂടെ അടിയന്തര സംരക്ഷണം മുതൽ തുടർപുനരധിവാസം വരെയുള്ള സേവനങ്ങൾ ലഭ്യമാക്കും.",
+        "കേരളത്തിലെ തിരഞ്ഞെടുത്ത ജില്ലകളിൽ പൈലറ്റ് അടിസ്ഥാനത്തിൽ പദ്ധതി നടപ്പാക്കും. തുടർന്ന് പുരോഗതി നിരീക്ഷിച്ച്, വിലയിരുത്തി സംസ്ഥാനത്തെ മുഴുവൻ ജില്ലകളിലേക്കും വ്യാപിപ്പിക്കും. അതിജീവിതർക്ക് ആവശ്യമായ സേവനങ്ങൾ ഏകോപിതമായി ലഭ്യമാക്കുന്നതിനും ജീവിതം പുനർനിർമിക്കുന്നതിനും, സ്വന്തം ഭാവിയെക്കുറിച്ച് സ്വതന്ത്രമായ തീരുമാനങ്ങൾ എടുക്കുന്നതിനുമുള്ള, സുസ്ഥിരമായ ഒരു സ്ഥാപനതല പിന്തുണാ സംവിധാനം രൂപപ്പെടുത്തുകയാണ് 'SPEAK UP TO STAND UP' പദ്ധതി."
+        ]
+      }
+    },
+    {
+      "id": "kerala-students-savings-scheme",
+      "path": "/articledetail/MTEyNzM0Nzk2NS4wNA==/0",
+      "department": "education",
+      "categories": [
+        "education"
+      ],
+      "reviewedAt": "2026-11-30T07:56:57.918Z",
+      "validUntil": "2026-12-30T07:56:57.919Z",
+      "hashes": {
+        "en": "6d4f0bd8975305b68e591dc557349561f8f284512b45fe83a5130bd41d36793b",
+        "ml": "fa557bb3bea5b9ec9eff0c853cb626d14139dec6efa636a299f4a8b46c88c68d"
+      },
+      "evidence": "The scheme is implemented by the Government of Keralam through the joint efforts of the National Savings (Finance) Department, the General Education Department, and the Directorate of Treasuries. It aims to help students understand the value of saving and develop financial discipline from their school days. Every deposit made by a student is entered in their passbook, and the amount is transferred to the school's Treasury Savings Bank (TSB) account.",
+      "summary": {
+        "en": [
+          "The Students' Savings Scheme, which encourages schoolchildren to develop the habit of saving from an early age, has moved to a fully digital system. The scheme covers students from Classes 1 to 12 in government and government-aided schools. To make its implementation easier and more transparent, the Kerala Infrastructure and Technology for Education (KITE) has developed a dedicated web portal, studentssaving.kite.kerala.gov.in.",
+          "The deposited amount earns interest at the prevailing Treasury rate until it is withdrawn. Schools can also earn additional income by converting the deposits into fixed deposits. From 2026 onwards, details of every deposit, withdrawal, and interest earned will be recorded through the new portal. Officials at different levels, from class teachers to the Director of National Savings, will have access to the system."
+        ],
+        "ml": [
+          "സർക്കാർ, എയ്ഡഡ് സ്കൂളുകളിലെ ഒന്നു മുതൽ പന്ത്രണ്ടാം ക്ലാസ് വരെയുള്ള വിദ്യാർഥികളിൽ ചെറുപ്രായത്തിൽത്തന്നെ സമ്പാദ്യശീലം വളർത്തുന്നതിനായി നടപ്പാക്കുന്ന സ്റ്റുഡന്റ്സ് സേവിംഗ്സ് സ്കീം (വിദ്യാർഥി സമ്പാദ്യ പദ്ധതി) പൂർണമായും ഡിജിറ്റൽ സംവിധാനത്തിൽ. പദ്ധതിയുടെ പ്രവർത്തനങ്ങൾ കൂടുതൽ കാര്യക്ഷമവും സുതാര്യവുമാക്കുന്നതിനായി കേരള ഇൻഫ്രാസ്ട്രക്ചർ ആൻഡ് ടെക്നോളജി ഫോർ എഡ്യൂക്കേഷൻ (കൈറ്റ്) തയ്യാറാക്കിയ വെബ് പോർട്ടൽ studentssaving.kite.kerala.gov.in പ്രവർത്തനസജ്ജമായി.",
+          "വിദ്യാർഥികൾ നിക്ഷേപിക്കുന്ന തുകയ്ക്ക് പിൻവലിക്കുന്നതുവരെ ട്രഷറി നിരക്കിലുള്ള പലിശ ലഭിക്കും. നിക്ഷേപത്തുക സ്ഥിരനിക്ഷേപമായി (Fixed Deposit) മാറ്റുന്നതിലൂടെ സ്കൂളുകൾക്ക് അധിക വരുമാനം നേടാനും സാധിക്കും. 2026 മുതൽ ഓരോ നിക്ഷേപത്തിന്റെയും പിൻവലിക്കലിന്റെയും പലിശയുടെയും വിവരങ്ങൾ പോർട്ടലിൽ കൃത്യമായി രേഖപ്പെടുത്തുന്നതിനുള്ള സംവിധാനവും ഒരുക്കിയിട്ടുണ്ട്. ക്ലാസ് അധ്യാപകർ മുതൽ നാഷണൽ സേവിംഗ്സ് ഡയറക്ടർ വരെയുള്ള ബന്ധപ്പെട്ട ഉദ്യോഗസ്ഥർക്ക് പോർട്ടലിൽ ലോഗിൻ ചെയ്യാം."
+        ]
+      }
+    },
+    {
+      "id": "kerala-kudumbashree-campus",
+      "path": "/articledetail/MTEyNjgyMjYzOS44/0",
+      "department": "local-government",
+      "categories": [
+        "women",
+        "education",
+        "employment"
+      ],
+      "reviewedAt": "2026-11-30T07:56:57.918Z",
+      "validUntil": "2026-12-30T07:56:57.919Z",
+      "hashes": {
+        "en": "42d76bcd7ac196af156f7931635d10b152e78ed4f9e2ab97ff6c24c39d96774a",
+        "ml": "c201c636331de46491251bbcb0194a7040802bfe8b0e2ebe98aa74ec72597fff"
+      },
+      "evidence": "Under the leadership of the Local Self-Government Department, Kudumbashree has launched the 'Kudumbashree @ Campus' initiative to promote vocational skills and financial self-reliance among female college students alongside their formal education. The project aims to provide students in Arts and Science colleges and professional colleges with opportunities to acquire job-related skills and generate income through their own entrepreneurial ventures while pursuing their studies.",
+      "summary": {
+        "en": [
+          "Under the leadership of the Local Self-Government Department, Kudumbashree has launched the 'Kudumbashree @ Campus' initiative to promote vocational skills and financial self-reliance among female college students alongside their formal education. The project aims to provide students in Arts and Science colleges and professional colleges with opportunities to acquire job-related skills and generate income through their own entrepreneurial ventures while pursuing their studies.",
+          "The project is implemented by forming special Kudumbashree groups comprising female college students. Kudumbashree provides support in identifying entrepreneurial ideas and developing them into viable ventures. The initiative also covers training, entrepreneurial guidance, financial assistance, and marketing support. By providing the necessary guidance at every stage, from the initial conceptualisation of an idea to the growth of an enterprise, the project helps female students establish and run their own ventures."
+        ],
+        "ml": [
+          "വിദ്യാഭ്യാസത്തോടൊപ്പം തൊഴിൽ നൈപുണ്യവും സാമ്പത്തിക സ്വയംപര്യാപ്തതയും ഉറപ്പാക്കുന്നതിനായി തദ്ദേശ സ്വയംഭരണ വകുപ്പിന്റെ നേതൃത്വത്തിൽ കുടുംബശ്രീ @ ക്യാമ്പസ് പദ്ധതിയുമായി കുടുംബശ്രീ. ആർട്സ് ആൻഡ് സയൻസ് കോളേജുകളിലെയും പ്രൊഫഷണൽ കോളേജുകളിലെയും വിദ്യാർഥിനികൾക്ക് പഠനത്തോടൊപ്പം തൊഴിൽ നൈപുണ്യം നേടാനും സ്വന്തം സംരംഭങ്ങളിലൂടെ വരുമാനം കണ്ടെത്താനും അവസരമൊരുക്കുകയാണ് പദ്ധതിയുടെ ലക്ഷ്യം.",
+          "കോളേജുകളിൽ വിദ്യാർഥിനികളെ ഉൾപ്പെടുത്തി പ്രത്യേക കുടുംബശ്രീ ഗ്രൂപ്പുകൾ രൂപീകരിച്ചാണ് പദ്ധതി നടപ്പാക്കുന്നത്. സംരംഭക ആശയങ്ങൾ കണ്ടെത്തുന്നതും അവയെ പ്രായോഗിക സംരംഭങ്ങളാക്കി മാറ്റുന്നതും ഉൾപ്പെടെയുള്ള പ്രവർത്തനങ്ങളിൽ കുടുംബശ്രീ പിന്തുണ നൽകും. പരിശീലനം, സംരംഭക പ്രോത്സാഹനം, ധനസഹായം, വിപണന പിന്തുണ എന്നിവയും പദ്ധതിയുടെ ഭാഗമായി ലഭ്യമാക്കും. ആശയരൂപീകരണം മുതൽ സംരംഭത്തിന്റെ വളർച്ച വരെയുള്ള വിവിധ ഘട്ടങ്ങളിൽ ആവശ്യമായ മാർഗനിർദേശവും പിന്തുണയും ഉറപ്പാക്കുന്നതിലൂടെ വിദ്യാർഥിനികൾക്ക് സംരംഭം ആരംഭിക്കാൻ സാധിക്കും."
+        ]
+      }
+    },
+    {
+      "id": "kerala-norka-private-industrial-estate",
+      "path": "/articledetail/MTExODk0Mjc2MS4y/0",
+      "department": "government",
+      "categories": [
+        "employment"
+      ],
+      "reviewedAt": "2026-11-30T07:56:57.918Z",
+      "validUntil": "2026-12-30T07:56:57.919Z",
+      "hashes": {
+        "en": "2be7c8e0443b938b03a2c4588a197f995a10db45dbc6dbaa4a636bd0e2054eef",
+        "ml": "dc115f20aaf7a1569746e8bb23e55f4685db0cd117ea4547290737b415522136"
+      },
+      "evidence": "The scheme aims to strengthen the participation of Non-Resident Keralites (NRKs) in the state's industrial development, attract investments from expatriates and generate new employment opportunities. The NORKA Private Industrial Estate Scheme is being implemented as part of the State Government's 100-day action plan.",
+      "summary": {
+        "en": [
+          "The NORKA Private Industrial Estate Scheme 2026 has been announced, offering government financial assistance of up to ₹3 crore to expatriate entrepreneurs for setting up industrial ventures and developing infrastructure in Kerala. The State Government aims to promote industrial growth and infrastructure development by utilising the investment potential and expertise of expatriate Keralites."
+        ],
+        "ml": [
+          "പ്രവാസി സംരംഭകർക്ക് കേരളത്തിൽ വ്യവസായ സംരംഭങ്ങൾ ആരംഭിക്കുന്നതിനും അടിസ്ഥാന സൗകര്യ വികസനത്തിനുമായി മൂന്ന് കോടി രൂപ വരെ സർക്കാർ ധനസഹായം ലഭ്യമാക്കുന്ന നോർക്ക പ്രൈവറ്റ് ഇൻഡസ്ട്രിയൽ എസ്റ്റേറ്റ് സ്‌കീം 2026 പ്രഖ്യാപിച്ചു. പ്രവാസി മലയാളികളുടെ നിക്ഷേപ സാധ്യതകളും കഴിവുകളും പ്രയോജനപ്പെടുത്തി കേരളത്തിൽ വ്യവസായ പുരോഗതിയും അടിസ്ഥാന സൗകര്യ വികസനവും ഉറപ്പാക്കാൻ ലക്ഷ്യമിട്ടുള്ളതാണ് സംസ്ഥാന സർക്കാറിന്റെ പുതിയ പദ്ധതി."
+        ]
+      }
+    },
+    {
+      "id": "kerala-vijnana-darshini",
+      "path": "/articledetail/MTExNjg0MTQ2MC4yNA==/0",
+      "department": "government",
+      "categories": [
+        "education"
+      ],
+      "reviewedAt": "2026-11-30T07:56:57.918Z",
+      "validUntil": "2026-12-30T07:56:57.919Z",
+      "hashes": {
+        "en": "6c7f7c8252980608109850fea41c15c6e8fe09dab5a7a4ec8049580c3c8cdb1c",
+        "ml": "0f5c17487bc4faf9e0a55f36b4aeb6f6e76efa15d6925445975f6d77a626ef7a"
+      },
+      "evidence": "In the first phase, travel packages have been arranged to Ponmudi, a popular tourist destination in Thiruvananthapuram district, and other nearby attractions. Plans are underway to extend the scheme to other districts. Industrial visits will also be arranged to meet the needs of educational institutions.",
+      "criteria": {
+        "en": [],
+        "ml": []
+      },
+      "summary": {
+        "en": [
+          "KSRTC has introduced affordable excursion packages specially designed for school and college students, combining learning with recreation and practical experience. Through ‘Vijnana Darshini’ (Knowledge Expedition), an initiative led by the Budget Tourism Cell, students can visit places of historical, cultural, scientific and natural importance and learn beyond the classroom.",
+          "In the first phase, travel packages have been arranged to Ponmudi, a popular tourist destination in Thiruvananthapuram district, and other nearby attractions. Plans are underway to extend the scheme to other districts. Industrial visits will also be arranged to meet the needs of educational institutions.",
+          "Trips can be planned according to the needs and facilities of educational institutions. Schools and colleges can make use of the service to organise visits to various institutions, industrial establishments and learning centres as part of their academic activities."
+        ],
+        "ml": [
+          "സ്കൂൾ, കോളേജ് വിദ്യാർഥികൾക്ക് പഠനത്തോടൊപ്പം വിനോദവും പ്രായോഗിക അറിവും ലഭ്യമാക്കുന്നതിനായി കുറഞ്ഞ ചെലവിൽ പ്രത്യേക വിനോദയാത്രാ പാക്കേജുമായി കെഎസ്ആർടിസി. ബജറ്റ് ടൂറിസം സെല്ലിന്റെ നേതൃത്വത്തിൽ നടപ്പിലാക്കുന്ന ‘വിജ്ഞാന ദർശിനി’ പദ്ധതിയിലൂടെ വിദ്യാർഥികൾക്ക് ചരിത്ര, സാംസ്കാരിക, ശാസ്ത്ര, പ്രകൃതിദത്ത കേന്ദ്രങ്ങൾ സന്ദർശിച്ച് അറിവ് നേടുന്നതിനുള്ള അവസരമാണ് ഒരുക്കുന്നത്.",
+          "പദ്ധതിയുടെ ആദ്യഘട്ടത്തിൽ തിരുവനന്തപുരം ജില്ലയിലെ പ്രധാന വിനോദസഞ്ചാര കേന്ദ്രമായ പൊന്മുടിയിലേക്കും സമീപപ്രദേശങ്ങളിലെ ആകർഷണീയ കേന്ദ്രങ്ങളിലേക്കും വിവിധ യാത്രാ പാക്കേജുകൾ ഒരുക്കിയിട്ടുണ്ട്. മറ്റ് ജില്ലകളിലും പദ്ധതി വ്യാപിപ്പിക്കുന്നതിനുള്ള ക്രമീകരണങ്ങൾ പുരോഗമിക്കുകയാണ്. വിദ്യാഭ്യാസ സ്ഥാപനങ്ങളുടെ ആവശ്യങ്ങൾക്കനുസരിച്ച് വ്യവസായ സ്ഥാപനങ്ങൾ സന്ദർശിക്കുന്നതിനുള്ള ഇൻഡസ്ട്രിയൽ വിസിറ്റ് സൗകര്യവും ലഭ്യമാക്കും."
+        ]
+      }
+    },
+    {
+      "id": "kerala-anuyathra-rhythm",
+      "path": "/articledetail/MTExNjMxNjEzNQ==/0",
+      "department": "social-justice",
+      "categories": [
+        "disability",
+        "employment"
+      ],
+      "reviewedAt": "2026-11-30T07:56:57.918Z",
+      "validUntil": "2026-12-30T07:56:57.919Z",
+      "hashes": {
+        "en": "d4d869956ce09de06e8f438f6dc6cd78350f023cf7ff1abe4add03d20cdd5d47",
+        "ml": "d179b8fe10b44215dd1bafe21735649072ac9ad6db1395fda071242e76375392"
+      },
+      "evidence": "The ‘Rhythm’ virtual platform has been launched to help differently-abled artists in Keralam gain wider recognition and more opportunities to showcase their talents. The project is being implemented jointly by the Department of Social Justice and the Kerala Social Security Mission as part of the government’s 100-day action plan.",
+      "criteria": {
+        "en": [],
+        "ml": []
+      },
+      "summary": {
+        "en": [
+          "The ‘Rhythm’ virtual platform has been launched to help differently-abled artists in Keralam gain wider recognition and more opportunities to showcase their talents. The project is being implemented jointly by the Department of Social Justice and the Kerala Social Security Mission as part of the government’s 100-day action plan.",
+          "The project aims to bring these performances to a wider audience through social media platforms, including YouTube. Revenue earned through monetisation will go directly to the artists. The performances will also be documented and preserved in a digital archive.",
+          "Along with the virtual platform, these artists will get opportunities to perform at public events and various art and cultural venues. The entire revenue generated from these performances will go to the artists. The Kerala Social Security Mission will oversee the activities of the troupes and assess their progress to help them expand their artistic activities and provide continued support."
+        ],
+        "ml": [
+          "സംസ്ഥാനത്തെ ഭിന്നശേഷി കലാപ്രതിഭകളുടെ സർഗാത്മക കഴിവുകൾക്ക് ആഗോളതലത്തിൽ അംഗീകാരവും കൂടുതൽ അവസരങ്ങളും ഉറപ്പാക്കി ‘റിഥം’ വെർച്വൽ പ്ലാറ്റ്‌ഫോമിന് തുടക്കമായി. സർക്കാരിന്റെ നൂറുദിന കർമപരിപാടിയുടെ ഭാഗമായി സാമൂഹ്യനീതി വകുപ്പും കേരള സാമൂഹ്യ സുരക്ഷാ മിഷനും സംയുക്തമായാണ് പദ്ധതി നടപ്പാക്കുന്നത്.",
+          "യൂട്യൂബ് ഉൾപ്പെടെയുള്ള സാമൂഹ്യമാധ്യമങ്ങളിലൂടെ കലാപ്രകടനങ്ങൾ പ്രേക്ഷകരിലേക്ക് എത്തിക്കുന്നതിനൊപ്പം അവയിൽ നിന്നുള്ള മോണിറ്റൈസേഷൻ വരുമാനം പൂർണമായും കലാകാരന്മാർക്ക് ലഭ്യമാക്കാനും പദ്ധതി ലക്ഷ്യമിടുന്നു. കലാപ്രകടനങ്ങൾ ഡോക്യുമെന്റ് ചെയ്ത് ഡിജിറ്റൽ ആർക്കൈവായി സംരക്ഷിക്കുന്നതിനുള്ള സംവിധാനവും പദ്ധതിയുടെ ഭാഗമായി ഒരുക്കും."
+        ]
+      }
+    },
+    {
+      "id": "kerala-panchami-gramam",
+      "path": "/articledetail/MTExNTI2NTQ4NC41Mg==/0",
+      "department": "government",
+      "categories": [
+        "housing"
+      ],
+      "reviewedAt": "2026-11-30T07:56:57.918Z",
+      "validUntil": "2026-12-30T07:56:57.919Z",
+      "hashes": {
+        "en": "1a38f99792e31f76f3f232c9fff54d5d5955bc6bea5ed040df9941c6de7a61db",
+        "ml": "0f74484d9f8154e645870c9252bcc0f6ad4ad450c381a8c3317ca7ee8bdefb47"
+      },
+      "evidence": "The State Government is implementing the ‘Panchami Gramam’ scheme to provide basic amenities and improve living conditions for Scheduled Caste families. The scheme focuses on settlements that could not be covered under the ‘Ambedkar Gramam’ programme, particularly those with at least three but fewer than 15 Scheduled Caste families. The government has approved the scheme guidelines, and the project is being implemented as part of the 100-day action plan.",
+      "summary": {
+        "en": [
+          "The State Government is implementing the ‘Panchami Gramam’ scheme to provide basic amenities and improve living conditions for Scheduled Caste families. The scheme focuses on settlements that could not be covered under the ‘Ambedkar Gramam’ programme, particularly those with at least three but fewer than 15 Scheduled Caste families. The government has approved the scheme guidelines, and the project is being implemented as part of the 100-day action plan.",
+          "Eligible villages will be identified and selected in each Assembly constituency across the state. A maximum of two villages per constituency can be included in the scheme in a financial year. Each selected village will receive development projects worth up to ₹40 lakh. Districts with a higher Scheduled Caste population will receive priority."
+        ],
+        "ml": [
+          "പട്ടികജാതി കുടുംബങ്ങൾക്ക് അടിസ്ഥാന സൗകര്യങ്ങളും മെച്ചപ്പെട്ട ജീവിതസാഹചര്യങ്ങളും ഉറപ്പാക്കുന്നതിനായി സംസ്ഥാന സർക്കാർ പഞ്ചമി ഗ്രാമം പദ്ധതി നടപ്പാക്കുന്നു. അംബേദ്കർ ഗ്രാമം പദ്ധതിയിൽ ഉൾപ്പെടുത്താൻ കഴിയാത്തതും ഒരു പ്രദേശത്ത് 15-ൽ താഴെ പട്ടികജാതി കുടുംബങ്ങൾ അധിവസിക്കുന്നതും, കുറഞ്ഞത് മൂന്ന് കുടുംബങ്ങളെങ്കിലും ഉള്ളതുമായ പ്രദേശങ്ങളുടെ സമഗ്ര വികസനമാണ് പദ്ധതിയുടെ ലക്ഷ്യം. സർക്കാരിന്റെ നൂറുദിന കർമ്മപദ്ധതിയുടെ ഭാഗമായി നടപ്പാക്കുന്ന പദ്ധതിക്കായി മാർഗരേഖ അംഗീകരിച്ച് ഉത്തരവ് പുറപ്പെടുവിച്ചിട്ടുണ്ട്.",
+          "സംസ്ഥാനത്തെ ഓരോ നിയോജകമണ്ഡലത്തിലും പദ്ധതിയുടെ മാനദണ്ഡങ്ങൾ പാലിക്കുന്ന ഗ്രാമങ്ങളെ കണ്ടെത്തി വികസനത്തിനായി തെരഞ്ഞെടുക്കും. ഒരു സാമ്പത്തിക വർഷം ഒരു നിയോജകമണ്ഡലത്തിൽ പരമാവധി രണ്ട് ഗ്രാമങ്ങളെ പദ്ധതിയിൽ ഉൾപ്പെടുത്താം. ഓരോ ഗ്രാമത്തിനും പരമാവധി 40 ലക്ഷം രൂപയുടെ വികസനപ്രവർത്തനങ്ങൾ അനുവദിക്കും. പട്ടികജാതി ജനസംഖ്യ കൂടുതലുള്ള ജില്ലകളിൽ പദ്ധതി നടത്തിപ്പിന് മുൻഗണന നൽകും."
+        ]
+      }
+    },
+    {
+      "id": "kerala-elderly-neighbourhood-support",
+      "path": "/articledetail/MTEwOTQ4NjkwNi44OA==/0",
+      "department": "government",
+      "categories": [
+        "seniors",
+        "health",
+        "disability"
+      ],
+      "reviewedAt": "2026-11-30T07:56:57.918Z",
+      "validUntil": "2026-12-30T07:56:57.919Z",
+      "hashes": {
+        "en": "2ed10d62b9fba2a97bd81d0dd1957ad4da7b2e7ad6378be1e4ed93800c729c12",
+        "ml": "7146949c6dbe7d88cbec4bcc862906fbd811d909b2e867dfe5c1dd6826fdd235"
+      },
+      "evidence": "The Department of Senior Citizens Welfare has launched a community-based support initiative, ‘Elderly Neighbourhood Support Network’, as a comprehensive solution to the isolation faced by senior citizens due to the increasing elderly population and the prevalence of nuclear families in Kerala. Implemented in collaboration with Kudumbashree, the initiative will ensure better physical and mental support for senior citizens.",
+      "summary": {
+        "en": [
+          "The Department of Senior Citizens Welfare has launched a community-based support initiative, ‘Elderly Neighbourhood Support Network’, as a comprehensive solution to the isolation faced by senior citizens due to the increasing elderly population and the prevalence of nuclear families in Kerala. Implemented in collaboration with Kudumbashree, the initiative will ensure better physical and mental support for senior citizens.",
+          "The initiative aims to create an environment where senior citizens can live safely in their own homes while overcoming the physical, mental and social challenges associated with ageing. Through safety networks formed in every ward under the leadership of local self-government institutions, emergency assistance and psychosocial support will be ensured at the doorsteps of all senior citizens above 60 years of age, particularly those living alone, bedridden persons and persons with disabilities."
+        ],
+        "ml": [
+          "കേരളത്തിലെ വയോജനങ്ങളുടെ വർധനവും അണുകുടുംബ സമ്പ്രദായവും മൂലം മുതിർന്ന പൗരന്മാർ നേരിടുന്ന ഒറ്റപ്പെടലിന് സമഗ്രമായ പരിഹാരവുമായി 'വയോജന അയൽപക്ക സഹായ ശൃംഖല' എന്ന സമൂഹാധിഷ്ഠിത പിന്തുണ പദ്ധതി ആരംഭിച്ച് മുതിർന്ന പൗരന്മാരുടെ വകുപ്പ്. കുടുംബശ്രീയുടെ സഹകരണത്തോടെ നടപ്പാക്കുന്ന ഈ പദ്ധതി, വയോജനങ്ങൾക്ക് മികച്ച ഭൗതിക-മാനസിക പിന്തുണ ഉറപ്പാക്കും. വാർദ്ധക്യസഹജമായ ശാരീരിക-മാനസിക-സാമൂഹിക പ്രയാസങ്ങളെ അതിജീവിച്ച് വയോജനങ്ങൾക്ക് സ്വന്തം വീടുകളിൽ തന്നെ സുരക്ഷിതമായി ജീവിക്കാനുള്ള അന്തരീക്ഷം ഒരുക്കാനാണ് ഈ പദ്ധതിയിലൂടെ ലക്ഷ്യമിടുന്നത്. തദ്ദേശ സ്വയംഭരണ സ്ഥാപനങ്ങളുടെ നേതൃത്വത്തിൽ ഓരോ വാർഡിലും രൂപീകരിക്കുന്ന സുരക്ഷിതത്വ ശൃംഖലകൾ വഴി, 60 വയസ്സിന് മുകളിലുള്ള എല്ലാ മുതിർന്ന പൗരന്മാർക്കും—പ്രത്യേകിച്ചും ഒറ്റയ്ക്ക് താമസിക്കുന്നവർ, കിടപ്പുരോഗികൾ, ഭിന്നശേഷിക്കാർ എന്നിവർക്ക്—അടിയന്തര സഹായവും മാനസിക-സാമൂഹിക കരുതലുകളും സ്വന്തം വീട്ടുപടിക്കൽ ഉറപ്പാക്കും."
+        ]
+      }
+    },
+    {
+      "id": "kerala-honor-a-home",
+      "path": "/articledetail/MTEwODk2MTU4MS42NA==/0",
+      "department": "government",
+      "categories": [
+        "seniors"
+      ],
+      "reviewedAt": "2026-11-30T07:56:57.918Z",
+      "validUntil": "2026-12-30T07:56:57.919Z",
+      "hashes": {
+        "en": "5e65af41206818eb88b60c2f261f5767c1b5f8d0757226041f28c2831b33acf8",
+        "ml": "b9c001f5742dcc1aa77b4852e1fa94d002cb93c13b5c2e89380b3fc58e790d0e"
+      },
+      "evidence": "Amid the increasing elderly population in the State, the Department of Senior Citizens Welfare has launched the ‘Honor a Home’ project to ensure the social, mental and physical well-being of senior citizens while strengthening intergenerational relationships and social participation. The project is being implemented as part of the 100-day action programme under ‘Generations Together’, an action plan aimed at strengthening intergenerational participation.",
+      "criteria": {
+        "en": [],
+        "ml": []
+      },
+      "summary": {
+        "en": [
+          "Amid the increasing elderly population in the State, the Department of Senior Citizens Welfare has launched the ‘Honor a Home’ project to ensure the social, mental and physical well-being of senior citizens while strengthening intergenerational relationships and social participation. The project is being implemented as part of the 100-day action programme under ‘Generations Together’, an action plan aimed at strengthening intergenerational participation.",
+          "The project aims to establish long-term social partnerships by connecting Sayamprabha Homes and Government Old Age Homes under the Social Justice Department with nearby schools, colleges, NSS, NCC, SPC, Scouts and Guides units, youth clubs and other institutions."
+        ],
+        "ml": [
+          "സംസ്ഥാനത്തെ വയോജന ജനസംഖ്യ വർധിച്ചുവരുന്ന സാഹചര്യത്തിൽ മുതിർന്ന പൗരന്മാരുടെ സാമൂഹികവും മാനസികവും ശാരീരികവുമായ ക്ഷേമം ഉറപ്പാക്കുന്നതിനൊപ്പം തലമുറകൾ തമ്മിലുള്ള ബന്ധവും സാമൂഹിക പങ്കാളിത്തവും ശക്തിപ്പെടുത്തുന്നതിനായി ‘ഓണർ എ ഹോം’ (Honor a Home) പദ്ധതിയുമായി മുതിർന്ന പൗരന്മാരുടെ വകുപ്പ്. തലമുറകൾ തമ്മിലുള്ള പങ്കാളിത്തം ഊട്ടിയുറപ്പിക്കുന്നതിനുള്ള കർമ്മ പദ്ധതി – ’Generations Together’ന്റെ ഭാഗമായി 100 ദിന കർമ്മ പരിപാടിയിൽ ഉൾപ്പെടുത്തിയാണ് പദ്ധതി നടപ്പാക്കുന്നത്.",
+          "സാമൂഹ്യനീതി വകുപ്പിന് കീഴിലുള്ള സായംപ്രഭ ഹോമുകളും സർക്കാർ വയോജന ഭവനങ്ങളും തൊട്ടടുത്തുള്ള സ്കൂളുകൾ, കോളേജുകൾ, എൻ.എസ്.എസ്, എൻ.സി.സി, എസ്.പി.സി, സ്കൗട്ട് ആൻഡ് ഗൈഡ്സ്, യുവജന ക്ലബ്ബുകൾ തുടങ്ങിയ സ്ഥാപനങ്ങളുമായി ബന്ധിപ്പിച്ച് ദീർഘകാല സാമൂഹിക പങ്കാളിത്തം രൂപപ്പെടുത്തുന്നതാണ് പദ്ധതി."
+        ]
+      }
+    },
+    {
+      "id": "kerala-womn",
+      "path": "/articledetail/MTEwNzkxMDkzMS4xNg==/0",
+      "department": "women-child",
+      "categories": [
+        "women",
+        "health"
+      ],
+      "reviewedAt": "2026-11-30T07:56:57.918Z",
+      "validUntil": "2026-12-30T07:56:57.919Z",
+      "hashes": {
+        "en": "da6822927964bc703b247532306371ea3856b89002ee2350968453cb4d6781e5",
+        "ml": "319ada6f787861653e63b85cf79910208912dfc3c46b4d904614b73d2a8f1f33"
+      },
+      "evidence": "The Women and Child Development Department is implementing the ‘WOMN’ (Women on the Move & Menstrual Needs) scheme to ensure safe and convenient public spaces for women and to expand the basic infrastructure required for menstrual hygiene management. As part of the State Government’s 100-Day Action Programme, the scheme envisages the installation of sanitary napkin vending machines and incinerators in public places. The scheme has been formulated in collaboration with HLL Lifecare Limited.",
+      "criteria": {
+        "en": [],
+        "ml": []
+      },
+      "summary": {
+        "en": [
+          "The Women and Child Development Department is implementing the ‘WOMN’ (Women on the Move & Menstrual Needs) scheme to ensure safe and convenient public spaces for women and to expand the basic infrastructure required for menstrual hygiene management. As part of the State Government’s 100-Day Action Programme, the scheme envisages the installation of sanitary napkin vending machines and incinerators in public places. The scheme has been formulated in collaboration with HLL Lifecare Limited.",
+          "Ensuring the availability of menstrual hygiene products is an important component of women’s healthcare. Vending machines will be installed to make essential products easily accessible to women and girls travelling, including during unexpected situations. In the pilot phase, the scheme is being implemented at 14 major KSRTC centres. A pack containing three sanitary napkins will be made available at a cost of Rs. 10. The scheme also aims to expand subsequently to more public places, including major tourist destinations."
+        ],
+        "ml": [
+          "സ്ത്രീകൾക്ക് സുരക്ഷിതവും സൗകര്യപ്രദവുമായ പൊതുവിടങ്ങൾ ഉറപ്പാക്കുന്നതിനും ആർത്തവ ശുചിത്വ പരിപാലനത്തിന് ആവശ്യമായ അടിസ്ഥാന സൗകര്യങ്ങൾ വിപുലപ്പെടുത്തുന്നതിനുമായി വനിതാ-ശിശു വികസന വകുപ്പ് ‘WOMN’ (Women on the Move & Menstrual Needs ) പദ്ധതി നടപ്പാക്കുന്നു. സംസ്ഥാന സർക്കാരിന്റെ 100 ദിന കർമ്മപരിപാടിയുടെ ഭാഗമായി ആവിഷ്‌കരിച്ച പദ്ധതിയിലൂടെ പൊതുസ്ഥലങ്ങളിൽ സാനിറ്ററി നാപ്കിൻ വെൻഡിംഗ് മെഷീനുകളും ഇൻസിനറേറ്ററുകളും സ്ഥാപിക്കും. എച്ച്.എൽ.എൽ ലൈഫ്‌കെയർ ലിമിറ്റഡിന്റെ സഹകരണത്തോടെയാണ് പദ്ധതി ആവിഷ്‌കരിച്ചിരിക്കുന്നത്.",
+          "ആർത്തവ ശുചിത്വ ഉൽപ്പന്നങ്ങളുടെ ലഭ്യത ഉറപ്പാക്കുന്നത് സ്ത്രീകളുടെ ആരോഗ്യ സംരക്ഷണത്തിന്റെ പ്രധാന ഘടകമാണ്. അപ്രതീക്ഷിത സാഹചര്യങ്ങളിലുൾപ്പെടെ യാത്ര ചെയ്യുന്ന സ്ത്രീകൾക്കും പെൺകുട്ടികൾക്കും ആവശ്യമായ ഉൽപ്പന്നങ്ങൾ എളുപ്പത്തിൽ ലഭ്യമാക്കുന്നതിനാണ് വെൻഡിംഗ് മെഷീനുകൾ സ്ഥാപിക്കുന്നത്. പൈലറ്റ് ഘട്ടത്തിൽ കെ.എസ്.ആർ.ടി.സി.യുടെ 14 പ്രധാന കേന്ദ്രങ്ങളിലാണ് പദ്ധതി നടപ്പാക്കുന്നത്. മൂന്ന് സാനിറ്ററി നാപ്കിനുകൾ അടങ്ങിയ ഒരു പാക്കറ്റിന് 10 രൂപ നിരക്കിലാണ് ലഭ്യമാക്കുന്നത്. തുടർന്ന് പ്രധാന വിനോദസഞ്ചാര കേന്ദ്രങ്ങൾ ഉൾപ്പെടെയുള്ള കൂടുതൽ പൊതുസ്ഥലങ്ങളിലേക്ക് പദ്ധതി വ്യാപിപ്പിക്കാനും ലക്ഷ്യമിടുന്നു."
+        ]
+      }
+    }
+  ]
+}

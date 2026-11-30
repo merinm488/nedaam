@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "note": "Reviewed home-entry to criteria-panel identity links. Hashes bind exact normalized official text; never fallback descriptions. Unknown/changed entries require review.",
+  "links": [
+    {
+      "introHash": "ce2794eab62f980f2b451654e5a32bd5e75c28f69cd29d86bf3c8c93aa6c4c9c",
+      "titleHash": "74b2cbd2980a08cfa46f94ec5ab5f4c31a88bdd477c1c6fad358c635ab65d80a",
+      "panel": "collapseOne"
+    },
+    {
+      "introHash": "4688b85ccd5e26e556cb2f24202e6dea9aebedf29b283a502124186e824a0167",
+      "titleHash": "8b9f5bde13905a2a4dc1850561867665c46cbbf3f93a4d3e28a277fed4e99f75",
+      "panel": "collapseTwo"
+    },
+    {
+      "introHash": "5168a6af548527060ae9be55acbd3d7bc4dd9995bdb81fca7a3ee9c42b8507d5",
+      "titleHash": "b54533b621ba36aa3137688fe86cc7cf9317509c2b6bc75f22a8efec6b2bab02",
+      "panel": "collapseThree"
+    },
+    {
+      "introHash": "2668b52791d7e1df91babc97405e07cd5e45a51055e69c30f564b54c5ba0bece",
+      "titleHash": "f8c50d47f85339a715ff4445a81cab06e93b6404d0a4f6b01e0a04fb538da541",
+      "panel": "collapseFour"
+    },
+    {
+      "introHash": "0c5d8cf2cccb2a894d633b5ebdd74ed022eb23d9baa212116af08e83e9335c35",
+      "titleHash": "8b24368c448a5c04b1df130a91e9335a553fdccb14d502929d7670278a47e361",
+      "panel": "collapseFive"
+    },
+    {
+      "introHash": "04a73e98099e7db273e52c6ee44f035e01a224e3a5a9ff9bc588dc51a4c9f83f",
+      "titleHash": "0d94778097bb6fe004895568deab1fdcef067d5f541ff760a2aa5b1f98a7765e",
+      "panel": "collapseSix"
+    },
+    {
+      "introHash": "88c590a1ab67bc2a760b7837057c8f90fdfaedea0c940de586dc29654d8c1026",
+      "titleHash": "5c45bed906cad9820352d76f441f91bb0dffcabb3af65ac9a1e0233fea806162",
+      "panel": "collapseSeven"
+    },
+    {
+      "introHash": "d7e5cd75e05674b8279a5301e5e4d8c7bc031ed19396bb7b05cb64c83bdd5915",
+      "titleHash": "7c54b4e8df873dc632f3c9a2a4100805925259569dea2612d1e51dde08afe4d8",
+      "panel": "collapseEight"
+    },
+    {
+      "introHash": "32713625391f83778b03df334e7a2ff1ad5f96c95e7bc30e8b2c332773436896",
+      "titleHash": "45c2e595c20da9db3280b17e6044b5bc3b97ceda3b805ab32a32976f48fa0701",
+      "panel": "collapseNine"
+    },
+    {
+      "introHash": "79a853098cfa785363b5af2cf3dcd7276bc2eaf5b1e548e9b5b31a2a43e90076",
+      "titleHash": "6ad2ebd94abc12e627016ae3680a4d69704fc8221c663f5064ac89ed80b69f36",
+      "panel": "collapseTen"
+    },
+    {
+      "introHash": "9701ff3749987a643a3c9dd469317722e5e5428061368442a62466201266999d",
+      "titleHash": "5b90aa5f4015edc3f1cf6345568c0179f582ad0f0e8bd77e0b27ec124de16637",
+      "panel": "collapseEleven"
+    },
+    {
+      "introHash": "d8e766a74825a64d7e4088a384a956a18ef9e38c4f9dabdae60773da98747b0a",
+      "titleHash": "6d78f5fea7185687553cc553b427cfebd542162d290635cefff85226915e6130",
+      "panel": "collapseTwelve"
+    },
+    {
+      "introHash": "8cc46a8090ab093e6fb03de69d92897446845f3865d58d81a17052cb0e050f38",
+      "titleHash": "99eb9c1a3e6a6c3167998fb8947bac6bdca8af13f0b36f392897c529afe19117",
+      "panel": "collapseThirteen"
+    },
+    {
+      "introHash": "bb731edc1547199f1d64aff6239d44b1796af5b0e8ff4d62c47e7ac932142135",
+      "titleHash": "e97e38c6c32961e0944fcf02d2b0f6d197bd241268669d910adeb45939f25635",
+      "panel": "collapseFourteen"
+    },
+    {
+      "introHash": "af1dbf240cbc8e72d6000095a50cab315de7d302130ea5e81f03bc736631a385",
+      "titleHash": "4c3dbfaa334d1c74e1ba19ce8826ea299207dc5b81d095bd40b67287eba6949e",
+      "panel": "collapseFifteen"
+    },
+    {
+      "introHash": "ceb51abcb60c2681344d33cacff8746c6a21ac5588d6c6934387d087c1fb75be",
+      "titleHash": "847406190b1752cbf32e89fa89d046c2729909c74cc6121aae6c8abda2b3076c",
+      "panel": "collapseSixteen"
+    },
+    {
+      "introHash": "36352d87b75ce394750e6b2f833bec83935ae995b1de2d5580acdba23bc609d6",
+      "titleHash": "4fca0051087862c6921f15adc746aaa796488ad75c09d8b4209bb30cafdf8a1c",
+      "panel": "collapseSeventeen"
+    },
+    {
+      "introHash": "3a4a8cd51a3dd73f1f93457d5337bbe0163103cabc5dbafa50fb2b0326b6ce25",
+      "titleHash": "00968e1024d065c6eae911b45193ae202b3c4b25b9754ba0ad9884c0f78a1cf4",
+      "panel": "collapseEighteen"
+    },
+    {
+      "introHash": "835b8f5eb42df4a4b0f0cc23aeed0f7a0a5f0fe58fe0a0142943008678ba394b",
+      "titleHash": "460077f2abb0ec4b7840a92d2f2eeffd4f2cf2069328f143bf63a5fe99682fa5",
+      "panel": "collapseNineteen"
+    },
+    {
+      "introHash": "5799013f9c2ca3e16a7cd812b313b08ab877b8642ed5368894bcc07a2f3f5a48",
+      "titleHash": "acd06916edbb45fe5124a9d18eda7ed70b65ee17fc9778e07ab8a2052e38f0d3",
+      "panel": "collapseTwenty"
+    },
+    {
+      "introHash": "7f17b0f74a53d37c732dce542bbf0730c3f0556e334d7b3fc7f1c01b4b119915",
+      "titleHash": "758701db8d390f6846c4a9cfe07086f2a9c093a258cb4b8f08df734265f660fc",
+      "panel": "collapseTwentyone"
+    },
+    {
+      "introHash": "5c407e2594addb271a851698ba29716f297be9a7c89b11424a50ad6dd5f8636f",
+      "titleHash": "526c8310a67c09b1292ba9564b051dc86310c9eb3ea65ba1773d898a05c9275d",
+      "panel": "collapseTwentytwo"
+    },
+    {
+      "introHash": "8b02781698675df28f845c34fb0831e1cb109999a30bbcb3ca7ca88503208463",
+      "titleHash": "02bd5c784b565a83306edcb5b5d0bca9a4c71b52f381cfdec89e78a74a293d99",
+      "panel": "collapseTwentythree"
+    },
+    {
+      "introHash": "e6e8512833a5cebc7c917c6d736e53b639cbc329e3fc1fe2e87f90c2e26d1d54",
+      "titleHash": "e6e8512833a5cebc7c917c6d736e53b639cbc329e3fc1fe2e87f90c2e26d1d54",
+      "panel": "collapseTwentyfour"
+    },
+    {
+      "introHash": "f8f2d0bea0b28d1c6bf756dc630e5ade1f18487171fba8280092ec629d70c9d6",
+      "titleHash": "f8f2d0bea0b28d1c6bf756dc630e5ade1f18487171fba8280092ec629d70c9d6",
+      "panel": "collapseTwentyfive"
+    },
+    {
+      "introHash": "8646cb315554195aee866e4c621c33a4f58d16e9c568c9647c1e13d998e65dbf",
+      "titleHash": "6a8749c5c9068287f6ddba1ad23294cb6eac9ad0782261b75ba8e0e84187c42c",
+      "panel": "collapseTwentysix"
+    },
+    {
+      "introHash": "d99da53f4e4e87e5417366b8e015337e3625a4d369ecf3800027eba62be6ba55",
+      "titleHash": "928d20546f2abfaee2b37d48d164c712c60ca88751635aa194068d54229cff2f",
+      "panel": "collapseTwentyseven"
+    },
+    {
+      "introHash": "ffb202accd36b01ece386771559d1f91e1df76c0a46fd7c69df8aab93d800081",
+      "titleHash": "ffb202accd36b01ece386771559d1f91e1df76c0a46fd7c69df8aab93d800081",
+      "panel": "collapseTwentyeight"
+    },
+    {
+      "introHash": "9d43043b73352df0df5fc795b4feb682a7ec414793d698f15e235c15de6cae96",
+      "titleHash": "edd859abea208c3a4d7fde96e6972ae4634a0e8bf122abc3538fc9d67abfd3fe",
+      "panel": "collapseTwentynine"
+    },
+    {
+      "introHash": "62ab3cfbbba53faf6bf1b9808f243da9dbe50bd30353b55f56ff8e00a9009eeb",
+      "titleHash": "2f6cabee2f7553f573af22ac25f12c8491db9013c31d7f3a6ac3d2f2002811a6",
+      "panel": "collapseThirty"
+    },
+    {
+      "introHash": "e9a12d881889742d5830cdee74b7b394a6d481f00e92c225bb76127987e83f13",
+      "titleHash": "695e2610b5b4c914c2f53c18e9729f779401e44d5a6a1a66cc1273adcd957012",
+      "panel": "collapseThirtyone"
+    }
+  ]
+}

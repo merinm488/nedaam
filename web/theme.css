@@ -1,0 +1,101 @@
+/* Existing color fallbacks keep the light palette unchanged. Dark mode uses
+   the same semantic tokens on every page, including dialogs and source reports. */
+:root { color-scheme: light; }
+@media screen {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --ink: #e5ece4;
+    --green: #a2d2b5;
+    --green-hover: #bce3c9;
+    --on-green: #142b20;
+    --muted: #a9b6ad;
+    --line: #34483b;
+    --paper: #14211c;
+    --cream: #1d2c23;
+    --mint: #263e2e;
+    --white: #1b2b22;
+    --surface: #1b2b22;
+    --header-surface: #17261e;
+    --soft-surface: #223328;
+    --selected-surface: #354f3c;
+    --bookmark-saved-ink: #142b20;
+    --bookmark-saved-surface: #a2d2b5;
+    --subtle-ink: #a4b3a6;
+    --accent-ink: #b2c79d;
+    --strong-line: #445a49;
+    --soft-line: #304337;
+    --accent-line: #8fae85;
+    --accent-fill: #96b782;
+    --focus-ring: #e7bf65;
+    --success-ink: #acd495;
+    --warning-ink: #e3c27d;
+    --warning-surface: #372f20;
+    --warning-line: #655538;
+    --danger-ink: #edaa91;
+    --danger-surface: #3c2924;
+    --shadow-color: #0005;
+    --scrim: #060e0bd9;
+    --education-surface: #303b23;
+    --education-ink: #c1cc8b;
+    --seniors-surface: #3b3123;
+    --seniors-ink: #d9bb89;
+    --women-surface: #3d2e26;
+    --women-ink: #e1b19a;
+    --disability-surface: #25363c;
+    --disability-ink: #a1c9d6;
+    --employment-surface: #263b2f;
+    --employment-ink: #a9cdb6;
+    --agriculture-surface: #2c3b23;
+    --agriculture-ink: #b1cc95;
+    --fisheries-surface: #213936;
+    --fisheries-ink: #99cfca;
+    --housing-surface: #3c3320;
+    --housing-ink: #dec383;
+    --health-surface: #3e2b29;
+    --health-ink: #dfa8a0;
+    --transgender-surface: #332e40;
+    --transgender-ink: #c7b3e0;
+  }
+}
+
+/* Light / Auto / Dark: the compact segmented control from the reference. */
+.theme-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 5px;
+  padding: 12px 6px 7px 12px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+.theme-switch {
+  display: inline-flex;
+  flex-shrink: 0;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--cream);
+}
+.account-menu .theme-switch button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 28px;
+  min-height: 28px;
+  padding: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+}
+.account-menu .theme-switch button:hover { color: var(--ink); }
+.account-menu .theme-switch button[aria-pressed="true"] {
+  background: var(--surface, #fff);
+  color: var(--green);
+  box-shadow: 0 0 0 1px var(--line);
+}
+.account-menu .theme-switch .icon { width: 15px; height: 15px; }
+@media (pointer: coarse) {
+  .account-menu .theme-switch button { width: 36px; height: 36px; }
+}

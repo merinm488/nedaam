@@ -1,0 +1,25 @@
+{
+  "name": "nedaam",
+  "title": "Nedaam",
+  "description": "Find your way to Kerala government benefits. A little guidance. More possibilities.",
+  "themeColor": "#234e40",
+  "iconStyle": "flat",
+  "connectedAgents": false,
+  "web": {
+    "spa": false,
+    "inject": {
+      "analytics": false
+    },
+    "headers": [
+      {
+        "path": "/*",
+        "set": {
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+          "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://*.googleusercontent.com; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
+        }
+      }
+    ]
+  }
+}

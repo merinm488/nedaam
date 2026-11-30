@@ -1,0 +1,190 @@
+[
+  {
+    "id": "pension",
+    "name": "Sevana Pension",
+    "url": "https://welfarepension.lsgkerala.gov.in/index.aspx",
+    "mode": "owner-manual",
+    "adapter": "local-playwright",
+    "paths": [
+      "https://welfarepension.lsgkerala.gov.in/index.aspx",
+      "https://welfarepension.lsgkerala.gov.in/index_en.aspx",
+      "https://welfarepension.lsgkerala.gov.in/Schemes.aspx",
+      "https://welfarepension.lsgkerala.gov.in/SchemesEng.aspx"
+    ],
+    "allowedLinkedPaths": [
+      "/Schemes.aspx",
+      "/SchemesEng.aspx",
+      "/FAQs.aspx",
+      "/FAQsEng.aspx",
+      "/index_en.aspx"
+    ],
+    "maxPages": 60,
+    "maxDocuments": 40,
+    "maxDepth": 5
+  },
+  {
+    "id": "lsg",
+    "name": "Local Self Government Department",
+    "url": "https://lsgkerala.gov.in/en/schemes",
+    "mode": "owner-manual",
+    "adapter": "local-playwright",
+    "paths": [
+      "https://lsgkerala.gov.in/en/schemes",
+      "https://lsgkerala.gov.in/ml/schemes"
+    ],
+    "maxPages": 40,
+    "maxDocuments": 20,
+    "maxDepth": 3
+  },
+  {
+    "id": "kerala",
+    "name": "Government of Kerala",
+    "url": "https://kerala.gov.in/",
+    "mode": "owner-manual",
+    "adapter": "local-playwright",
+    "paths": [
+      "https://kerala.gov.in/",
+      "https://kerala.gov.in/initiatives?page=1&lan=en",
+      "https://kerala.gov.in/initiatives?page=1&lan=mal",
+      "https://kerala.gov.in/initiatives?page=2&lan=en",
+      "https://kerala.gov.in/initiatives?page=2&lan=mal",
+      "https://kerala.gov.in/initiatives?page=3&lan=en",
+      "https://kerala.gov.in/initiatives?page=3&lan=mal",
+      "https://kerala.gov.in/newsandannouncements?page=1&lan=en",
+      "https://kerala.gov.in/newsandannouncements?page=1&lan=mal"
+    ],
+    "maxPages": 100,
+    "maxDocuments": 0,
+    "maxDepth": 3
+  },
+  {
+    "id": "suneethi",
+    "name": "Suneethi · Social Justice Department",
+    "url": "https://suneethi.sjd.kerala.gov.in/Citizen_Platform/suneethi/index.php",
+    "paths": [
+      "https://suneethi.sjd.kerala.gov.in/Citizen_Platform/suneethi/index.php",
+      "https://suneethi.sjd.kerala.gov.in/Citizen_Platform/suneethi/criteria.php"
+    ],
+    "maxPages": 5,
+    "maxDocuments": 30,
+    "maxDepth": 2,
+    "mode": "owner-manual",
+    "adapter": "local-playwright"
+  },
+  {
+    "id": "fims",
+    "name": "FIMS · Department of Fisheries",
+    "url": "https://fims.kerala.gov.in/portalassets/schemes.php?gtoken=",
+    "paths": [
+      "https://fims.kerala.gov.in/portalassets/schemes.php?gtoken="
+    ],
+    "maxPages": 40,
+    "maxDocuments": 0,
+    "maxDepth": 2,
+    "mode": "owner-manual",
+    "adapter": "local-playwright"
+  },
+{
+  "id": "agriculture",
+  "name": "Department of Agriculture Development & Farmers’ Welfare",
+  "url": "https://keralaagriculture.gov.in/",
+  "paths": [
+    "https://keralaagriculture.gov.in/",
+    "https://keralaagriculture.gov.in/en/home/",
+    "https://keralaagriculture.gov.in/schemes-mal/",
+    "https://keralaagriculture.gov.in/en/schemes/"
+  ],
+  "maxPages": 300,
+  "maxDocuments": 80,
+  "maxDepth": 6,
+  "mode": "owner-manual",
+  "adapter": "local-playwright"
+},
+{
+  "id": "stdd",
+  "name": "Scheduled Tribes Development Department",
+  "url": "https://stdd.kerala.gov.in/",
+  "paths": [
+    "https://stdd.kerala.gov.in/",
+    "https://stdd.kerala.gov.in/index.php/schemes",
+    "https://stdd.kerala.gov.in/mal"
+  ],
+  "maxPages": 300,
+  "maxDocuments": 80,
+  "maxDepth": 6,
+  "mode": "owner-manual",
+  "adapter": "local-playwright"
+},
+{
+  "id": "kboc",
+  "name": "Kerala Building and Other Construction Workers Welfare Board",
+  "url": "https://kbocwwboard.kerala.gov.in/kboc/",
+  "paths": [
+    "https://kbocwwboard.kerala.gov.in/kboc/",
+    "https://kbocwwboard.kerala.gov.in/kboc/public/view/WelfareSchemes",
+    "https://kbocwwboard.kerala.gov.in/kboc/public/view/SocialSecuritySchemes"
+  ],
+  "maxPages": 300,
+  "maxDocuments": 80,
+  "maxDepth": 6,
+  "mode": "owner-manual",
+  "adapter": "local-playwright"
+},
+{
+  "id": "hpwc",
+  "name": "Kerala State Handicapped Persons Welfare Corporation",
+  "url": "https://hpwc.kerala.gov.in/",
+  "paths": [
+    "https://hpwc.kerala.gov.in/",
+    "https://hpwc.kerala.gov.in/schemes/"
+  ],
+  "maxPages": 300,
+  "maxDocuments": 80,
+  "maxDepth": 6,
+  "mode": "owner-manual",
+  "adapter": "local-playwright"
+},
+{
+  "id": "lc",
+  "name": "Labour Commissionerate",
+  "url": "https://lc.kerala.gov.in/",
+  "paths": [
+    "https://lc.kerala.gov.in/",
+    "https://lc.kerala.gov.in/en",
+    "https://lc.kerala.gov.in/index.php/sitemap"
+  ],
+  "maxPages": 300,
+  "maxDocuments": 80,
+  "maxDepth": 6,
+  "mode": "owner-manual",
+  "adapter": "local-playwright"
+},
+{
+  "id": "sha",
+  "name": "State Health Agency",
+  "url": "https://sha.kerala.gov.in/",
+  "paths": [
+    "https://sha.kerala.gov.in/index.php?rest_route=/wp/v2/pages&per_page=100&_fields=id,status,link,title,content.protected&page=1",
+    "https://sha.kerala.gov.in/",
+    "https://sha.kerala.gov.in/?lang=en"
+  ],
+  "maxPages": 300,
+  "maxDocuments": 80,
+  "maxDepth": 6,
+  "mode": "owner-manual",
+  "adapter": "local-playwright"
+},
+{
+  "id": "health",
+  "name": "Health & Family Welfare Department",
+  "url": "https://health.kerala.gov.in/",
+  "paths": [
+    "https://health.kerala.gov.in/"
+  ],
+  "maxPages": 300,
+  "maxDocuments": 80,
+  "maxDepth": 6,
+  "mode": "owner-manual",
+  "adapter": "local-playwright"
+}
+]
