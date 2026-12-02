@@ -123,6 +123,31 @@ test('multi-source merge preserves pensions exactly and reports source failure w
  assert.equal(retried.pendingCount,failed.pendingCount);assert.deepEqual(retried.refresh.skipped,failed.refresh.skipped);
  assert.throws(()=>mergeCatalogues([{sourceId:'lsg',error:'failed'}],merged),/No successfully processed source/);
 });
+test('repeated LSG processing and merging replaces changed schemes and inserts new IDs only once',async t=>{
+ const {run,directory}=await evidence(t),first=(await processLsgRun(run,directory)).catalogue;
+ let combined=mergeCatalogues([{sourceId:'lsg',catalogue:first}],sampleCatalogue()),source=first;
+ for(let i=0;i<3;i++){
+  const next=(await processLsgRun(run,directory,source)).catalogue;
+  assert.deepEqual(next.schemes,source.schemes);source=next;
+  const merged=mergeCatalogues([{sourceId:'lsg',catalogue:next}],combined);
+  assert.deepEqual(merged.schemes,combined.schemes);combined=merged;
+ }
+ run.runId='browser-00000000-0000-4000-8000-000000000002';
+ run.startedAt=run.finishedAt='2026-11-29T04:00:00.000Z';for(const page of run.pages)page.checkedAt=run.finishedAt;
+ const oldWork=source.schemes.find(s=>s.id==='lsg-employment'),p=run.pages.at(-1);
+ const changed=page('Renamed Employment Fixture','<p>Updated synthetic benefit information. This is not real government guidance.</p>');
+ await writeFile(resolve(directory,p.htmlFile),changed);p.contentHash=hash(changed);
+ const url=origin+'/en/schemes/new-benefit',html=page('New Benefit Fixture','<p>New synthetic benefit information. This is not real government guidance.</p>'),htmlFile='raw/'+hash(url)+'.html';
+ await writeFile(resolve(directory,htmlFile),html);run.pages.push({url,httpStatus:200,checkedAt:run.finishedAt,htmlFile,contentHash:hash(html),errorCode:null});
+ const updated=(await processLsgRun(run,directory,source)).catalogue;
+ const merged=mergeCatalogues([{sourceId:'lsg',catalogue:updated}],combined);
+ assert.equal(merged.schemes.length,8);assert.equal(new Set(merged.schemes.map(s=>s.id)).size,8);
+ const work=merged.schemes.find(s=>s.id===oldWork.id);
+ assert.equal(work.title.en,'Renamed Employment Fixture');assert.notEqual(work.sourceHash,oldWork.sourceHash);
+ assert.deepEqual(merged.schemes.filter(s=>s.sourceId==='pension'),combined.schemes.filter(s=>s.sourceId==='pension'));
+ const retried=(await processLsgRun(run,directory,updated)).catalogue;
+ assert.deepEqual(mergeCatalogues([{sourceId:'lsg',catalogue:retried}],merged).schemes,merged.schemes);
+});
 test('schema permits only configured official sources and rejects cross-source identities',async t=>{
  const {run,directory}=await evidence(t),lsg=(await processLsgRun(run,directory)).catalogue;
  assert.equal(officialURL(start),true);assert.equal(officialURL('https://unrelated.gov.in'),false);

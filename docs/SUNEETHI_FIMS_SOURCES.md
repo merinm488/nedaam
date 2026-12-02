@@ -33,13 +33,28 @@ Suneethi also links **24 distinct PDF forms/certificates**. All were downloaded 
 
 `config/sources.json`, `api/source-config.js`, `scripts/crawler/suneethi.mjs` and `scripts/crawler/fims.mjs` define the sources. `scripts/process/portals.mjs` re-extracts only hash-checked local evidence.
 
-**Suneethi:** only the two public information pages and directly discovered PDFs under `/smartoffice/suneethi_downloads/` are followed. Home-entry to criteria-panel joins use reviewed exact-text hashes in `config/suneethi-scheme-links.json`, not list position or fuzzy matching. This keeps similarly named services such as Parinayam I/II distinct. Changed home text is reported for review, never assigned speculatively. Scheme IDs derive from exact normalized official detail titles.
+**Suneethi:** only the two public information pages and directly discovered PDFs under `/smartoffice/suneethi_downloads/` are followed. Home-entry to criteria-panel joins use reviewed exact-text hashes in `config/suneethi-scheme-links.json`, not list position or fuzzy matching. This keeps similarly named services such as Parinayam I/II distinct. Changed home text is reported for review, never assigned speculatively. Scheme IDs derive from exact normalized official detail titles, with optional owner-reviewed title aliases that preserve an existing ID after a rename. If a prior identity is missing while an unreviewed title appears, processing defers that new identity with `SUNEETHI_SCHEME_IDENTITY_REVIEW_REQUIRED` rather than publishing it alongside a retained copy. Existing titles can reorder freely; panel anchors are not identity keys.
 
 Suneethi's `/robots.txt` returns a 302 to its public homepage rather than a robots policy. The adapter follows only that exact same-host redirect and accepts a soft-missing policy only when the public services/criteria-link layout is present, with no refusal or robots directives. Both responses and hashes are saved. Other HTML/error/refusal responses still fail closed; existing sources' robots handling is unchanged.
 
 **FIMS:** only the public scheme listing and `scheme_details.php` are in scope. Its HTML places repeated hidden `scheme_code` fields in a single form: clicking a card naïvely sends every code and can return the last scheme. The adapter submits **one discovered numeric code** via a narrowly allowlisted, read-only POST. Extra fields, nonempty tokens, arbitrary POSTs/XHR, logins, searches and citizen records are blocked. The returned service name must equal the hash-checked listing title before the response is assigned to that code. Request fields and response hashes are retained as provenance. Official links point to the usable public listing, not a POST-only URL without its request body.
 
 Limits: Suneethi 5 HTML states / 30 PDFs / depth 2; FIMS 40 HTML states / no PDFs / depth 2. Existing per-source 15-minute, pacing, public-DNS, response-size and refusal checks remain. The bounded catalogue limits are now 200 records / 2 MB to accommodate the expanded full-text snapshot (about 1.2 MB), not to truncate content.
+
+## Reviewing a renamed Suneethi scheme
+
+Inspect the old and new hash-checked evidence first. A different title or reused panel anchor does not by itself prove that two records are the same scheme. Once that identity has been confirmed, add an entry to `titleAliases` in `config/suneethi-scheme-links.json`:
+
+```json
+{
+  "titleHash": "<full SHA-256 of the new normalized detail title>",
+  "id": "suneethi-<existing 24-hex identity suffix>"
+}
+```
+
+These are placeholders: use the exact title emitted by `extractPage` and its existing `hash(title)` algorithm, and the actual ID from the previous catalogue. Do not assign a new ID to a rename. Aliases are exact title-hash matches; malformed or repeated title hashes are rejected. Introduction joins resolve through the same alias mapping. Changed introduction text still needs its own exact `introHash` review.
+
+If the candidate is genuinely new but old identities are absent, an explicit alias to its own normal title-derived ID records that reviewed decision. Never approve all unknown titles just to bypass a pending report. Reprocess, inspect the resulting IDs and complete text, prepare any changed translations, then publish separately. If no fresh scheme can be accepted, retained records alone cannot satisfy publication's fresh extraction-evidence check.
 
 ## Refresh and verification
 

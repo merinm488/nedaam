@@ -132,6 +132,92 @@ test('partial Suneethi refresh retains a separately dated introduction while ref
  assert.equal(record.sourceText.en,introText+'\n'+original);assert.equal(record.verification,'changed');assert.equal(record.sourceVersions[0].checkedAt,'2026-11-20T00:00:00Z');assert.equal(record.criteriaText.en,'');
  assert.ok(processed.pending.some(p=>p.reason==='SCHEME_INTRO_RETAINED'));assert.equal(validatePublication(catalogue),null);
 });
+test('FIMS repeat collection updates existing codes and adds each newly discovered code only once',async t=>{
+ const {run,directory,add}=await evidence(t),first=(await processPortalRun(run,directory)).catalogue;
+ let previous=first;
+ for(let i=0;i<3;i++){
+  const next=(await processPortalRun(run,directory,previous)).catalogue;
+  assert.deepEqual(next.schemes,previous.schemes);previous=next;
+ }
+ run.runId='browser-00000000-0000-4000-8000-000000000006';
+ run.startedAt=run.finishedAt='2026-12-01T10:00:00.000Z';for(const page of run.pages)page.checkedAt=run.finishedAt;
+ const html=detail(title,'<p>Updated benefit information, for testing only.</p>');
+ await writeFile(resolve(directory,run.pages[1].htmlFile),html);run.pages[1].contentHash=hash(html);
+ const index=listing().replace('</form>',card('1236','New test scheme')+'</form>');
+ await writeFile(resolve(directory,run.pages[0].htmlFile),index);run.pages[0].contentHash=hash(index);
+ await add(fims.detailURL,detail('New test scheme'),{key:fims.detailURL+'#scheme-1236',action:{type:'fims-scheme-detail',code:'1236',title:'New test scheme'}});
+ const updated=(await processPortalRun(run,directory,previous)).catalogue;
+ assert.deepEqual(updated.schemes.map(s=>s.id).sort(),['fims-1234','fims-1235','fims-1236']);
+ assert.match(updated.schemes.find(s=>s.id==='fims-1234').sourceText.en,/Updated benefit information/);
+ assert.equal(updated.schemes.find(s=>s.id==='fims-1235').sourceText.en,first.schemes.find(s=>s.id==='fims-1235').sourceText.en);
+ assert.deepEqual((await processPortalRun(run,directory,updated)).catalogue.schemes,updated.schemes);
+});
+test('a refreshed listing-only FIMS record can update without replacing previously collected full details',async t=>{
+ const {run,directory}=await evidence(t),previous=(await processPortalRun(run,directory)).catalogue;
+ const p=run.pages[0],html=listing().replace('Second test scheme','Renamed second test scheme');
+ await writeFile(resolve(directory,p.htmlFile),html);p.contentHash=hash(html);
+ const updated=(await processPortalRun(run,directory,previous)).catalogue;
+ assert.equal(updated.schemes.length,2);
+ assert.equal(updated.schemes.find(s=>s.id==='fims-1235').title.en,'Renamed second test scheme');
+ assert.equal(updated.schemes.find(s=>s.id==='fims-1235').collectionCoverage,'listing_only');
+ assert.equal(updated.schemes.find(s=>s.id==='fims-1235').verification,'source_confirmed');
+ assert.deepEqual((await processPortalRun(run,directory,updated)).catalogue.schemes,updated.schemes);
+});
+test('Suneethi ambiguous title changes require review instead of duplicating retained schemes',async t=>{
+ const {run,directory,add}=await evidence(t);run.sourceId='suneethi';run.sourceUrl=SUNEETHI_SOURCE.url;run.pages=[];
+ await add(SUNEETHI_SOURCE.url,'<div id="services"><p>Synthetic public service index without reviewed introductions.</p></div>');
+ const name='Original synthetic programme',other='Other synthetic programme',renamed='Renamed synthetic programme';
+ const body='<p>Full synthetic description, not official government guidance.</p>';
+ await add(suneethi.criteriaURL,'<div id="accordionExample">'+panel(name,body)+panel(other,body,'collapseTwo')+'</div>');
+ const original=(await processPortalRun(run,directory)).catalogue,oldId='suneethi-'+hash(name).slice(0,24);
+ const html='<div id="accordionExample">'+panel(renamed,body,'collapseThree')+panel(other,body,'collapseOne')+'</div>';
+ await writeFile(resolve(directory,run.pages[1].htmlFile),html);run.pages[1].contentHash=hash(html);
+ const pending=(await processPortalRun(run,directory,original)).catalogue;
+ assert.equal(pending.schemes.length,2,'a renamed title must not become a third scheme, even when anchors also move');
+ assert.equal(pending.schemes.find(s=>s.id===oldId).verification,'changed');
+ assert.ok(pending.refresh.skipped.some(p=>p.reason==='SUNEETHI_SCHEME_IDENTITY_REVIEW_REQUIRED'));
+ assert.deepEqual((await processPortalRun(run,directory,pending)).catalogue.schemes,pending.schemes);
+ const reviews={links:[],titleAliases:[{titleHash:hash(renamed),id:oldId}]};
+ const approved=(await processPortalRun(run,directory,pending,reviews)).catalogue;
+ assert.equal(approved.schemes.length,2);assert.equal(approved.schemes.find(s=>s.id===oldId).title.en,renamed);
+ assert.equal(approved.schemes.find(s=>s.id===oldId).verification,'source_confirmed');
+ assert.deepEqual((await processPortalRun(run,directory,approved,reviews)).catalogue.schemes,approved.schemes);
+});
+test('an entirely ambiguous Suneethi rename retains the previous record but cannot supply fresh publication evidence',async t=>{
+ const {run,directory,add}=await evidence(t);run.sourceId='suneethi';run.sourceUrl=SUNEETHI_SOURCE.url;run.pages=[];
+ await add(SUNEETHI_SOURCE.url,'<div id="services"><p>Synthetic public service index without reviewed introductions.</p></div>');
+ const body='<p>Full synthetic description, not official government guidance.</p>';
+ await add(suneethi.criteriaURL,'<div id="accordionExample">'+panel('Original only scheme',body)+'</div>');
+ const previous=(await processPortalRun(run,directory)).catalogue;
+ const html='<div id="accordionExample">'+panel('Renamed only scheme',body)+'</div>';
+ await writeFile(resolve(directory,run.pages[1].htmlFile),html);run.pages[1].contentHash=hash(html);
+ const retained=(await processPortalRun(run,directory,previous)).catalogue;
+ assert.deepEqual(retained.schemes,[{...previous.schemes[0],verification:'changed'}]);
+ assert.equal(validatePublication(retained),'Missing successful extraction evidence');
+ assert.throws(()=>mergeCatalogues([{sourceId:'suneethi',catalogue:retained}],previous),/Missing successful extraction evidence/);
+});
+test('Suneethi reordered panels and genuinely new schemes do not change existing IDs',async t=>{
+ const {run,directory,add}=await evidence(t);run.sourceId='suneethi';run.sourceUrl=SUNEETHI_SOURCE.url;run.pages=[];
+ await add(SUNEETHI_SOURCE.url,'<div id="services"><p>Synthetic public service index without reviewed introductions.</p></div>');
+ const body='<p>Full synthetic description, not official government guidance.</p>';
+ await add(suneethi.criteriaURL,'<div id="accordionExample">'+panel('First test scheme',body)+panel('Second test scheme',body,'collapseTwo')+'</div>');
+ const first=(await processPortalRun(run,directory)).catalogue;
+ const html='<div id="accordionExample">'+panel('New test scheme',body)+panel('Second test scheme',body,'collapseThree')+panel('First test scheme',body,'collapseTwo')+'</div>';
+ await writeFile(resolve(directory,run.pages[1].htmlFile),html);run.pages[1].contentHash=hash(html);
+ const updated=(await processPortalRun(run,directory,first)).catalogue;
+ assert.equal(updated.schemes.length,3);
+ for(const old of first.schemes)assert.equal(updated.schemes.find(s=>s.id===old.id).title.en,old.title.en);
+ assert.deepEqual((await processPortalRun(run,directory,updated)).catalogue.schemes,updated.schemes);
+});
+test('Suneethi reviewed title aliases apply to both introductions and details and reject conflicting identities',()=>{
+ const old='Old test title',name='New test title',text='Synthetic reviewed introduction.',id='suneethi-'+hash(old).slice(0,24);
+ const links=[{introHash:hash(text),titleHash:hash(name)}],aliases=[{titleHash:hash(name),id}];
+ const home='<div id="services"><div class="services__content"><ol><li>'+text+'</li></ol></div></div>';
+ const html='<div id="accordionExample">'+panel(name,'<p>Synthetic detailed description.</p>')+'</div>';
+ assert.equal(suneethi.extractPage(home,SUNEETHI_SOURCE.url,null,links,aliases).schemes[0].id,id);
+ assert.equal(suneethi.extractPage(html,suneethi.criteriaURL,null,links,aliases).schemes[0].id,id);
+ for(const invalid of [[{titleHash:'invalid',id}],[{titleHash:hash(name),id:'pension-1'}],[...aliases,...aliases]])assert.throws(()=>suneethi.extractPage(html,suneethi.criteriaURL,null,links,invalid),/Invalid Suneethi title aliases/);
+});
 test('catalogue supports expanded coverage beyond 50 schemes but retains a finite size bound',()=>{
  const c=sampleCatalogue(),template=c.schemes[0];c.schemes=Array.from({length:72},(_,i)=>({...template,id:'test-'+i}));assert.equal(validateCatalogue(c),null);
  c.schemes=Array.from({length:201},(_,i)=>({...template,id:'test-'+i}));assert.equal(validateCatalogue(c),'Invalid catalogue size');

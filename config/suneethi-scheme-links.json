@@ -1,6 +1,7 @@
 {
   "version": 1,
   "note": "Reviewed home-entry to criteria-panel identity links. Hashes bind exact normalized official text; never fallback descriptions. Unknown/changed entries require review.",
+  "titleAliases": [],
   "links": [
     {
       "introHash": "ce2794eab62f980f2b451654e5a32bd5e75c28f69cd29d86bf3c8c93aa6c4c9c",

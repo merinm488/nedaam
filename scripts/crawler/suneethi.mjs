@@ -5,7 +5,8 @@ import { hash } from '../lib/files.mjs';
 import { SUNEETHI_SOURCE as SOURCE } from '../../api/source-config.js';
 import { nodeText,stripNoise,readingFromNode,pageResult,safeURL,seeds,collectLinks } from './portal-common.mjs';
 const origin=new URL(SOURCE.url).origin,basePath='/Citizen_Platform/suneethi/';
-const reviewed=JSON.parse(readFileSync(new URL('../../config/suneethi-scheme-links.json',import.meta.url),'utf8')).links;
+const identityReviews=JSON.parse(readFileSync(new URL('../../config/suneethi-scheme-links.json',import.meta.url),'utf8'));
+const reviewed=identityReviews.links;
 export const criteriaURL=origin+basePath+'criteria.php';
 export function classifyLink(value,base=SOURCE.url){
  try{
@@ -31,7 +32,12 @@ export function softMissingRobots(status,html){
  const tree=parseDocument(html);
  return status===200&&!/(?:^|\n)\s*(?:user-agent|disallow|allow)\s*:|captcha|access denied|verify you are human/i.test(html)&&!!selectOne('#services .services__content ol li',tree)&&!!selectOne('a[href="criteria.php"]',tree);
 }
-export function extractPage(html,url,_action,identityLinks=reviewed){
+export function extractPage(html,url,_action,identityLinks=reviewed,titleAliases=identityReviews.titleAliases||[]){
+ // Titles are not permanent government IDs. An exact, owner-reviewed alias
+ // keeps the existing saved/bookmarked ID when an official title changes.
+ if(!Array.isArray(titleAliases)||titleAliases.some(a=>!a||!/^suneethi-[a-f0-9]{24}$/.test(a.id)||!/^[a-f0-9]{64}$/.test(a.titleHash))||new Set(titleAliases.map(a=>a.titleHash)).size!==titleAliases.length)throw new Error('Invalid Suneethi title aliases');
+ const aliases=new Map(titleAliases.map(a=>[a.titleHash,a.id]));
+ const schemeId=titleHash=>aliases.get(titleHash)||'suneethi-'+titleHash.slice(0,24);
  const tree=parseDocument(html);stripNoise(tree);
  const home=new URL(url).pathname===basePath+'index.php',main=selectOne(home?'#services':'#accordionExample',tree);
  if(!main)return pageResult('Suneethi',[],[],[{url,reason:'SUNEETHI_CONTENT_NOT_FOUND'}]);
@@ -44,12 +50,13 @@ export function extractPage(html,url,_action,identityLinks=reviewed){
   for(const group of selectAll('.services__content',main))for(const item of selectAll('ol > li',group)){
    const introHash=hash(nodeText(item)),identity=identityLinks.find(link=>link.introHash===introHash);
    if(!identity){skipped.push({url,label:nodeText(item),reason:'SUNEETHI_INDEX_IDENTITY_NEEDS_REVIEW'});continue;}
-   schemes.push({id:'suneethi-'+identity.titleHash.slice(0,24),title:nodeText(selectOne('strong',item))||nodeText(item),...readingFromNode(item),sourceUrl:SOURCE.url,part:'intro',categories:[categoryByHeading[nodeText(selectOne('h3',group))]].filter(Boolean)});
+   schemes.push({id:schemeId(identity.titleHash),title:nodeText(selectOne('strong',item))||nodeText(item),...readingFromNode(item),sourceUrl:SOURCE.url,part:'intro',categories:[categoryByHeading[nodeText(selectOne('h3',group))]].filter(Boolean)});
   }
  }else for(const item of selectAll('#accordionExample > .accordion-item',tree)){
   const title=nodeText(selectOne('.accordion-header',item)),body=selectOne('.accordion-collapse',item),anchor=body?.attribs.id;
   if(!title||!body||!/^[A-Za-z][\w-]*$/.test(anchor||'')){skipped.push({url,label:title,reason:'SCHEME_DETAIL_NOT_EXTRACTED'});continue;}
-  schemes.push({id:'suneethi-'+hash(title).slice(0,24),title,...readingFromNode(body),sourceUrl:criteriaURL+'#'+anchor,part:'detail'});
+  const titleHash=hash(title);
+  schemes.push({id:schemeId(titleHash),identityReviewed:aliases.has(titleHash)||identityLinks.some(link=>link.titleHash===titleHash),title,...readingFromNode(body),sourceUrl:criteriaURL+'#'+anchor,part:'detail'});
  }
  if(!schemes.length)skipped.push({url,reason:'SUNEETHI_SCHEMES_NOT_FOUND'});
  return pageResult(home?'Suneethi services':'പദ്ധതി മാനദണ്ഡങ്ങള്‍',schemes,links,skipped);

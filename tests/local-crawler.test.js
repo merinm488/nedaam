@@ -66,6 +66,23 @@ test('offline processing joins both official-language shapes by pension ID in ei
   }
  }
 });
+test('repeat pension collections keep five stable IDs and update changed criteria in place',async t=>{
+ const {run,directory}=await evidence(t);await addEnglish(run,directory);
+ const first=(await processRun(run,directory)).catalogue;
+ assert.deepEqual((await processRun(run,directory,first)).catalogue.schemes,first.schemes);
+ const later=new Date(Date.parse(run.finishedAt)+86400000).toISOString();
+ run.startedAt=later;run.finishedAt=later;for(const page of run.pages)page.checkedAt=later;
+ const recrawled=(await processRun(run,directory,first)).catalogue;
+ assert.deepEqual(recrawled.schemes.map(s=>[s.id,s.sourceHash]),first.schemes.map(s=>[s.id,s.sourceHash]));
+ const p=run.pages.find(p=>p.url.endsWith('/FAQsEng.aspx?pentypeid=2'));
+ const html='<ul id="ctl00_ContentPlaceHolder1_BulletedList1"><li>1. Updated synthetic criterion for testing only.</li></ul>';
+ await writeFile(resolve(directory,p.htmlFile),html);p.contentHash=hash(html);
+ const updated=(await processRun(run,directory,recrawled)).catalogue;
+ assert.equal(updated.schemes.length,5);assert.equal(new Set(updated.schemes.map(s=>s.id)).size,5);
+ assert.match(updated.schemes.find(s=>s.id==='pension-2').criteriaText.en,/Updated synthetic criterion/);
+ for(const old of recrawled.schemes)if(old.id!=='pension-2')assert.deepEqual(updated.schemes.find(s=>s.id===old.id),old);
+ assert.deepEqual((await processRun(run,directory,updated)).catalogue.schemes,updated.schemes);
+});
 test('a partial language refresh preserves earlier text, links and source dates and reports the gap',async t=>{
  const {run,directory}=await evidence(t);await addEnglish(run,directory);
  const {catalogue:previous}=await processRun(run,directory),original=structuredClone(previous);

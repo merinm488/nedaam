@@ -9,7 +9,7 @@ import { contentLanguage,readingFromBlocks } from '../crawler/portal-common.mjs'
 import { sourceBlocks,headedText,validSourceStructure } from '../../web/lib/source-content.js';
 import { processDocuments } from './documents.mjs';
 const pair=()=>({en:'',ml:''});
-export async function processPortalRun(run,directory,previous={schemes:[]}){
+export async function processPortalRun(run,directory,previous={schemes:[]},identityReviews){
  const source=sourceFor(run.sourceId),adapter={suneethi,fims}[run.sourceId];
  if(!adapter||run.formatVersion!==1||run.mode!=='local-headless'||!['completed','partial'].includes(run.status)||run.sourceUrl!==source.url)throw new Error('Not a successful local public portal run');
  if(!run.pages.some(p=>p.url===source.url&&!p.errorCode))throw new Error('Public schemes index was not successfully read');
@@ -21,7 +21,7 @@ export async function processPortalRun(run,directory,previous={schemes:[]}){
   if(page.httpStatus!==200||!/^raw\/[a-f0-9]{64}\.html$/.test(page.htmlFile||''))throw new Error('Invalid portal evidence');
   const html=await readFile(resolve(directory,page.htmlFile),'utf8');
   if(hash(html)!==page.contentHash)throw new Error('Evidence hash mismatch: '+page.url);
-  const extracted=adapter.extractPage(html,page.finalUrl||page.url,page.action);
+  const extracted=adapter.extractPage(html,page.finalUrl||page.url,page.action,identityReviews?.links,identityReviews?.titleAliases);
   pages.push({...page,...extracted,schemeCount:0});pending.push(...extracted.skipped);
  }
  const discovered=new Map(pages.flatMap(p=>p.errorCode?[]:p.links||[]).filter(l=>l.action).map(l=>[l.key,l]));
@@ -39,12 +39,22 @@ export async function processPortalRun(run,directory,previous={schemes:[]}){
   }
  }
  const schemes=[];
+ const currentDetails=new Set([...parts].filter(([,items])=>items.some(i=>i.part==='detail')).map(([id])=>id));
+ const missingSuneethiIdentity=run.sourceId==='suneethi'&&previous.schemes.some(s=>!currentDetails.has(s.id));
  for(const [id,items] of parts){
   const old=previous.schemes.find(s=>s.id===id),detail=items.find(i=>i.part==='detail');
+  // If an old title disappears while an unknown title appears, it may be a
+  // rename, not a new scheme. Neither panel position nor fuzzy text is identity
+  // evidence. Retain the old ID and require an exact reviewed title alias.
+  if(missingSuneethiIdentity&&!old&&detail&&!detail.identityReviewed){
+   pending.push({url:detail.sourceUrl,schemeId:id,reason:'SUNEETHI_SCHEME_IDENTITY_REVIEW_REQUIRED'});
+   for(const item of items)item.page.schemeCount--;
+   continue;
+  }
   if(!detail){
    pending.push({url:items[0].sourceUrl,schemeId:id,reason:'SCHEME_DETAIL_NOT_COLLECTED'});
    // A refreshed card cannot replace a previously collected full description.
-   if(old){schemes.push({...old,verification:'changed'});continue;}
+   if(old&&old.collectionCoverage!=='listing_only'){schemes.push({...old,verification:'changed'});continue;}
   }
   // A changed home entry may no longer match the reviewed identity link. Keep
   // the old, separately dated introduction while reporting that review gap.
@@ -80,10 +90,10 @@ export async function processPortalRun(run,directory,previous={schemes:[]}){
   pending.push({url:main.sourceUrl,schemeId:id,language:language==='ml'?'en':'ml',reason:'SCHEME_LANGUAGE_NOT_COLLECTED'});
   schemes.push(record);
  }
- if(!schemes.length)throw new Error('No portal schemes extracted; last good catalogue is unchanged');
  for(const old of previous.schemes)if(!schemes.some(s=>s.id===old.id)){
   schemes.push({...old,verification:'changed'});pending.push({url:old.sourceUrl,schemeId:old.id,reason:'SCHEME_RETAINED'});
  }
+ if(!schemes.length)throw new Error('No portal schemes extracted; last good catalogue is unchanged');
  const documents=await processDocuments(run.documents,directory,adapter.classifyLink);
  pending.push(...documents.filter(d=>d.errorCode).map(d=>({url:d.url,reason:d.errorCode})),...run.skipped.filter(s=>/LIMIT|REFUSAL_STOP/.test(s.reason)));
  const unique=[...new Map(pending.map(p=>[JSON.stringify(p),p])).values()];
